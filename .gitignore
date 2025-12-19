@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# ML models (DO NOT PUSH)
+models/
+models1/
+checkpoint-*/
+*.pt
+*.pth
+*.bin
+*.safetensors

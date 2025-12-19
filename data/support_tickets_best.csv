@@ -1,0 +1,3441 @@
+ticket_id,ticket_text,category,priority,team
+1004,UI misaligned,UI Bug,High,Frontend Team
+52,Payment confirmation missing,Payment,Low,Payments Team
+1090,Dropdown not working,UI Bug,Medium,Frontend Team
+296,un@bl3 to p@y,Payment,Medium,Payments Team
+2342,Push notification failed,Notification,Medium,Support Team
+2412,Need enhancement,Feature Request,Medium,Product Team
+1946,load balancer error,Infrastructure,Medium,DevOps Team
+3401,hello,OUT_OF_SCOPE,Low,N/A
+872,ui misaligned,UI Bug,Medium,Frontend Team
+1989,latency high,Infrastructure,High,DevOps Team
+300,payment gateway issue,Payment,Low,Payments Team
+1957,Latency high,Infrastructure,Low,DevOps Team
+2397,otp delayed,Notification,Critical,Support Team
+643,Cannot change password,Authentication,Medium,Auth Team
+1722,Load balancer error,Infrastructure,Low,DevOps Team
+204,Payment confirmation missing,Payment,Low,Payments Team
+3037,Long wait time,Performance,High,Backend Team
+938,Scr33n l@yout brok3n,UI Bug,Medium,Frontend Team
+3274,how are you,OUT_OF_SCOPE,Low,N/A
+788,OTP not r3c3iv3d,Authentication,High,Auth Team
+2296,Email not received,Notification,Critical,Support Team
+2828,system sluggish,Performance,Medium,Backend Team
+1979,cannot connect to server,Infrastructure,Low,DevOps Team
+239,ch@rg3d twic3,Payment,Medium,Payments Team
+3428,what is your name,OUT_OF_SCOPE,Low,N/A
+33,Payment gateway issue,Payment,High,Payments Team
+979,visual bug,UI Bug,Low,Frontend Team
+2901,p@g3 fr33z3s,Performance,Critical,Backend Team
+908,Screen layout broken,UI Bug,Medium,Frontend Team
+458,Unable to login,Authentication,Low,Auth Team
+185,Cannot add card,Payment,Medium,Payments Team
+2330,notific@tion missing,Notification,Low,Support Team
+2476,Integration with X service,Feature Request,Critical,Product Team
+1179,R3sponsiv3 d3sign issu3,UI Bug,Critical,Frontend Team
+2742,Integration with X service,Feature Request,Medium,Product Team
+1965,service unavailable,Infrastructure,Low,DevOps Team
+2893,Long wait time,Performance,Low,Backend Team
+1042,Wrong color scheme,UI Bug,Medium,Frontend Team
+507,account verification failed,Authentication,High,Auth Team
+2842,App slow,Performance,Medium,Backend Team
+760,login failed,Authentication,Low,Auth Team
+1845,service unavailable,Infrastructure,High,DevOps Team
+1583,Feature not working,Application Bug,Critical,Backend Team
+1133,Screen layout broken,UI Bug,High,Frontend Team
+2811,App slow,Performance,Low,Backend Team
+1421,Function not available,Application Bug,Medium,Backend Team
+1826,server down,Infrastructure,Medium,DevOps Team
+2793,product improvement,Feature Request,Critical,Product Team
+195,Payment failed,Payment,Medium,Payments Team
+658,Password reset issue,Authentication,Critical,Auth Team
+3214,random text,OUT_OF_SCOPE,Low,N/A
+2675,integration with x service,Feature Request,Critical,Product Team
+1232,Bug in application,Application Bug,High,Backend Team
+1068,wrong color scheme,UI Bug,High,Frontend Team
+1988,Disk full,Infrastructure,Low,DevOps Team
+1222,app hangs on start,Application Bug,Medium,Backend Team
+135,Billing mismatch,Payment,Medium,Payments Team
+865,Screen layout broken,UI Bug,Medium,Frontend Team
+2985,App slow,Performance,Low,Backend Team
+388,Refund not processed,Payment,Low,Payments Team
+3259,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2949,Long wait time,Performance,Critical,Backend Team
+941,Visual bug,UI Bug,High,Frontend Team
+1188,Text overlapping,UI Bug,Medium,Frontend Team
+3001,Page loading delay,Performance,Critical,Backend Team
+71,Charged twice,Payment,Medium,Payments Team
+3062,App slow,Performance,Low,Backend Team
+2494,Add new option,Feature Request,Critical,Product Team
+3193,High memory usage,Performance,Medium,Backend Team
+2003,Alert shows error,Notification,Low,Support Team
+2427,Integration with X service,Feature Request,High,Product Team
+1259,error message displayed,Application Bug,Medium,Backend Team
+1076,Button not click@bl3,UI Bug,Medium,Frontend Team
+671,two-factor auth failed,Authentication,High,Auth Team
+1685,Service unavailable,Infrastructure,High,DevOps Team
+568,Un@bl3 to login,Authentication,Medium,Auth Team
+479,Authentication error,Authentication,Medium,Auth Team
+1437,App closes unexpectedly,Application Bug,Medium,Backend Team
+394,Billing mism@tch,Payment,High,Payments Team
+322,Payment gateway issue,Payment,Critical,Payments Team
+1234,unexpected error,Application Bug,Medium,Backend Team
+3430,random text,OUT_OF_SCOPE,Low,N/A
+193,payment failed,Payment,Low,Payments Team
+53,R3fund not proc3ss3d,Payment,Medium,Payments Team
+451,unable to login,Authentication,High,Auth Team
+2698,Export data option,Feature Request,Critical,Product Team
+140,Payment didn't go through,Payment,Medium,Payments Team
+292,invoice not generated,Payment,Medium,Payments Team
+1293,Data not saving,Application Bug,Medium,Backend Team
+998,Text overlapping,UI Bug,Medium,Frontend Team
+1941,cannot connect to server,Infrastructure,Low,DevOps Team
+2922,slow response time,Performance,Medium,Backend Team
+1367,App closes unexpectedly,Application Bug,Medium,Backend Team
+2917,high memory usage,Performance,Low,Backend Team
+77,Payment didn't go through,Payment,Low,Payments Team
+2171,Notification missing,Notification,Low,Support Team
+1707,Server outage,Infrastructure,Medium,DevOps Team
+18,Charged twice,Payment,Medium,Payments Team
+1538,Feature not working,Application Bug,Medium,Backend Team
+1069,Wrong color scheme,UI Bug,Medium,Frontend Team
+2014,Email not received,Notification,Medium,Support Team
+1553,App closes unexpectedly,Application Bug,Medium,Backend Team
+1345,Applic@tion stops,Application Bug,Medium,Backend Team
+1962,Database error,Infrastructure,Low,DevOps Team
+2259,Message not delivered,Notification,Medium,Support Team
+3058,app slow,Performance,High,Backend Team
+1919,Cannot connect to server,Infrastructure,Medium,DevOps Team
+1747,Load balancer error,Infrastructure,Low,DevOps Team
+3320,just saying hi,OUT_OF_SCOPE,Low,N/A
+2725,Add dark mode,Feature Request,Low,Product Team
+2989,Page loading delay,Performance,Critical,Backend Team
+1310,Unexpected logout,Application Bug,Medium,Backend Team
+502,Cannot change password,Authentication,Medium,Auth Team
+2317,SMS not sent,Notification,Low,Support Team
+1848,Service unavailable,Infrastructure,Low,DevOps Team
+730,Two-factor auth failed,Authentication,High,Auth Team
+171,Refund not processed,Payment,Medium,Payments Team
+1642,d@t@b@s3 3rror,Infrastructure,Medium,DevOps Team
+27,Invoice not generated,Payment,Medium,Payments Team
+1930,Memory leak,Infrastructure,Medium,DevOps Team
+443,Unable to login,Authentication,Medium,Auth Team
+1352,app hangs on start,Application Bug,Low,Backend Team
+3305,hello,OUT_OF_SCOPE,Low,N/A
+310,payment didn't go through,Payment,Low,Payments Team
+2447,new functionality request,Feature Request,Low,Product Team
+1358,App closes unexpectedly,Application Bug,Medium,Backend Team
+3011,page loading delay,Performance,Low,Backend Team
+2031,reminder not triggered,Notification,High,Support Team
+2417,Export data option,Feature Request,Medium,Product Team
+258,Charged twice,Payment,Medium,Payments Team
+3178,Slow database queries,Performance,High,Backend Team
+315,Refund not processed,Payment,Low,Payments Team
+31,payment confirmation missing,Payment,High,Payments Team
+145,charged twice,Payment,High,Payments Team
+1887,Infrastructure issue,Infrastructure,Medium,DevOps Team
+3378,how are you,OUT_OF_SCOPE,Low,N/A
+2804,slow database queries,Performance,Low,Backend Team
+1054,Visual bug,UI Bug,Low,Frontend Team
+808,icons misaligned,UI Bug,Medium,Frontend Team
+316,refund not processed,Payment,Medium,Payments Team
+3241,hello,OUT_OF_SCOPE,Low,N/A
+2936,Lag in application,Performance,Low,Backend Team
+1810,memory leak,Infrastructure,Medium,DevOps Team
+1552,Function not available,Application Bug,Medium,Backend Team
+184,Payment failed,Payment,Medium,Payments Team
+3304,just saying hi,OUT_OF_SCOPE,Low,N/A
+1625,disk full,Infrastructure,Low,DevOps Team
+1613,infrastructure issue,Infrastructure,Medium,DevOps Team
+1433,Feature not working,Application Bug,Critical,Backend Team
+1617,Memory leak,Infrastructure,Low,DevOps Team
+2660,customizable dashboard,Feature Request,Medium,Product Team
+597,C@nnot sign in,Authentication,Low,Auth Team
+3330,how are you,OUT_OF_SCOPE,Low,N/A
+2391,SMS not sent,Notification,Medium,Support Team
+1588,app hangs on start,Application Bug,Low,Backend Team
+1045,Button not click@bl3,UI Bug,Medium,Frontend Team
+1732,Server down,Infrastructure,High,DevOps Team
+2972,slow response time,Performance,Low,Backend Team
+1396,Application stops,Application Bug,Low,Backend Team
+2096,Push f@ils on Android,Notification,Medium,Support Team
+1478,Data not saving,Application Bug,Critical,Backend Team
+595,OTP not received,Authentication,Medium,Auth Team
+3228,what is your name,OUT_OF_SCOPE,Low,N/A
+765,Account verification failed,Authentication,Medium,Auth Team
+839,Interface glitch,UI Bug,Medium,Frontend Team
+806,Icons misaligned,UI Bug,High,Frontend Team
+2156,alert shows error,Notification,Medium,Support Team
+3118,P@g3 lo@ding d3l@y,Performance,Medium,Backend Team
+230,Payment didn't go through,Payment,Low,Payments Team
+3278,random text,OUT_OF_SCOPE,Low,N/A
+2914,Lag in application,Performance,Critical,Backend Team
+1405,function not available,Application Bug,Low,Backend Team
+440,login failed,Authentication,Low,Auth Team
+2537,export data option,Feature Request,High,Product Team
+1272,Unexpected error,Application Bug,Low,Backend Team
+2765,Integration with X service,Feature Request,Medium,Product Team
+1165,ui misaligned,UI Bug,High,Frontend Team
+1000,Scr33n l@yout brok3n,UI Bug,Medium,Frontend Team
+840,Responsive design issue,UI Bug,Medium,Frontend Team
+2906,Page freezes,Performance,Low,Backend Team
+777,two-factor auth failed,Authentication,Critical,Auth Team
+1729,Memory leak,Infrastructure,Low,DevOps Team
+1968,Server down,Infrastructure,Low,DevOps Team
+2624,Need enhancement,Feature Request,Medium,Product Team
+552,Login timeout,Authentication,Low,Auth Team
+890,scrollbar missing,UI Bug,Low,Frontend Team
+2708,Customizable dashboard,Feature Request,Critical,Product Team
+81,transaction not completed,Payment,Medium,Payments Team
+818,Screen layout broken,UI Bug,Medium,Frontend Team
+2806,Page loading delay,Performance,High,Backend Team
+94,Cannot add card,Payment,Critical,Payments Team
+743,Account verification failed,Authentication,Medium,Auth Team
+2709,Add dark mode,Feature Request,Low,Product Team
+3036,Lag in application,Performance,Medium,Backend Team
+439,Cannot change password,Authentication,Medium,Auth Team
+791,Login failed,Authentication,Medium,Auth Team
+433,cannot change password,Authentication,High,Auth Team
+1062,Responsive design issue,UI Bug,Medium,Frontend Team
+603,Unable to login,Authentication,Medium,Auth Team
+2017,Push fails on Android,Notification,Medium,Support Team
+2432,@dd n3w option,Feature Request,Medium,Product Team
+2589,Request new feature,Feature Request,Medium,Product Team
+677,@ccount v3rific@tion f@il3d,Authentication,Low,Auth Team
+3336,just saying hi,OUT_OF_SCOPE,Low,N/A
+2148,push notification failed,Notification,Critical,Support Team
+1633,Infrastructure issue,Infrastructure,Critical,DevOps Team
+462,Unable to login,Authentication,High,Auth Team
+1785,High CPU usage,Infrastructure,Medium,DevOps Team
+3124,P@g3 fr33z3s,Performance,Critical,Backend Team
+2462,Add dark mode,Feature Request,Low,Product Team
+2414,product improvement,Feature Request,High,Product Team
+1321,feature not working,Application Bug,Low,Backend Team
+858,scrollbar missing,UI Bug,High,Frontend Team
+1074,scrollbar missing,UI Bug,Low,Frontend Team
+3275,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2878,Page loading delay,Performance,Low,Backend Team
+1072,Interface glitch,UI Bug,High,Frontend Team
+359,unable to pay,Payment,Low,Payments Team
+167,Refund not processed,Payment,Low,Payments Team
+2687,Additional reporting,Feature Request,Medium,Product Team
+2651,Request new feature,Feature Request,High,Product Team
+882,Wrong color scheme,UI Bug,Medium,Frontend Team
+3170,CPU spikes,Performance,Medium,Backend Team
+719,account verification failed,Authentication,Low,Auth Team
+943,Menu not responding,UI Bug,High,Frontend Team
+1362,Bug in @pplic@tion,Application Bug,High,Backend Team
+2481,need enhancement,Feature Request,Medium,Product Team
+299,Payment didn't go through,Payment,Low,Payments Team
+782,Cannot change password,Authentication,Low,Auth Team
+2724,Request new feature,Feature Request,Medium,Product Team
+1872,Memory leak,Infrastructure,Medium,DevOps Team
+3439,thank you,OUT_OF_SCOPE,Low,N/A
+2399,alerts not sent,Notification,Medium,Support Team
+3132,Performance degradation,Performance,Low,Backend Team
+2754,Export data option,Feature Request,Medium,Product Team
+1695,high cpu usage,Infrastructure,Critical,DevOps Team
+1430,bug in application,Application Bug,High,Backend Team
+403,Cannot sign in,Authentication,High,Auth Team
+1314,Error message displayed,Application Bug,High,Backend Team
+3119,Long w@it tim3,Performance,Critical,Backend Team
+2219,Alerts not sent,Notification,Low,Support Team
+175,transaction error,Payment,Low,Payments Team
+290,charged twice,Payment,Medium,Payments Team
+2385,push notific@tion f@il3d,Notification,High,Support Team
+1593,App closes unexpectedly,Application Bug,Critical,Backend Team
+933,Button not clickable,UI Bug,Low,Frontend Team
+986,scrollbar missing,UI Bug,Low,Frontend Team
+1555,Unexpected error,Application Bug,Low,Backend Team
+332,payment didn't go through,Payment,Medium,Payments Team
+197,transaction error,Payment,Low,Payments Team
+1996,Server down,Infrastructure,Critical,DevOps Team
+3026,performance issue,Performance,Medium,Backend Team
+103,transaction error,Payment,High,Payments Team
+1469,feature not working,Application Bug,Low,Backend Team
+868,UI misaligned,UI Bug,Medium,Frontend Team
+2439,Export data option,Feature Request,Low,Product Team
+240,Payment didn't go through,Payment,Medium,Payments Team
+3102,CPU spikes,Performance,Medium,Backend Team
+2471,product improvement,Feature Request,Medium,Product Team
+1755,High CPU usage,Infrastructure,Medium,DevOps Team
+600,Two-factor auth failed,Authentication,Low,Auth Team
+2180,Push fails on Android,Notification,Low,Support Team
+811,UI misaligned,UI Bug,High,Frontend Team
+45,Payment gateway issue,Payment,High,Payments Team
+1212,Bug in application,Application Bug,High,Backend Team
+415,cannot sign in,Authentication,High,Auth Team
+326,Transaction error,Payment,High,Payments Team
+2352,Notification sound missing,Notification,High,Support Team
+280,Invoice not generated,Payment,Low,Payments Team
+3087,Lag in application,Performance,Low,Backend Team
+692,OTP not received,Authentication,Medium,Auth Team
+1603,Disk full,Infrastructure,Low,DevOps Team
+59,Unable to pay,Payment,High,Payments Team
+1614,Database error,Infrastructure,Low,DevOps Team
+1870,Latency high,Infrastructure,High,DevOps Team
+1831,S3rv3r out@g3,Infrastructure,High,DevOps Team
+1540,Application stops,Application Bug,High,Backend Team
+875,ui misaligned,UI Bug,Medium,Frontend Team
+3240,just saying hi,OUT_OF_SCOPE,Low,N/A
+2623,Int3gr@tion with X s3rvic3,Feature Request,Medium,Product Team
+3382,random text,OUT_OF_SCOPE,Low,N/A
+2616,Additional reporting,Feature Request,Low,Product Team
+1546,Function not available,Application Bug,High,Backend Team
+2331,OTP delayed,Notification,High,Support Team
+666,cannot change password,Authentication,Low,Auth Team
+2929,High memory usage,Performance,High,Backend Team
+189,Cannot add card,Payment,Low,Payments Team
+1284,Data not saving,Application Bug,Low,Backend Team
+606,Login timeout,Authentication,Medium,Auth Team
+1714,Database error,Infrastructure,Low,DevOps Team
+898,Dropdown not working,UI Bug,Low,Frontend Team
+241,Payment didn't go through,Payment,Medium,Payments Team
+1612,cannot connect to server,Infrastructure,Low,DevOps Team
+323,Transaction not completed,Payment,Low,Payments Team
+819,Dropdown not working,UI Bug,Low,Frontend Team
+1379,App closes unexpectedly,Application Bug,Medium,Backend Team
+1566,App freezes,Application Bug,Critical,Backend Team
+2054,reminder not triggered,Notification,Medium,Support Team
+1176,Wrong color scheme,UI Bug,Low,Frontend Team
+2029,Push fails on Android,Notification,High,Support Team
+1899,cannot connect to server,Infrastructure,Medium,DevOps Team
+153,unable to pay,Payment,Medium,Payments Team
+1129,UI misaligned,UI Bug,Medium,Frontend Team
+1147,Responsive design issue,UI Bug,Low,Frontend Team
+977,responsive design issue,UI Bug,Medium,Frontend Team
+2921,slow database queries,Performance,Low,Backend Team
+257,payment failed,Payment,Medium,Payments Team
+528,Account v3rific@tion f@il3d,Authentication,Medium,Auth Team
+1654,database error,Infrastructure,Low,DevOps Team
+444,login failed,Authentication,Medium,Auth Team
+2553,Customizable dashboard,Feature Request,High,Product Team
+1715,Cannot connect to server,Infrastructure,Critical,DevOps Team
+2179,Reminder not triggered,Notification,Low,Support Team
+1602,Service unavailable,Infrastructure,Low,DevOps Team
+2012,message not delivered,Notification,High,Support Team
+179,charged twice,Payment,Medium,Payments Team
+1776,M3mory l3@k,Infrastructure,Critical,DevOps Team
+2246,notification sound missing,Notification,Medium,Support Team
+412,Login timeout,Authentication,Low,Auth Team
+722,Cannot sign in,Authentication,Medium,Auth Team
+2013,Reminder not triggered,Notification,Medium,Support Team
+965,UI misaligned,UI Bug,High,Frontend Team
+1579,Bug in application,Application Bug,High,Backend Team
+2590,Add new option,Feature Request,Medium,Product Team
+3323,tell me a joke,OUT_OF_SCOPE,Low,N/A
+737,Login timeout,Authentication,Medium,Auth Team
+15,Tr@ns@ction 3rror,Payment,Medium,Payments Team
+1030,UI misaligned,UI Bug,High,Frontend Team
+174,Billing mismatch,Payment,High,Payments Team
+496,Account locked,Authentication,High,Auth Team
+3150,System sluggish,Performance,Medium,Backend Team
+1878,Latency high,Infrastructure,Medium,DevOps Team
+1111,UI misaligned,UI Bug,Medium,Frontend Team
+1048,Text overlapping,UI Bug,Low,Frontend Team
+2109,Email not received,Notification,High,Support Team
+2164,OTP delayed,Notification,Low,Support Team
+3434,how are you,OUT_OF_SCOPE,Low,N/A
+3235,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1787,server down,Infrastructure,Medium,DevOps Team
+1692,Memory leak,Infrastructure,Critical,DevOps Team
+2713,Need enhancement,Feature Request,Low,Product Team
+1585,App closes unexpectedly,Application Bug,Medium,Backend Team
+1279,Feature not working,Application Bug,Medium,Backend Team
+2060,Delayed notification,Notification,Medium,Support Team
+64,C@nnot @dd c@rd,Payment,Medium,Payments Team
+267,Charged twice,Payment,Low,Payments Team
+487,OTP not received,Authentication,Medium,Auth Team
+545,Two-factor auth failed,Authentication,Medium,Auth Team
+158,Payment failed,Payment,Medium,Payments Team
+1973,Cannot connect to server,Infrastructure,Low,DevOps Team
+2772,Integration with X service,Feature Request,High,Product Team
+2280,push fails on android,Notification,High,Support Team
+255,unable to pay,Payment,Medium,Payments Team
+2341,Alert shows error,Notification,Critical,Support Team
+2384,Push notification failed,Notification,Medium,Support Team
+1498,@pp fr33z3s,Application Bug,Low,Backend Team
+3099,System sluggish,Performance,Low,Backend Team
+125,invoice not generated,Payment,High,Payments Team
+3117,Performance degradation,Performance,Critical,Backend Team
+264,Cannot add card,Payment,Medium,Payments Team
+579,Authentication error,Authentication,Critical,Auth Team
+2378,message not delivered,Notification,Medium,Support Team
+1667,Server down,Infrastructure,Medium,DevOps Team
+880,Dropdown not working,UI Bug,Critical,Frontend Team
+1570,App crashes,Application Bug,Low,Backend Team
+2803,Lag in application,Performance,High,Backend Team
+1594,app hangs on start,Application Bug,Medium,Backend Team
+3096,Performance degradation,Performance,Low,Backend Team
+411,Login failed,Authentication,Medium,Auth Team
+89,Refund not processed,Payment,High,Payments Team
+2097,Alerts not sent,Notification,Low,Support Team
+2579,Product improvement,Feature Request,Low,Product Team
+3282,how are you,OUT_OF_SCOPE,Low,N/A
+756,otp not received,Authentication,Medium,Auth Team
+2340,message not delivered,Notification,Medium,Support Team
+2145,delayed notification,Notification,Medium,Support Team
+1643,network failure,Infrastructure,Medium,DevOps Team
+1018,scrollbar missing,UI Bug,Medium,Frontend Team
+2994,app slow,Performance,Medium,Backend Team
+121,Billing mismatch,Payment,Medium,Payments Team
+2336,Alerts not sent,Notification,Medium,Support Team
+3021,page freezes,Performance,Medium,Backend Team
+464,OTP not received,Authentication,Critical,Auth Team
+1484,Function not @v@il@bl3,Application Bug,Medium,Backend Team
+2300,Notification missing,Notification,Medium,Support Team
+3273,hello,OUT_OF_SCOPE,Low,N/A
+926,Visual bug,UI Bug,Low,Frontend Team
+2543,Request new feature,Feature Request,High,Product Team
+2299,Notification sound missing,Notification,Critical,Support Team
+2243,sms not s3nt,Notification,High,Support Team
+275,Invoice not generated,Payment,Low,Payments Team
+1378,App closes unexpectedly,Application Bug,High,Backend Team
+110,Payment gateway issue,Payment,Medium,Payments Team
+1462,App freezes,Application Bug,Medium,Backend Team
+679,Two-factor auth failed,Authentication,Medium,Auth Team
+215,Payment failed,Payment,Medium,Payments Team
+2771,feature suggestion,Feature Request,Medium,Product Team
+1271,app freezes,Application Bug,High,Backend Team
+3073,App slow,Performance,Medium,Backend Team
+963,Dropdown not working,UI Bug,High,Frontend Team
+3267,tell me a joke,OUT_OF_SCOPE,Low,N/A
+369,Cannot add card,Payment,Low,Payments Team
+2910,CPU spikes,Performance,Low,Backend Team
+2610,Additional reporting,Feature Request,Medium,Product Team
+894,Visual bug,UI Bug,Low,Frontend Team
+2231,push notification failed,Notification,High,Support Team
+1581,App hangs on start,Application Bug,Medium,Backend Team
+1616,Service unavailable,Infrastructure,Medium,DevOps Team
+1353,app hangs on start,Application Bug,Low,Backend Team
+1537,app freezes,Application Bug,Critical,Backend Team
+480,Login failed,Authentication,Medium,Auth Team
+1804,memory leak,Infrastructure,Low,DevOps Team
+46,un@bl3 to p@y,Payment,Medium,Payments Team
+681,Account verification failed,Authentication,High,Auth Team
+611,account locked,Authentication,Critical,Auth Team
+2777,Request new feature,Feature Request,Medium,Product Team
+843,interface glitch,UI Bug,High,Frontend Team
+219,unable to pay,Payment,Medium,Payments Team
+1627,Service unavailable,Infrastructure,Medium,DevOps Team
+512,Authentication error,Authentication,Medium,Auth Team
+1660,Disk full,Infrastructure,Critical,DevOps Team
+2035,Message not delivered,Notification,Low,Support Team
+2595,Product improvement,Feature Request,Low,Product Team
+3283,tell me a joke,OUT_OF_SCOPE,Low,N/A
+333,invoice not generated,Payment,Low,Payments Team
+252,payment didn't go through,Payment,High,Payments Team
+355,unable to pay,Payment,Critical,Payments Team
+991,Icons mis@lign3d,UI Bug,Low,Frontend Team
+3334,random text,OUT_OF_SCOPE,Low,N/A
+3162,app slow,Performance,Medium,Backend Team
+2814,App slow,Performance,Medium,Backend Team
+2647,Integration with X service,Feature Request,Low,Product Team
+1407,@pp h@ngs on st@rt,Application Bug,Low,Backend Team
+1316,app freezes,Application Bug,Critical,Backend Team
+2986,Lag in application,Performance,Medium,Backend Team
+1727,Service unavailable,Infrastructure,Critical,DevOps Team
+622,OTP not received,Authentication,Low,Auth Team
+2683,Request new feature,Feature Request,Medium,Product Team
+2898,Slow database queries,Performance,Medium,Backend Team
+2663,@ddition@l r3porting,Feature Request,Low,Product Team
+409,Cannot sign in,Authentication,High,Auth Team
+2380,m3ss@g3 not d3liv3r3d,Notification,High,Support Team
+2488,Request new feature,Feature Request,Low,Product Team
+1205,Un3xp3ct3d 3rror,Application Bug,Medium,Backend Team
+2251,Delayed notification,Notification,Low,Support Team
+1117,icons misaligned,UI Bug,Medium,Frontend Team
+1337,Feature not working,Application Bug,Medium,Backend Team
+2182,Push notification failed,Notification,Medium,Support Team
+1,payment confirmation missing,Payment,High,Payments Team
+706,password reset issue,Authentication,Low,Auth Team
+2628,integration with x service,Feature Request,Medium,Product Team
+3309,good morning,OUT_OF_SCOPE,Low,N/A
+2598,Add new option,Feature Request,Low,Product Team
+2025,alert shows error,Notification,Low,Support Team
+1107,Interface glitch,UI Bug,Medium,Frontend Team
+655,Cannot sign in,Authentication,High,Auth Team
+424,Account locked,Authentication,Medium,Auth Team
+1750,Network failure,Infrastructure,Low,DevOps Team
+786,Authentication error,Authentication,High,Auth Team
+2163,Em@il not r3c3iv3d,Notification,High,Support Team
+574,Unable to login,Authentication,Medium,Auth Team
+212,p@ym3nt didn't go through,Payment,Medium,Payments Team
+2092,Notific@tion missing,Notification,Low,Support Team
+1832,Load balancer error,Infrastructure,High,DevOps Team
+347,Payment failed,Payment,Low,Payments Team
+271,cannot add card,Payment,Medium,Payments Team
+2935,Lag in application,Performance,High,Backend Team
+2457,add new option,Feature Request,High,Product Team
+2501,New functionality request,Feature Request,Critical,Product Team
+325,R3fund not proc3ss3d,Payment,High,Payments Team
+3163,Slow response time,Performance,Medium,Backend Team
+150,Un@bl3 to p@y,Payment,Medium,Payments Team
+2463,need enhancement,Feature Request,Medium,Product Team
+176,Invoic3 not g3n3r@t3d,Payment,Medium,Payments Team
+279,Invoice not generated,Payment,Low,Payments Team
+3184,Slow database queries,Performance,Medium,Backend Team
+1816,database error,Infrastructure,Medium,DevOps Team
+1794,Memory leak,Infrastructure,High,DevOps Team
+2662,N3w function@lity r3qu3st,Feature Request,Low,Product Team
+928,ui misaligned,UI Bug,Medium,Frontend Team
+1012,Menu not responding,UI Bug,Low,Frontend Team
+2190,Alert shows error,Notification,Medium,Support Team
+34,Tr@ns@ction not compl3t3d,Payment,Low,Payments Team
+180,payment gateway issue,Payment,High,Payments Team
+1652,service unavailable,Infrastructure,Low,DevOps Team
+766,Session expired,Authentication,Medium,Auth Team
+417,Cannot change password,Authentication,Low,Auth Team
+1749,network failure,Infrastructure,Low,DevOps Team
+2760,feature suggestion,Feature Request,High,Product Team
+248,transaction not completed,Payment,Critical,Payments Team
+1840,Database error,Infrastructure,High,DevOps Team
+757,Password reset issue,Authentication,Medium,Auth Team
+1814,infrastructure issue,Infrastructure,High,DevOps Team
+2924,performance issue,Performance,Medium,Backend Team
+2677,feature suggestion,Feature Request,Critical,Product Team
+1713,load balancer error,Infrastructure,Low,DevOps Team
+1676,Load balancer error,Infrastructure,High,DevOps Team
+2630,Feature suggestion,Feature Request,Medium,Product Team
+1576,Application stops,Application Bug,Low,Backend Team
+2260,Push fails on Android,Notification,Medium,Support Team
+1488,Application stops,Application Bug,Critical,Backend Team
+2769,More filters,Feature Request,Medium,Product Team
+1214,Data not saving,Application Bug,Medium,Backend Team
+2688,request new feature,Feature Request,High,Product Team
+431,cannot change password,Authentication,High,Auth Team
+450,otp not received,Authentication,High,Auth Team
+1104,Visu@l bug,UI Bug,Medium,Frontend Team
+1162,UI misaligned,UI Bug,High,Frontend Team
+2794,Add dark mode,Feature Request,Low,Product Team
+2715,Need enhancement,Feature Request,High,Product Team
+1160,Text overlapping,UI Bug,Low,Frontend Team
+1135,Wrong color scheme,UI Bug,Low,Frontend Team
+434,Two-factor auth failed,Authentication,Low,Auth Team
+539,Login timeout,Authentication,Medium,Auth Team
+372,r3fund not proc3ss3d,Payment,Low,Payments Team
+2832,Page freezes,Performance,Low,Backend Team
+2064,Alerts not sent,Notification,Medium,Support Team
+555,unable to login,Authentication,Medium,Auth Team
+565,account locked,Authentication,High,Auth Team
+2852,Page loading delay,Performance,High,Backend Team
+2515,Product improvement,Feature Request,Medium,Product Team
+2998,High memory usage,Performance,Critical,Backend Team
+1175,Wrong color scheme,UI Bug,Critical,Frontend Team
+247,Tr@ns@ction not compl3t3d,Payment,Medium,Payments Team
+1994,Network failure,Infrastructure,Medium,DevOps Team
+1363,Unexpected error,Application Bug,Medium,Backend Team
+1874,load balancer error,Infrastructure,Low,DevOps Team
+745,Cannot sign in,Authentication,Low,Auth Team
+2974,Performance degradation,Performance,Low,Backend Team
+2313,Push fails on Android,Notification,Medium,Support Team
+1106,Button not clickable,UI Bug,Low,Frontend Team
+2081,Notification sound missing,Notification,Critical,Support Team
+2830,page freezes,Performance,Low,Backend Team
+1357,App crashes,Application Bug,Low,Backend Team
+680,Account lock3d,Authentication,High,Auth Team
+946,Button not clickable,UI Bug,Medium,Frontend Team
+1408,function not available,Application Bug,Medium,Backend Team
+1371,App crashes,Application Bug,High,Backend Team
+486,unable to login,Authentication,Medium,Auth Team
+2541,Product improvement,Feature Request,Medium,Product Team
+2479,Need enhancement,Feature Request,High,Product Team
+1993,High CPU usage,Infrastructure,Medium,DevOps Team
+1724,load balancer error,Infrastructure,Low,DevOps Team
+1056,Menu not responding,UI Bug,Medium,Frontend Team
+558,account verification failed,Authentication,Medium,Auth Team
+1351,Error message displayed,Application Bug,Medium,Backend Team
+2491,More filters,Feature Request,High,Product Team
+1812,Network failure,Infrastructure,Low,DevOps Team
+810,M3nu not r3sponding,UI Bug,Medium,Frontend Team
+1361,App clos3s un3xp3ct3dly,Application Bug,Medium,Backend Team
+1868,Server down,Infrastructure,Medium,DevOps Team
+1463,un3xp3ct3d 3rror,Application Bug,Critical,Backend Team
+1821,Memory leak,Infrastructure,High,DevOps Team
+297,cannot add card,Payment,Medium,Payments Team
+2829,CPU spikes,Performance,Low,Backend Team
+508,Cannot change password,Authentication,Medium,Auth Team
+3051,app slow,Performance,High,Backend Team
+2648,integration with x service,Feature Request,Medium,Product Team
+2125,message not delivered,Notification,High,Support Team
+3256,just saying hi,OUT_OF_SCOPE,Low,N/A
+1766,S3rv3r out@g3,Infrastructure,Medium,DevOps Team
+1728,service unavailable,Infrastructure,High,DevOps Team
+3316,what is your name,OUT_OF_SCOPE,Low,N/A
+848,m3nu not r3sponding,UI Bug,Medium,Frontend Team
+2274,OTP delayed,Notification,Low,Support Team
+1024,Screen layout broken,UI Bug,Low,Frontend Team
+1398,App closes unexpectedly,Application Bug,Critical,Backend Team
+841,T3xt ov3rl@pping,UI Bug,Medium,Frontend Team
+694,Login timeout,Authentication,High,Auth Team
+3231,thank you,OUT_OF_SCOPE,Low,N/A
+1098,Text overlapping,UI Bug,Medium,Frontend Team
+26,Unable to pay,Payment,Medium,Payments Team
+2836,app slow,Performance,Medium,Backend Team
+2177,notification missing,Notification,Low,Support Team
+3292,what is your name,OUT_OF_SCOPE,Low,N/A
+1974,Memory leak,Infrastructure,Critical,DevOps Team
+3144,Page freezes,Performance,High,Backend Team
+2802,Page freezes,Performance,Medium,Backend Team
+68,Refund not processed,Payment,Critical,Payments Team
+2339,alert shows error,Notification,High,Support Team
+1663,High CPU usage,Infrastructure,Medium,DevOps Team
+1564,Function not available,Application Bug,Medium,Backend Team
+966,Scrollbar missing,UI Bug,Low,Frontend Team
+2980,high memory usage,Performance,Medium,Backend Team
+32,Charged twice,Payment,Low,Payments Team
+2261,Alerts not sent,Notification,High,Support Team
+2497,export data option,Feature Request,Medium,Product Team
+3040,Slow response time,Performance,High,Backend Team
+3190,high m3mory us@g3,Performance,Medium,Backend Team
+344,P@ym3nt didn't go through,Payment,Low,Payments Team
+1753,S3rv3r down,Infrastructure,High,DevOps Team
+1422,app hangs on start,Application Bug,High,Backend Team
+2005,Alerts not sent,Notification,Low,Support Team
+3379,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2158,Push fails on Android,Notification,Low,Support Team
+2032,Reminder not triggered,Notification,Low,Support Team
+1152,Responsive design issue,UI Bug,Medium,Frontend Team
+799,Cannot change password,Authentication,Critical,Auth Team
+2705,additional reporting,Feature Request,High,Product Team
+2226,alerts not sent,Notification,High,Support Team
+2816,App slow,Performance,High,Backend Team
+577,password reset issue,Authentication,Low,Auth Team
+713,Login timeout,Authentication,Low,Auth Team
+2440,Add dark mode,Feature Request,Medium,Product Team
+529,cannot sign in,Authentication,Critical,Auth Team
+177,refund not processed,Payment,High,Payments Team
+2407,Export data option,Feature Request,Medium,Product Team
+423,Cannot change password,Authentication,Low,Auth Team
+3402,how are you,OUT_OF_SCOPE,Low,N/A
+2534,Customizable dashboard,Feature Request,Critical,Product Team
+2087,Alert shows error,Notification,High,Support Team
+613,Password reset issue,Authentication,Low,Auth Team
+3280,just saying hi,OUT_OF_SCOPE,Low,N/A
+3101,slow response time,Performance,Critical,Backend Team
+289,Payment confirmation missing,Payment,Medium,Payments Team
+795,authentication error,Authentication,High,Auth Team
+2286,notification sound missing,Notification,High,Support Team
+3327,thank you,OUT_OF_SCOPE,Low,N/A
+178,Transaction not completed,Payment,Medium,Payments Team
+1002,Visu@l bug,UI Bug,Medium,Frontend Team
+2695,Integration with X service,Feature Request,Medium,Product Team
+1544,Application stops,Application Bug,Low,Backend Team
+2360,push f@ils on @ndroid,Notification,Medium,Support Team
+371,Payment failed,Payment,Low,Payments Team
+2789,add dark mode,Feature Request,Medium,Product Team
+599,Cannot change password,Authentication,Medium,Auth Team
+2088,Email not received,Notification,Low,Support Team
+1393,unexpected error,Application Bug,Medium,Backend Team
+2356,Notification sound missing,Notification,Low,Support Team
+1952,Load balancer error,Infrastructure,Medium,DevOps Team
+1567,App freezes,Application Bug,Medium,Backend Team
+1481,app crashes,Application Bug,Medium,Backend Team
+2596,Customizable dashboard,Feature Request,Low,Product Team
+142,payment didn't go through,Payment,Critical,Payments Team
+1740,Load balancer error,Infrastructure,Low,DevOps Team
+1458,App h@ngs on st@rt,Application Bug,Low,Backend Team
+2288,notification missing,Notification,Medium,Support Team
+472,authentication error,Authentication,Medium,Auth Team
+2938,CPU spikes,Performance,Medium,Backend Team
+3224,just saying hi,OUT_OF_SCOPE,Low,N/A
+2703,Int3gr@tion with X s3rvic3,Feature Request,Critical,Product Team
+3405,good morning,OUT_OF_SCOPE,Low,N/A
+1678,latency high,Infrastructure,Low,DevOps Team
+2354,Notification missing,Notification,Medium,Support Team
+196,Payment failed,Payment,Medium,Payments Team
+533,Login failed,Authentication,Low,Auth Team
+1238,Unexpected error,Application Bug,Low,Backend Team
+2105,Alerts not sent,Notification,Medium,Support Team
+1426,Data not saving,Application Bug,Medium,Backend Team
+3005,cpu spikes,Performance,Medium,Backend Team
+3294,random text,OUT_OF_SCOPE,Low,N/A
+556,Account locked,Authentication,Medium,Auth Team
+1558,app freezes,Application Bug,Low,Backend Team
+2609,need enhancement,Feature Request,Medium,Product Team
+2899,Page loading delay,Performance,Medium,Backend Team
+2652,request new feature,Feature Request,Low,Product Team
+2608,Request new feature,Feature Request,Medium,Product Team
+632,Account locked,Authentication,Medium,Auth Team
+1499,Unexpected logout,Application Bug,Low,Backend Team
+3208,just saying hi,OUT_OF_SCOPE,Low,N/A
+163,Refund not processed,Payment,Low,Payments Team
+2504,Need enhancement,Feature Request,Medium,Product Team
+1813,N3twork f@ilur3,Infrastructure,Low,DevOps Team
+1672,Latency high,Infrastructure,Low,DevOps Team
+1512,App h@ngs on st@rt,Application Bug,Medium,Backend Team
+1491,error message displayed,Application Bug,Medium,Backend Team
+548,Password reset issue,Authentication,Medium,Auth Team
+863,Wrong color sch3m3,UI Bug,Medium,Frontend Team
+3285,good morning,OUT_OF_SCOPE,Low,N/A
+1451,F3@tur3 not working,Application Bug,Critical,Backend Team
+569,OTP not received,Authentication,Medium,Auth Team
+2026,Notification sound missing,Notification,Medium,Support Team
+1172,Icons misaligned,UI Bug,High,Frontend Team
+2860,high memory usage,Performance,Critical,Backend Team
+612,unable to login,Authentication,Low,Auth Team
+1489,App crashes,Application Bug,Critical,Backend Team
+3261,good morning,OUT_OF_SCOPE,Low,N/A
+2733,Add dark mode,Feature Request,Critical,Product Team
+870,Visu@l bug,UI Bug,Critical,Frontend Team
+2355,Push fails on Android,Notification,Critical,Support Team
+832,icons misaligned,UI Bug,Medium,Frontend Team
+582,Cannot change password,Authentication,Critical,Auth Team
+1865,Server outage,Infrastructure,Medium,DevOps Team
+813,Menu not responding,UI Bug,Medium,Frontend Team
+74,Payment didn't go through,Payment,Low,Payments Team
+49,Charged twice,Payment,Low,Payments Team
+3262,random text,OUT_OF_SCOPE,Low,N/A
+2222,alert shows error,Notification,High,Support Team
+803,Icons misaligned,UI Bug,Low,Frontend Team
+3072,performance issue,Performance,Medium,Backend Team
+1873,High CPU usage,Infrastructure,Critical,DevOps Team
+953,T3xt ov3rl@pping,UI Bug,High,Frontend Team
+2349,r3mind3r not trigg3r3d,Notification,Medium,Support Team
+1420,Application stops,Application Bug,Low,Backend Team
+3363,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3251,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1601,server down,Infrastructure,Medium,DevOps Team
+1619,Infrastructure issue,Infrastructure,Medium,DevOps Team
+573,unable to login,Authentication,Low,Auth Team
+747,Authentication error,Authentication,Low,Auth Team
+2997,High memory usage,Performance,High,Backend Team
+1075,Icons misaligned,UI Bug,Medium,Frontend Team
+1124,Visual bug,UI Bug,Medium,Frontend Team
+2611,Integration with X service,Feature Request,High,Product Team
+2692,Need enhancement,Feature Request,Medium,Product Team
+904,ui misaligned,UI Bug,Medium,Frontend Team
+2416,New functionality request,Feature Request,High,Product Team
+1903,Server outage,Infrastructure,Medium,DevOps Team
+2275,d3l@y3d notific@tion,Notification,Critical,Support Team
+2111,Delayed notification,Notification,High,Support Team
+3177,syst3m sluggish,Performance,Medium,Backend Team
+260,P@ym3nt g@t3w@y issu3,Payment,Medium,Payments Team
+3179,Performance degradation,Performance,Medium,Backend Team
+2448,add new option,Feature Request,Medium,Product Team
+3108,long wait time,Performance,Low,Backend Team
+2485,request new feature,Feature Request,Critical,Product Team
+1413,app hangs on start,Application Bug,High,Backend Team
+3238,random text,OUT_OF_SCOPE,Low,N/A
+2470,Integration with X service,Feature Request,Low,Product Team
+3127,slow response time,Performance,High,Backend Team
+2175,OTP delayed,Notification,Low,Support Team
+1158,Screen layout broken,UI Bug,Medium,Frontend Team
+888,screen layout broken,UI Bug,Critical,Frontend Team
+1403,unexpected error,Application Bug,Medium,Backend Team
+3143,Page loading delay,Performance,Medium,Backend Team
+1511,application stops,Application Bug,Low,Backend Team
+1895,Load balancer error,Infrastructure,Low,DevOps Team
+2043,Email not received,Notification,Medium,Support Team
+830,dropdown not working,UI Bug,Low,Frontend Team
+2731,Feature suggestion,Feature Request,Medium,Product Team
+2466,Need enhancement,Feature Request,High,Product Team
+1743,service unavailable,Infrastructure,Low,DevOps Team
+2622,Export data option,Feature Request,Medium,Product Team
+2833,Performance degradation,Performance,Medium,Backend Team
+109,Unable to pay,Payment,Low,Payments Team
+970,dropdown not working,UI Bug,Critical,Frontend Team
+2721,export data option,Feature Request,Medium,Product Team
+1656,disk full,Infrastructure,Low,DevOps Team
+319,invoice not generated,Payment,Medium,Payments Team
+60,invoice not generated,Payment,Low,Payments Team
+762,OTP not received,Authentication,Medium,Auth Team
+1296,Unexpected error,Application Bug,Medium,Backend Team
+1028,visual bug,UI Bug,High,Frontend Team
+2761,Export data option,Feature Request,Medium,Product Team
+3355,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2897,High memory usage,Performance,Critical,Backend Team
+1922,Server down,Infrastructure,Medium,DevOps Team
+3277,good morning,OUT_OF_SCOPE,Low,N/A
+2756,Product improvement,Feature Request,Medium,Product Team
+1118,Visual bug,UI Bug,High,Frontend Team
+2961,P@g3 lo@ding d3l@y,Performance,Medium,Backend Team
+728,unable to login,Authentication,Medium,Auth Team
+812,Icons misaligned,UI Bug,Medium,Frontend Team
+2542,N3w function@lity r3qu3st,Feature Request,High,Product Team
+221,invoice not generated,Payment,Medium,Payments Team
+3424,just saying hi,OUT_OF_SCOPE,Low,N/A
+583,Cannot change password,Authentication,Medium,Auth Team
+922,ui misaligned,UI Bug,Low,Frontend Team
+1114,screen layout broken,UI Bug,Critical,Frontend Team
+2649,Need enhancement,Feature Request,Medium,Product Team
+57,Unable to pay,Payment,Low,Payments Team
+188,transaction not completed,Payment,Low,Payments Team
+1961,d@t@b@s3 3rror,Infrastructure,Critical,DevOps Team
+2326,Alert shows error,Notification,High,Support Team
+930,Responsive design issue,UI Bug,Low,Frontend Team
+469,Authentication error,Authentication,High,Auth Team
+1053,Dropdown not working,UI Bug,Critical,Frontend Team
+2632,Add dark mode,Feature Request,Medium,Product Team
+227,payment didn't go through,Payment,Critical,Payments Team
+536,cannot sign in,Authentication,Critical,Auth Team
+1621,Load balancer error,Infrastructure,Low,DevOps Team
+2233,Message not delivered,Notification,Medium,Support Team
+1115,Screen layout broken,UI Bug,Medium,Frontend Team
+1867,database error,Infrastructure,High,DevOps Team
+2415,additional reporting,Feature Request,Critical,Product Team
+1992,Disk full,Infrastructure,Medium,DevOps Team
+3265,hello,OUT_OF_SCOPE,Low,N/A
+1475,error message displayed,Application Bug,Low,Backend Team
+70,r3fund not proc3ss3d,Payment,Low,Payments Team
+735,Two-factor auth failed,Authentication,Low,Auth Team
+2376,r3mind3r not trigg3r3d,Notification,Low,Support Team
+3126,Slow database queries,Performance,Medium,Backend Team
+3015,High memory usage,Performance,Low,Backend Team
+377,Payment confirmation missing,Payment,Medium,Payments Team
+437,c@nnot sign in,Authentication,Critical,Auth Team
+2316,Email not received,Notification,Critical,Support Team
+3200,High memory usage,Performance,Medium,Backend Team
+2100,Message not delivered,Notification,Medium,Support Team
+209,Payment gateway issue,Payment,Low,Payments Team
+3054,cpu spikes,Performance,Low,Backend Team
+566,Two-factor auth failed,Authentication,Critical,Auth Team
+314,Invoice not generated,Payment,Medium,Payments Team
+602,login timeout,Authentication,Low,Auth Team
+234,Transaction error,Payment,Medium,Payments Team
+860,ui misaligned,UI Bug,Low,Frontend Team
+2788,add dark mode,Feature Request,Low,Product Team
+1653,Database error,Infrastructure,Low,DevOps Team
+13,Billing mismatch,Payment,Medium,Payments Team
+112,Cannot add card,Payment,Medium,Payments Team
+1781,high cpu usage,Infrastructure,Low,DevOps Team
+1823,Network failure,Infrastructure,Medium,DevOps Team
+2792,New functionality request,Feature Request,High,Product Team
+1757,Infrastructure issue,Infrastructure,Low,DevOps Team
+1875,latency high,Infrastructure,Low,DevOps Team
+2130,delayed notification,Notification,Medium,Support Team
+473,Login timeout,Authentication,Critical,Auth Team
+1290,Error message displayed,Application Bug,Low,Backend Team
+1916,Latency high,Infrastructure,Medium,DevOps Team
+3433,hello,OUT_OF_SCOPE,Low,N/A
+3122,Slow database queries,Performance,Low,Backend Team
+3347,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3385,hello,OUT_OF_SCOPE,Low,N/A
+950,Icons misaligned,UI Bug,High,Frontend Team
+2187,D3l@y3d notific@tion,Notification,High,Support Team
+1273,App closes unexpectedly,Application Bug,High,Backend Team
+656,Login timeout,Authentication,Medium,Auth Team
+1547,Bug in application,Application Bug,High,Backend Team
+362,billing mismatch,Payment,Medium,Payments Team
+136,Transaction error,Payment,Low,Payments Team
+1761,load balancer error,Infrastructure,Low,DevOps Team
+2495,Feature suggestion,Feature Request,High,Product Team
+1105,ui mis@lign3d,UI Bug,Medium,Frontend Team
+2597,Additional reporting,Feature Request,Medium,Product Team
+367,payment didn't go through,Payment,Low,Payments Team
+2132,SMS not sent,Notification,Critical,Support Team
+2024,Notification sound missing,Notification,Low,Support Team
+30,Payment gateway issue,Payment,Medium,Payments Team
+2866,lag in application,Performance,Low,Backend Team
+23,Payment didn't go through,Payment,Critical,Payments Team
+1638,Latency high,Infrastructure,Medium,DevOps Team
+2743,F3@tur3 sugg3stion,Feature Request,Critical,Product Team
+1035,Icons misaligned,UI Bug,Low,Frontend Team
+1269,App closes unexpectedly,Application Bug,High,Backend Team
+696,Account locked,Authentication,Low,Auth Team
+2782,more filters,Feature Request,Low,Product Team
+701,Unable to login,Authentication,High,Auth Team
+421,Two-factor auth failed,Authentication,Medium,Auth Team
+683,Login timeout,Authentication,Medium,Auth Team
+2452,add new option,Feature Request,Medium,Product Team
+461,two-factor auth failed,Authentication,Medium,Auth Team
+44,Payment didn't go through,Payment,Medium,Payments Team
+88,Charged twice,Payment,High,Payments Team
+1447,data not saving,Application Bug,Medium,Backend Team
+1765,Service unavailable,Infrastructure,High,DevOps Team
+2853,CPU spikes,Performance,High,Backend Team
+562,Session expired,Authentication,Critical,Auth Team
+283,P@ym3nt didn't go through,Payment,Medium,Payments Team
+1741,Service unavailable,Infrastructure,Medium,DevOps Team
+1748,S3rvic3 un@v@il@bl3,Infrastructure,Medium,DevOps Team
+2405,add new option,Feature Request,Low,Product Team
+3266,how are you,OUT_OF_SCOPE,Low,N/A
+1182,Dropdown not working,UI Bug,Low,Frontend Team
+466,OTP not received,Authentication,Medium,Auth Team
+2239,Push fails on Android,Notification,High,Support Team
+1468,App crashes,Application Bug,Medium,Backend Team
+534,Account verification failed,Authentication,Low,Auth Team
+2289,Push fails on Android,Notification,High,Support Team
+2911,Performance issue,Performance,Medium,Backend Team
+1193,Scrollbar missing,UI Bug,Medium,Frontend Team
+1058,Button not clickable,UI Bug,High,Frontend Team
+3258,how are you,OUT_OF_SCOPE,Low,N/A
+2741,more filters,Feature Request,High,Product Team
+2585,@ddition@l r3porting,Feature Request,Low,Product Team
+3205,good morning,OUT_OF_SCOPE,Low,N/A
+1092,Dropdown not working,UI Bug,Medium,Frontend Team
+3390,random text,OUT_OF_SCOPE,Low,N/A
+3397,good morning,OUT_OF_SCOPE,Low,N/A
+2365,push notific@tion f@il3d,Notification,Medium,Support Team
+1229,Bug in application,Application Bug,Medium,Backend Team
+638,session expired,Authentication,High,Auth Team
+3252,what is your name,OUT_OF_SCOPE,Low,N/A
+1023,dropdown not working,UI Bug,High,Frontend Team
+1109,Interface glitch,UI Bug,Medium,Frontend Team
+2514,Add new option,Feature Request,Critical,Product Team
+2767,Need enhancement,Feature Request,Low,Product Team
+3307,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1038,Dropdown not working,UI Bug,Medium,Frontend Team
+1780,Lo@d b@l@nc3r 3rror,Infrastructure,Medium,DevOps Team
+1252,Function not available,Application Bug,Low,Backend Team
+222,p@ym3nt didn't go through,Payment,Medium,Payments Team
+544,Password reset issue,Authentication,Medium,Auth Team
+2173,Notification missing,Notification,Medium,Support Team
+2467,Integration with X service,Feature Request,Medium,Product Team
+686,Session expired,Authentication,Medium,Auth Team
+3141,Page loading delay,Performance,Medium,Backend Team
+2213,push notification failed,Notification,Medium,Support Team
+2131,Push fails on Android,Notification,Medium,Support Team
+1374,data not saving,Application Bug,High,Backend Team
+1841,Server down,Infrastructure,Critical,DevOps Team
+790,Authentication error,Authentication,Low,Auth Team
+3038,CPU spikes,Performance,Medium,Backend Team
+2885,CPU spikes,Performance,Low,Backend Team
+2747,Customizable dashboard,Feature Request,Low,Product Team
+2099,Message not delivered,Notification,Critical,Support Team
+3229,good morning,OUT_OF_SCOPE,Low,N/A
+1911,Service unavailable,Infrastructure,Low,DevOps Team
+1033,Interface glitch,UI Bug,Medium,Frontend Team
+2094,M3ss@g3 not d3liv3r3d,Notification,Medium,Support Team
+273,Billing mismatch,Payment,Medium,Payments Team
+3217,hello,OUT_OF_SCOPE,Low,N/A
+522,Two-factor auth failed,Authentication,Medium,Auth Team
+523,Cannot sign in,Authentication,Critical,Auth Team
+2437,Add dark mode,Feature Request,Medium,Product Team
+1432,Bug in application,Application Bug,Low,Backend Team
+906,Wrong color scheme,UI Bug,Low,Frontend Team
+1262,App closes unexpectedly,Application Bug,Low,Backend Team
+351,Charged twice,Payment,Low,Payments Team
+1443,@pplic@tion stops,Application Bug,Medium,Backend Team
+1453,application stops,Application Bug,High,Backend Team
+1392,Unexpected logout,Application Bug,Medium,Backend Team
+2693,more filters,Feature Request,High,Product Team
+3328,just saying hi,OUT_OF_SCOPE,Low,N/A
+2659,customizable dashboard,Feature Request,Low,Product Team
+1174,wrong color scheme,UI Bug,Medium,Frontend Team
+652,Cannot sign in,Authentication,High,Auth Team
+2863,System sluggish,Performance,Medium,Backend Team
+1079,Screen layout broken,UI Bug,Low,Frontend Team
+3199,CPU spikes,Performance,Medium,Backend Team
+2973,Page loading delay,Performance,Low,Backend Team
+3191,Performance issue,Performance,High,Backend Team
+2646,New functionality request,Feature Request,High,Product Team
+1466,App hangs on start,Application Bug,Medium,Backend Team
+2079,Notification missing,Notification,Medium,Support Team
+1508,Data not saving,Application Bug,High,Backend Team
+169,Payment failed,Payment,Medium,Payments Team
+3111,system sluggish,Performance,Medium,Backend Team
+2141,Reminder not triggered,Notification,Medium,Support Team
+3195,Slow database queries,Performance,Low,Backend Team
+1085,Scrollbar missing,UI Bug,Medium,Frontend Team
+804,Text overlapping,UI Bug,Medium,Frontend Team
+1139,Dropdown not working,UI Bug,Low,Frontend Team
+463,Authentication error,Authentication,Medium,Auth Team
+1963,Server down,Infrastructure,Low,DevOps Team
+1237,Error message displayed,Application Bug,Medium,Backend Team
+2420,Integration with X service,Feature Request,Medium,Product Team
+1065,ui misaligned,UI Bug,Low,Frontend Team
+3269,good morning,OUT_OF_SCOPE,Low,N/A
+2128,Delayed notification,Notification,Low,Support Team
+2568,Customizable dashboard,Feature Request,Low,Product Team
+220,Billing mismatch,Payment,High,Payments Team
+368,cannot add card,Payment,Low,Payments Team
+2516,feature suggestion,Feature Request,Low,Product Team
+550,Account v3rific@tion f@il3d,Authentication,High,Auth Team
+2820,cpu spikes,Performance,High,Backend Team
+2461,New functionality request,Feature Request,Medium,Product Team
+1730,cannot connect to server,Infrastructure,Low,DevOps Team
+352,Unable to pay,Payment,High,Payments Team
+3104,App slow,Performance,Medium,Backend Team
+773,Unable to login,Authentication,Critical,Auth Team
+1510,Application stops,Application Bug,Medium,Backend Team
+2197,email not received,Notification,Low,Support Team
+491,Login timeout,Authentication,Medium,Auth Team
+3086,App slow,Performance,Low,Backend Team
+2718,New functionality request,Feature Request,Low,Product Team
+499,Unable to login,Authentication,High,Auth Team
+2104,SMS not s3nt,Notification,Low,Support Team
+211,Invoice not generated,Payment,Low,Payments Team
+2971,Page freezes,Performance,Low,Backend Team
+436,Account v3rific@tion f@il3d,Authentication,Medium,Auth Team
+651,Unable to login,Authentication,High,Auth Team
+228,Unable to pay,Payment,Low,Payments Team
+366,Unable to pay,Payment,Critical,Payments Team
+927,Wrong color scheme,UI Bug,Critical,Frontend Team
+1007,menu not responding,UI Bug,Low,Frontend Team
+2627,New functionality request,Feature Request,Critical,Product Team
+277,Payment gateway issue,Payment,Medium,Payments Team
+2291,message not delivered,Notification,High,Support Team
+645,session expired,Authentication,Medium,Auth Team
+1019,Responsive design issue,UI Bug,Medium,Frontend Team
+3254,random text,OUT_OF_SCOPE,Low,N/A
+2430,Mor3 filt3rs,Feature Request,Medium,Product Team
+408,Cannot change password,Authentication,Medium,Auth Team
+3027,High memory usage,Performance,Low,Backend Team
+2116,SMS not sent,Notification,High,Support Team
+2679,need enhancement,Feature Request,Medium,Product Team
+1095,icons misaligned,UI Bug,Medium,Frontend Team
+1081,Screen layout broken,UI Bug,Medium,Frontend Team
+2757,Integration with X service,Feature Request,Medium,Product Team
+3352,just saying hi,OUT_OF_SCOPE,Low,N/A
+845,Wrong color scheme,UI Bug,Low,Frontend Team
+8,Ch@rg3d twic3,Payment,Medium,Payments Team
+3171,Lag in application,Performance,Low,Backend Team
+2831,Performance issue,Performance,Critical,Backend Team
+1150,Responsive design issue,UI Bug,Low,Frontend Team
+1533,Unexpected error,Application Bug,Critical,Backend Team
+416,Two-factor auth failed,Authentication,Medium,Auth Team
+1256,Bug in application,Application Bug,Low,Backend Team
+1134,interface glitch,UI Bug,Medium,Frontend Team
+1043,Responsive design issue,UI Bug,Critical,Frontend Team
+1847,Cannot connect to server,Infrastructure,Medium,DevOps Team
+3207,thank you,OUT_OF_SCOPE,Low,N/A
+1223,@pplic@tion stops,Application Bug,High,Backend Team
+913,Responsive design issue,UI Bug,High,Frontend Team
+2285,reminder not triggered,Notification,High,Support Team
+945,screen layout broken,UI Bug,Critical,Frontend Team
+200,transaction error,Payment,Low,Payments Team
+2518,Add new option,Feature Request,Medium,Product Team
+1939,Infrastructure issue,Infrastructure,Medium,DevOps Team
+2310,Alerts not sent,Notification,Medium,Support Team
+802,wrong color scheme,UI Bug,Medium,Frontend Team
+2527,Request new feature,Feature Request,Low,Product Team
+1534,unexpected error,Application Bug,Low,Backend Team
+284,Payment confirmation missing,Payment,High,Payments Team
+2408,Add dark mode,Feature Request,Medium,Product Team
+232,Invoice not generated,Payment,High,Payments Team
+1211,Feature not working,Application Bug,Low,Backend Team
+1877,disk full,Infrastructure,Medium,DevOps Team
+3137,P3rform@nc3 d3gr@d@tion,Performance,Medium,Backend Team
+2562,Export data option,Feature Request,Medium,Product Team
+97,Payment gateway issue,Payment,Medium,Payments Team
+3302,random text,OUT_OF_SCOPE,Low,N/A
+2947,cpu spikes,Performance,Low,Backend Team
+1834,Disk full,Infrastructure,Low,DevOps Team
+2539,Product improvement,Feature Request,Medium,Product Team
+1428,App hangs on start,Application Bug,Medium,Backend Team
+2805,App slow,Performance,Critical,Backend Team
+3284,what is your name,OUT_OF_SCOPE,Low,N/A
+2967,page loading delay,Performance,Medium,Backend Team
+2934,cpu spikes,Performance,Medium,Backend Team
+2846,Slow response time,Performance,High,Backend Team
+105,Transaction not completed,Payment,Low,Payments Team
+2564,Product improvement,Feature Request,Medium,Product Team
+1424,error message displayed,Application Bug,Medium,Backend Team
+1026,UI misaligned,UI Bug,Low,Frontend Team
+1331,App freezes,Application Bug,Medium,Backend Team
+1227,App closes unexpectedly,Application Bug,High,Backend Team
+1221,App crashes,Application Bug,High,Backend Team
+1136,Wrong color scheme,UI Bug,High,Frontend Team
+2640,Add dark mode,Feature Request,Medium,Product Team
+3310,random text,OUT_OF_SCOPE,Low,N/A
+1796,Server down,Infrastructure,Low,DevOps Team
+1843,Server down,Infrastructure,Low,DevOps Team
+3088,page loading delay,Performance,Medium,Backend Team
+3232,just saying hi,OUT_OF_SCOPE,Low,N/A
+3359,thank you,OUT_OF_SCOPE,Low,N/A
+3128,System sluggish,Performance,Low,Backend Team
+1457,App hangs on start,Application Bug,Low,Backend Team
+2900,performance issue,Performance,Low,Backend Team
+995,icons mis@lign3d,UI Bug,Low,Frontend Team
+465,unable to login,Authentication,Low,Auth Team
+2381,delayed notification,Notification,High,Support Team
+3436,what is your name,OUT_OF_SCOPE,Low,N/A
+2773,Customizable dashboard,Feature Request,Low,Product Team
+2425,New functionality request,Feature Request,Medium,Product Team
+3270,random text,OUT_OF_SCOPE,Low,N/A
+1838,Disk full,Infrastructure,Low,DevOps Team
+213,Unable to pay,Payment,High,Payments Team
+1037,screen layout broken,UI Bug,Low,Frontend Team
+3331,tell me a joke,OUT_OF_SCOPE,Low,N/A
+901,Menu not responding,UI Bug,Low,Frontend Team
+1243,App crashes,Application Bug,Critical,Backend Team
+2400,Alert shows error,Notification,Low,Support Team
+742,S3ssion 3xpir3d,Authentication,High,Auth Team
+3186,App slow,Performance,High,Backend Team
+2678,Add new option,Feature Request,Low,Product Team
+2072,Message not delivered,Notification,High,Support Team
+510,OTP not received,Authentication,Medium,Auth Team
+598,login failed,Authentication,High,Auth Team
+1375,bug in application,Application Bug,Medium,Backend Team
+982,visual bug,UI Bug,High,Frontend Team
+2580,Addition@l r3porting,Feature Request,High,Product Team
+3034,system sluggish,Performance,Critical,Backend Team
+519,Password reset issue,Authentication,Medium,Auth Team
+2762,need enhancement,Feature Request,Low,Product Team
+768,two-factor auth failed,Authentication,Low,Auth Team
+1906,Cannot connect to server,Infrastructure,Medium,DevOps Team
+124,Transaction error,Payment,Medium,Payments Team
+1559,App closes unexpectedly,Application Bug,Critical,Backend Team
+1671,Server outage,Infrastructure,Medium,DevOps Team
+820,visual bug,UI Bug,Low,Frontend Team
+101,payment confirmation missing,Payment,High,Payments Team
+3031,Slow response time,Performance,Low,Backend Team
+3182,CPU spikes,Performance,Medium,Backend Team
+2634,integration with x service,Feature Request,Low,Product Team
+3012,long wait time,Performance,Medium,Backend Team
+1235,Feature not working,Application Bug,Medium,Backend Team
+2549,Need enhancement,Feature Request,Low,Product Team
+2758,Export data option,Feature Request,High,Product Team
+2444,product improvement,Feature Request,High,Product Team
+2670,Feature suggestion,Feature Request,High,Product Team
+983,Responsive design issue,UI Bug,High,Frontend Team
+457,Account locked,Authentication,Medium,Auth Team
+2572,Add dark mode,Feature Request,Low,Product Team
+2963,Slow database queries,Performance,High,Backend Team
+382,Payment gateway issue,Payment,Low,Payments Team
+3210,how are you,OUT_OF_SCOPE,Low,N/A
+3242,how are you,OUT_OF_SCOPE,Low,N/A
+2844,Lag in application,Performance,High,Backend Team
+1011,Visual bug,UI Bug,Medium,Frontend Team
+2712,More filters,Feature Request,Medium,Product Team
+3024,App slow,Performance,Low,Backend Team
+663,Cannot sign in,Authentication,Low,Auth Team
+1264,Feature not working,Application Bug,Critical,Backend Team
+3121,Slow database queries,Performance,High,Backend Team
+1339,feature not working,Application Bug,Low,Backend Team
+2487,Request new feature,Feature Request,Low,Product Team
+3134,Slow database queries,Performance,High,Backend Team
+2629,More filters,Feature Request,Critical,Product Team
+2284,Email not received,Notification,Low,Support Team
+846,Responsive design issue,UI Bug,Low,Frontend Team
+543,Un@bl3 to login,Authentication,Low,Auth Team
+1666,Lo@d b@l@nc3r 3rror,Infrastructure,Medium,DevOps Team
+2382,notification missing,Notification,Medium,Support Team
+3333,good morning,OUT_OF_SCOPE,Low,N/A
+1103,Text overlapping,UI Bug,Medium,Frontend Team
+2321,Push f@ils on Android,Notification,Medium,Support Team
+2419,request new feature,Feature Request,Low,Product Team
+1648,S3rvic3 un@v@il@bl3,Infrastructure,High,DevOps Team
+2406,Request new feature,Feature Request,Low,Product Team
+3064,Page freezes,Performance,Medium,Backend Team
+1049,Wrong color scheme,UI Bug,Low,Frontend Team
+2454,Product improvement,Feature Request,Low,Product Team
+1254,Unexpected logout,Application Bug,Critical,Backend Team
+1718,Latency high,Infrastructure,High,DevOps Team
+2311,Push notification failed,Notification,Critical,Support Team
+238,Invoice not generated,Payment,Low,Payments Team
+3312,just saying hi,OUT_OF_SCOPE,Low,N/A
+1504,App closes unexpectedly,Application Bug,Low,Backend Team
+3368,just saying hi,OUT_OF_SCOPE,Low,N/A
+2510,add new option,Feature Request,Medium,Product Team
+164,Transaction not completed,Payment,Low,Payments Team
+1425,App clos3s un3xp3ct3dly,Application Bug,Medium,Backend Team
+253,transaction error,Payment,High,Payments Team
+1323,Function not available,Application Bug,High,Backend Team
+2565,export data option,Feature Request,High,Product Team
+931,Scrollbar missing,UI Bug,Medium,Frontend Team
+1518,app hangs on start,Application Bug,High,Backend Team
+3394,how are you,OUT_OF_SCOPE,Low,N/A
+1554,Unexpected logout,Application Bug,Medium,Backend Team
+1341,d@t@ not s@ving,Application Bug,High,Backend Team
+1950,Service unavailable,Infrastructure,Critical,DevOps Team
+1802,memory leak,Infrastructure,Low,DevOps Team
+1799,High CPU usage,Infrastructure,Low,DevOps Team
+1091,Button not click@bl3,UI Bug,High,Frontend Team
+2750,More filters,Feature Request,High,Product Team
+594,Login failed,Authentication,High,Auth Team
+678,Login timeout,Authentication,Medium,Auth Team
+42,Transaction error,Payment,Medium,Payments Team
+2944,Long wait time,Performance,Medium,Backend Team
+1346,App closes unexpectedly,Application Bug,Low,Backend Team
+1455,data not saving,Application Bug,Critical,Backend Team
+244,P@ym3nt didn't go through,Payment,Medium,Payments Team
+1125,UI misaligned,UI Bug,Medium,Frontend Team
+1201,Function not available,Application Bug,Critical,Backend Team
+3115,Slow response time,Performance,Low,Backend Team
+3298,how are you,OUT_OF_SCOPE,Low,N/A
+262,Invoice not generated,Payment,Medium,Payments Team
+1189,Button not clickable,UI Bug,Low,Frontend Team
+835,Button not clickable,UI Bug,Medium,Frontend Team
+2988,Page freezes,Performance,Medium,Backend Team
+2799,product improvement,Feature Request,High,Product Team
+3043,Page loading delay,Performance,Critical,Backend Team
+1197,Scrollbar missing,UI Bug,Medium,Frontend Team
+341,refund not processed,Payment,Medium,Payments Team
+1400,Unexpected logout,Application Bug,Medium,Backend Team
+749,Two-f@ctor @uth f@il3d,Authentication,Medium,Auth Team
+1415,app crashes,Application Bug,Critical,Backend Team
+481,account verification failed,Authentication,High,Auth Team
+3176,Slow database queries,Performance,Critical,Backend Team
+2759,customizable dashboard,Feature Request,Medium,Product Team
+1507,App freezes,Application Bug,Medium,Backend Team
+784,OTP not received,Authentication,Critical,Auth Team
+2955,System sluggish,Performance,Low,Backend Team
+2282,Push fails on Android,Notification,Medium,Support Team
+2766,Integration with X service,Feature Request,Medium,Product Team
+1609,database error,Infrastructure,Low,DevOps Team
+2155,email not received,Notification,Low,Support Team
+2070,alert shows error,Notification,Medium,Support Team
+1207,feature not working,Application Bug,Medium,Backend Team
+3014,High m3mory us@g3,Performance,Medium,Backend Team
+2443,Additional reporting,Feature Request,Medium,Product Team
+1335,App freezes,Application Bug,Medium,Backend Team
+1500,error message displayed,Application Bug,High,Backend Team
+1128,R3sponsiv3 d3sign issu3,UI Bug,High,Frontend Team
+627,login failed,Authentication,High,Auth Team
+348,unable to pay,Payment,High,Payments Team
+2654,add dark mode,Feature Request,Medium,Product Team
+1615,Database error,Infrastructure,High,DevOps Team
+980,interface glitch,UI Bug,Medium,Frontend Team
+2968,cpu spikes,Performance,High,Backend Team
+1456,Feature not working,Application Bug,Medium,Backend Team
+912,icons misaligned,UI Bug,Low,Frontend Team
+2523,additional reporting,Feature Request,Medium,Product Team
+633,session expired,Authentication,Medium,Auth Team
+2513,N3w function@lity r3qu3st,Feature Request,Low,Product Team
+446,Password reset issue,Authentication,Low,Auth Team
+618,Session expired,Authentication,Low,Auth Team
+1622,Disk full,Infrastructure,High,DevOps Team
+1502,Unexpected logout,Application Bug,Low,Backend Team
+3028,App slow,Performance,Low,Backend Team
+1503,Application stops,Application Bug,Low,Backend Team
+3079,Slow database queries,Performance,Medium,Backend Team
+2578,Add new option,Feature Request,Critical,Product Team
+1657,Network failure,Infrastructure,Low,DevOps Team
+354,Billing mismatch,Payment,High,Payments Team
+614,Account verification failed,Authentication,Medium,Auth Team
+1236,App freezes,Application Bug,Medium,Backend Team
+1492,F3@tur3 not working,Application Bug,Medium,Backend Team
+1986,cannot connect to server,Infrastructure,High,DevOps Team
+1905,cannot connect to server,Infrastructure,Medium,DevOps Team
+2184,Reminder not triggered,Notification,High,Support Team
+58,payment gateway issue,Payment,Low,Payments Team
+3322,how are you,OUT_OF_SCOPE,Low,N/A
+1737,Cannot connect to server,Infrastructure,High,DevOps Team
+3067,System sluggish,Performance,Medium,Backend Team
+2875,Performance degradation,Performance,High,Backend Team
+2165,SMS not s3nt,Notification,High,Support Team
+2581,Add dark mode,Feature Request,High,Product Team
+1645,disk full,Infrastructure,Medium,DevOps Team
+1423,app closes unexpectedly,Application Bug,High,Backend Team
+1738,Server down,Infrastructure,Low,DevOps Team
+1377,Function not available,Application Bug,Medium,Backend Team
+561,Authentication error,Authentication,Low,Auth Team
+708,account locked,Authentication,Critical,Auth Team
+1578,App crashes,Application Bug,Critical,Backend Team
+425,cannot change password,Authentication,Low,Auth Team
+1094,Screen layout broken,UI Bug,Low,Frontend Team
+648,Cannot change password,Authentication,High,Auth Team
+73,cannot add card,Payment,Medium,Payments Team
+1675,Latency high,Infrastructure,Low,DevOps Team
+1412,App crashes,Application Bug,Medium,Backend Team
+1289,Unexpected logout,Application Bug,High,Backend Team
+1006,Visual bug,UI Bug,Medium,Frontend Team
+621,account verification failed,Authentication,High,Auth Team
+1233,Unexpected logout,Application Bug,High,Backend Team
+1910,L@t3ncy high,Infrastructure,High,DevOps Team
+554,Cannot sign in,Authentication,Medium,Auth Team
+1495,feature not working,Application Bug,Low,Backend Team
+3059,App slow,Performance,Medium,Backend Team
+2642,Export d@t@ option,Feature Request,Low,Product Team
+999,Button not clickable,UI Bug,High,Frontend Team
+1624,m3mory l3@k,Infrastructure,Low,DevOps Team
+3136,High memory usage,Performance,High,Backend Team
+1984,L@t3ncy high,Infrastructure,High,DevOps Team
+3151,Page loading delay,Performance,Critical,Backend Team
+3422,random text,OUT_OF_SCOPE,Low,N/A
+1949,Latency high,Infrastructure,Medium,DevOps Team
+441,authentication error,Authentication,Medium,Auth Team
+509,Unable to login,Authentication,High,Auth Team
+1101,scrollbar missing,UI Bug,High,Frontend Team
+590,Two-factor auth failed,Authentication,Low,Auth Team
+2118,Alert shows error,Notification,Low,Support Team
+650,otp not received,Authentication,Medium,Auth Team
+3138,Lag in application,Performance,Medium,Backend Team
+1953,Load balancer error,Infrastructure,Medium,DevOps Team
+2511,Additional reporting,Feature Request,Medium,Product Team
+2892,Performance issue,Performance,High,Backend Team
+1589,App crashes,Application Bug,Medium,Backend Team
+661,Authentication error,Authentication,Low,Auth Team
+631,account verification failed,Authentication,Low,Auth Team
+2930,page freezes,Performance,Low,Backend Team
+1938,Cannot connect to server,Infrastructure,Medium,DevOps Team
+1299,data not saving,Application Bug,High,Backend Team
+483,Cannot sign in,Authentication,Medium,Auth Team
+1768,Load balancer error,Infrastructure,High,DevOps Team
+2941,Slow response time,Performance,High,Backend Team
+1452,feature not working,Application Bug,High,Backend Team
+2402,Feature suggestion,Feature Request,Medium,Product Team
+2230,Reminder not triggered,Notification,Medium,Support Team
+2047,notific@tion sound missing,Notification,High,Support Team
+857,scr33n l@yout brok3n,UI Bug,High,Frontend Team
+1226,App fr33z3s,Application Bug,Low,Backend Team
+1191,Visu@l bug,UI Bug,High,Frontend Team
+1736,load balancer error,Infrastructure,Low,DevOps Team
+531,Session expired,Authentication,Critical,Auth Team
+2309,Notification sound missing,Notification,High,Support Team
+50,billing mismatch,Payment,Low,Payments Team
+859,scrollbar missing,UI Bug,Low,Frontend Team
+1386,error message displayed,Application Bug,Low,Backend Team
+1073,Text overlapping,UI Bug,Low,Frontend Team
+720,Account verification failed,Authentication,Low,Auth Team
+1789,High CPU usage,Infrastructure,High,DevOps Team
+1698,Infrastructure issue,Infrastructure,Medium,DevOps Team
+2587,Export data option,Feature Request,Medium,Product Team
+1719,Database error,Infrastructure,Low,DevOps Team
+1937,server down,Infrastructure,Medium,DevOps Team
+3173,page loading delay,Performance,Low,Backend Team
+3201,hello,OUT_OF_SCOPE,Low,N/A
+2567,feature suggestion,Feature Request,Low,Product Team
+1399,Error message displayed,Application Bug,Medium,Backend Team
+1704,service unavailable,Infrastructure,Medium,DevOps Team
+2372,alert shows error,Notification,High,Support Team
+2333,Notification sound missing,Notification,Medium,Support Team
+1438,Feature not working,Application Bug,Critical,Backend Team
+1668,Infrastructure issue,Infrastructure,Low,DevOps Team
+2465,Need enhancement,Feature Request,Medium,Product Team
+1196,Screen layout broken,UI Bug,Low,Frontend Team
+2044,Reminder not triggered,Notification,Low,Support Team
+3017,p@g3 lo@ding d3l@y,Performance,Low,Backend Team
+2996,high memory usage,Performance,Medium,Backend Team
+298,Billing mismatch,Payment,Low,Payments Team
+3356,what is your name,OUT_OF_SCOPE,Low,N/A
+1265,data not saving,Application Bug,Medium,Backend Team
+1726,high cpu usage,Infrastructure,Critical,DevOps Team
+959,Interface glitch,UI Bug,Low,Frontend Team
+1573,Unexpected error,Application Bug,Medium,Backend Team
+2526,integration with x service,Feature Request,Low,Product Team
+1445,Application stops,Application Bug,Medium,Backend Team
+2078,OTP d3l@y3d,Notification,High,Support Team
+1287,app closes unexpectedly,Application Bug,Medium,Backend Team
+350,Payment failed,Payment,Low,Payments Team
+1651,Load balancer error,Infrastructure,Medium,DevOps Team
+644,Account verification failed,Authentication,Medium,Auth Team
+1690,network failure,Infrastructure,High,DevOps Team
+3019,Page loading delay,Performance,Low,Backend Team
+670,Unable to login,Authentication,High,Auth Team
+2390,SMS not sent,Notification,Low,Support Team
+2821,cpu spikes,Performance,Medium,Backend Team
+3250,how are you,OUT_OF_SCOPE,Low,N/A
+1180,Wrong color scheme,UI Bug,Medium,Frontend Team
+2635,Product improvement,Feature Request,Low,Product Team
+3264,just saying hi,OUT_OF_SCOPE,Low,N/A
+2723,add dark mode,Feature Request,High,Product Team
+3166,app slow,Performance,High,Backend Team
+2065,@l3rt shows 3rror,Notification,Medium,Support Team
+787,Account locked,Authentication,Critical,Auth Team
+3092,P3rform@nc3 issu3,Performance,High,Backend Team
+141,Transaction not completed,Payment,Medium,Payments Team
+789,Unable to login,Authentication,Low,Auth Team
+3404,what is your name,OUT_OF_SCOPE,Low,N/A
+2379,SMS not sent,Notification,Medium,Support Team
+715,Login failed,Authentication,Low,Auth Team
+1744,Server outage,Infrastructure,Medium,DevOps Team
+2710,More filters,Feature Request,Medium,Product Team
+2601,feature suggestion,Feature Request,Low,Product Team
+1557,App h@ngs on st@rt,Application Bug,Medium,Backend Team
+3395,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1427,d@t@ not s@ving,Application Bug,High,Backend Team
+619,Login timeout,Authentication,High,Auth Team
+407,OTP not received,Authentication,Medium,Auth Team
+2508,Additional reporting,Feature Request,High,Product Team
+1526,Feature not working,Application Bug,High,Backend Team
+3268,what is your name,OUT_OF_SCOPE,Low,N/A
+1515,Bug in application,Application Bug,Low,Backend Team
+2085,email not received,Notification,High,Support Team
+498,Cannot change password,Authentication,High,Auth Team
+343,transaction not completed,Payment,High,Payments Team
+2237,otp delayed,Notification,Medium,Support Team
+2607,Customizable dashboard,Feature Request,Medium,Product Team
+783,@uth3ntic@tion 3rror,Authentication,Low,Auth Team
+1324,application stops,Application Bug,Medium,Backend Team
+3255,thank you,OUT_OF_SCOPE,Low,N/A
+2942,Long w@it tim3,Performance,Medium,Backend Team
+304,Payment gateway issue,Payment,Medium,Payments Team
+2813,long wait time,Performance,Low,Backend Team
+2124,SMS not s3nt,Notification,Low,Support Team
+665,session expired,Authentication,Medium,Auth Team
+1178,responsive design issue,UI Bug,Medium,Frontend Team
+1245,Applic@tion stops,Application Bug,High,Backend Team
+3129,Page loading delay,Performance,Medium,Backend Team
+1927,Cannot connect to server,Infrastructure,Medium,DevOps Team
+2673,need enhancement,Feature Request,High,Product Team
+2371,Reminder not triggered,Notification,Medium,Support Team
+85,Payment gateway issue,Payment,High,Payments Team
+3393,hello,OUT_OF_SCOPE,Low,N/A
+942,Visual bug,UI Bug,Medium,Frontend Team
+962,Button not clickable,UI Bug,Medium,Frontend Team
+842,button not clickable,UI Bug,Medium,Frontend Team
+1879,Service unavailable,Infrastructure,Medium,DevOps Team
+2726,Export data option,Feature Request,High,Product Team
+1539,App crashes,Application Bug,Medium,Backend Team
+1958,Server down,Infrastructure,Low,DevOps Team
+1733,network failure,Infrastructure,Medium,DevOps Team
+291,invoice not generated,Payment,Low,Payments Team
+2577,Add dark mode,Feature Request,High,Product Team
+3233,hello,OUT_OF_SCOPE,Low,N/A
+605,two-factor auth failed,Authentication,Critical,Auth Team
+2345,delayed notification,Notification,Low,Support Team
+917,Wrong color scheme,UI Bug,High,Frontend Team
+3125,CPU spikes,Performance,Medium,Backend Team
+2108,SMS not sent,Notification,Low,Support Team
+1100,Scrollbar missing,UI Bug,Medium,Frontend Team
+1089,Interface glitch,UI Bug,Low,Frontend Team
+2418,N33d 3nh@nc3m3nt,Feature Request,Low,Product Team
+2058,Alerts not sent,Notification,Low,Support Team
+822,Scrollbar missing,UI Bug,Medium,Frontend Team
+3319,thank you,OUT_OF_SCOPE,Low,N/A
+3248,just saying hi,OUT_OF_SCOPE,Low,N/A
+2827,performance issue,Performance,Critical,Backend Team
+1303,bug in application,Application Bug,Medium,Backend Team
+1001,button not clickable,UI Bug,Low,Frontend Team
+3130,long w@it tim3,Performance,Low,Backend Team
+19,payment confirmation missing,Payment,High,Payments Team
+494,Two-factor auth failed,Authentication,Critical,Auth Team
+1126,Text overlapping,UI Bug,Low,Frontend Team
+3133,Lag in application,Performance,Critical,Backend Team
+1610,server down,Infrastructure,Medium,DevOps Team
+2113,Notification missing,Notification,Medium,Support Team
+2544,Mor3 filt3rs,Feature Request,High,Product Team
+1658,Lo@d b@l@nc3r 3rror,Infrastructure,Medium,DevOps Team
+2038,sms not sent,Notification,Medium,Support Team
+1892,disk full,Infrastructure,Critical,DevOps Team
+688,Two-f@ctor @uth f@il3d,Authentication,Medium,Auth Team
+1964,High CPU us@g3,Infrastructure,Medium,DevOps Team
+1460,Unexpected logout,Application Bug,Medium,Backend Team
+2323,notification sound missing,Notification,High,Support Team
+1809,Disk full,Infrastructure,Low,DevOps Team
+1010,Screen layout broken,UI Bug,Critical,Frontend Team
+2770,Integration with X service,Feature Request,High,Product Team
+361,Invoic3 not g3n3r@t3d,Payment,Low,Payments Team
+2979,performance issue,Performance,Medium,Backend Team
+3142,P@g3 fr33z3s,Performance,Critical,Backend Team
+2212,D3l@y3d notific@tion,Notification,Medium,Support Team
+1311,app closes unexpectedly,Application Bug,Critical,Backend Team
+2250,Notification missing,Notification,Medium,Support Team
+2093,Push notification failed,Notification,High,Support Team
+2474,feature suggestion,Feature Request,Medium,Product Team
+2068,OTP delayed,Notification,Medium,Support Team
+345,Cannot add card,Payment,Low,Payments Team
+987,ui misaligned,UI Bug,Medium,Frontend Team
+1951,Network failure,Infrastructure,Critical,DevOps Team
+744,Login failed,Authentication,Low,Auth Team
+2214,alerts not sent,Notification,Medium,Support Team
+3420,what is your name,OUT_OF_SCOPE,Low,N/A
+114,Payment failed,Payment,Medium,Payments Team
+2887,Page freezes,Performance,Medium,Backend Team
+1242,Data not saving,Application Bug,Low,Backend Team
+1143,ui misaligned,UI Bug,Low,Frontend Team
+2196,Delayed notification,Notification,Critical,Support Team
+1217,@pp cr@sh3s,Application Bug,Medium,Backend Team
+1199,Wrong color scheme,UI Bug,Low,Frontend Team
+86,transaction not completed,Payment,Low,Payments Team
+2375,Notification missing,Notification,Medium,Support Team
+1382,Applic@tion stops,Application Bug,Medium,Backend Team
+1587,App freezes,Application Bug,High,Backend Team
+669,Password reset issue,Authentication,Medium,Auth Team
+1015,Responsive design issue,UI Bug,Low,Frontend Team
+129,payment failed,Payment,Medium,Payments Team
+1365,Unexpected error,Application Bug,High,Backend Team
+2722,Need enhancement,Feature Request,Low,Product Team
+3392,just saying hi,OUT_OF_SCOPE,Low,N/A
+892,Interface glitch,UI Bug,Medium,Frontend Team
+2223,Reminder not triggered,Notification,Low,Support Team
+1360,Error message displayed,Application Bug,High,Backend Team
+308,payment confirmation missing,Payment,Medium,Payments Team
+384,Charged twice,Payment,Medium,Payments Team
+151,invoice not generated,Payment,Medium,Payments Team
+1318,App crashes,Application Bug,Medium,Backend Team
+3077,Lag in application,Performance,High,Backend Team
+2255,Alerts not sent,Notification,Medium,Support Team
+427,p@ssword r3s3t issu3,Authentication,Medium,Auth Team
+495,OTP not received,Authentication,Medium,Auth Team
+1208,app crashes,Application Bug,Medium,Backend Team
+1851,Cannot connect to server,Infrastructure,Medium,DevOps Team
+2258,OTP delayed,Notification,Critical,Support Team
+1209,unexpected error,Application Bug,Medium,Backend Team
+2633,Product improvement,Feature Request,Low,Product Team
+2785,Add n3w option,Feature Request,Critical,Product Team
+2530,R3qu3st n3w f3@tur3,Feature Request,Medium,Product Team
+1476,App crashes,Application Bug,Medium,Backend Team
+1240,bug in application,Application Bug,Low,Backend Team
+3204,what is your name,OUT_OF_SCOPE,Low,N/A
+1721,Load balancer error,Infrastructure,Critical,DevOps Team
+276,Cannot add card,Payment,Critical,Payments Team
+490,Unable to login,Authentication,Medium,Auth Team
+1607,Load balancer error,Infrastructure,High,DevOps Team
+1230,App closes unexpectedly,Application Bug,Medium,Backend Team
+691,Password reset issue,Authentication,Critical,Auth Team
+1745,Infrastructure issue,Infrastructure,Medium,DevOps Team
+2303,Push notification failed,Notification,Low,Support Team
+2502,Customizable dashboard,Feature Request,Medium,Product Team
+1584,Function not available,Application Bug,Low,Backend Team
+3033,Lag in application,Performance,High,Backend Team
+2586,Add d@rk mod3,Feature Request,Low,Product Team
+1059,Scrollbar missing,UI Bug,Medium,Frontend Team
+119,Payment confirmation missing,Payment,High,Payments Team
+1025,visual bug,UI Bug,Medium,Frontend Team
+1980,Database error,Infrastructure,Critical,DevOps Team
+282,Payment confirmation missing,Payment,Medium,Payments Team
+2046,Delayed notification,Notification,Medium,Support Team
+1317,App clos3s un3xp3ct3dly,Application Bug,Low,Backend Team
+2680,New functionality request,Feature Request,Medium,Product Team
+969,ui misaligned,UI Bug,Critical,Frontend Team
+3301,good morning,OUT_OF_SCOPE,Low,N/A
+2229,Push notific@tion f@il3d,Notification,Medium,Support Team
+2895,High m3mory us@g3,Performance,Medium,Backend Team
+620,login tim3out,Authentication,High,Auth Team
+2826,Long w@it tim3,Performance,Medium,Backend Team
+156,Payment didn't go through,Payment,High,Payments Team
+305,Refund not processed,Payment,Critical,Payments Team
+2241,reminder not triggered,Notification,Critical,Support Team
+2926,System sluggish,Performance,Medium,Backend Team
+1808,Database error,Infrastructure,Low,DevOps Team
+2000,Latency high,Infrastructure,Critical,DevOps Team
+2575,request new feature,Feature Request,High,Product Team
+1308,Unexpected error,Application Bug,Critical,Backend Team
+3045,performance issue,Performance,Medium,Backend Team
+576,OTP not received,Authentication,Low,Auth Team
+2253,OTP delayed,Notification,Low,Support Team
+3018,Performance degradation,Performance,Low,Backend Team
+3035,System sluggish,Performance,Low,Backend Team
+1300,App closes unexpectedly,Application Bug,High,Backend Team
+2304,Message not delivered,Notification,Low,Support Team
+2119,push notification failed,Notification,High,Support Team
+2763,More filters,Feature Request,Critical,Product Team
+2460,new functionality request,Feature Request,Low,Product Team
+844,UI misaligned,UI Bug,High,Frontend Team
+2475,Integration with X service,Feature Request,Medium,Product Team
+270,Payment didn't go through,Payment,Critical,Payments Team
+630,otp not r3c3iv3d,Authentication,Critical,Auth Team
+1034,Menu not responding,UI Bug,Medium,Frontend Team
+2224,OTP delayed,Notification,High,Support Team
+287,Transaction error,Payment,Critical,Payments Team
+1327,Bug in @pplic@tion,Application Bug,Medium,Backend Team
+3060,Long wait time,Performance,High,Backend Team
+301,unable to pay,Payment,Medium,Payments Team
+2120,Push f@ils on Android,Notification,Low,Support Team
+1448,App closes unexpectedly,Application Bug,Medium,Backend Team
+1473,App closes unexpectedly,Application Bug,Medium,Backend Team
+3358,random text,OUT_OF_SCOPE,Low,N/A
+2133,Notification sound missing,Notification,Medium,Support Team
+1746,Lo@d b@l@nc3r 3rror,Infrastructure,Medium,DevOps Team
+66,Payment confirmation missing,Payment,Critical,Payments Team
+2554,Integration with X service,Feature Request,High,Product Team
+891,Visual bug,UI Bug,Medium,Frontend Team
+1972,Server outage,Infrastructure,Low,DevOps Team
+2991,system sluggish,Performance,Medium,Backend Team
+2172,SMS not sent,Notification,Medium,Support Team
+2185,push fails on android,Notification,Medium,Support Team
+231,Tr@ns@ction 3rror,Payment,Medium,Payments Team
+504,Unable to login,Authentication,Critical,Auth Team
+1611,Server down,Infrastructure,Low,DevOps Team
+1801,Infrastructure issue,Infrastructure,Medium,DevOps Team
+1978,server outage,Infrastructure,High,DevOps Team
+3152,High memory usage,Performance,High,Backend Team
+1005,Menu not responding,UI Bug,High,Frontend Team
+837,Screen layout broken,UI Bug,Low,Frontend Team
+2045,Message not delivered,Notification,Low,Support Team
+375,Payment gateway issue,Payment,Medium,Payments Team
+1661,cannot connect to server,Infrastructure,Low,DevOps Team
+2431,additional reporting,Feature Request,Low,Product Team
+2551,Product improvement,Feature Request,High,Product Team
+940,Menu not responding,UI Bug,Low,Frontend Team
+1322,App freezes,Application Bug,Low,Backend Team
+3160,system sluggish,Performance,Medium,Backend Team
+752,Account verification failed,Authentication,Low,Auth Team
+100,refund not processed,Payment,High,Payments Team
+2167,M3ss@g3 not d3liv3r3d,Notification,Medium,Support Team
+867,Screen layout broken,UI Bug,Medium,Frontend Team
+911,Menu not responding,UI Bug,Low,Frontend Team
+3044,system sluggish,Performance,Critical,Backend Team
+530,Cannot sign in,Authentication,Low,Auth Team
+1261,Unexpected logout,Application Bug,Critical,Backend Team
+2114,OTP delayed,Notification,High,Support Team
+637,Password reset issue,Authentication,Medium,Auth Team
+1270,unexpected logout,Application Bug,Medium,Backend Team
+186,payment failed,Payment,High,Payments Team
+2168,Notification sound missing,Notification,High,Support Team
+2561,Additional reporting,Feature Request,Critical,Product Team
+1860,network failure,Infrastructure,Critical,DevOps Team
+932,Visual bug,UI Bug,Medium,Frontend Team
+1442,App crashes,Application Bug,Medium,Backend Team
+1833,High CPU usage,Infrastructure,Low,DevOps Team
+2638,Feature suggestion,Feature Request,Low,Product Team
+1536,Error message displayed,Application Bug,Low,Backend Team
+1850,Server outage,Infrastructure,Medium,DevOps Team
+2751,Feature suggestion,Feature Request,Medium,Product Team
+1274,Function not available,Application Bug,Medium,Backend Team
+2383,Notification missing,Notification,Low,Support Team
+608,Unable to login,Authentication,Medium,Auth Team
+1792,Latency high,Infrastructure,Medium,DevOps Team
+152,refund not processed,Payment,Medium,Payments Team
+2862,Performance degradation,Performance,Low,Backend Team
+2468,Feature suggestion,Feature Request,Critical,Product Team
+1764,Disk full,Infrastructure,Low,DevOps Team
+2209,push fails on android,Notification,Low,Support Team
+732,OTP not r3c3iv3d,Authentication,Low,Auth Team
+1784,Memory leak,Infrastructure,Medium,DevOps Team
+2195,otp delayed,Notification,Critical,Support Team
+3131,slow database queries,Performance,High,Backend Team
+24,Billing mismatch,Payment,Medium,Payments Team
+2891,Page loading delay,Performance,Critical,Backend Team
+159,Invoice not generated,Payment,Medium,Payments Team
+862,interface glitch,UI Bug,High,Frontend Team
+2714,new functionality request,Feature Request,Low,Product Team
+903,screen layout broken,UI Bug,Medium,Frontend Team
+1897,Server down,Infrastructure,Low,DevOps Team
+1231,Unexpected logout,Application Bug,High,Backend Team
+2612,Product improvement,Feature Request,Medium,Product Team
+445,Cannot change password,Authentication,High,Auth Team
+3369,hello,OUT_OF_SCOPE,Low,N/A
+755,Account verification failed,Authentication,Critical,Auth Team
+924,Menu not responding,UI Bug,Medium,Frontend Team
+3406,random text,OUT_OF_SCOPE,Low,N/A
+2423,@dd d@rk mod3,Feature Request,Critical,Product Team
+312,Billing mism@tch,Payment,High,Payments Team
+1376,Un3xp3ct3d 3rror,Application Bug,High,Backend Team
+549,Cannot change password,Authentication,Medium,Auth Team
+2298,Message not delivered,Notification,Medium,Support Team
+1928,Latency high,Infrastructure,High,DevOps Team
+307,billing mismatch,Payment,High,Payments Team
+288,Payment didn't go through,Payment,Low,Payments Team
+695,account verification failed,Authentication,Low,Auth Team
+309,billing mismatch,Payment,Medium,Payments Team
+2664,Add dark mode,Feature Request,Medium,Product Team
+2403,Export d@t@ option,Feature Request,Low,Product Team
+750,Password reset issue,Authentication,Medium,Auth Team
+1591,App closes unexpectedly,Application Bug,Low,Backend Team
+2368,sms not sent,Notification,Low,Support Team
+2868,long wait time,Performance,Medium,Backend Team
+2004,push fails on android,Notification,Low,Support Team
+2009,Notific@tion missing,Notification,Medium,Support Team
+1942,database error,Infrastructure,High,DevOps Team
+909,visual bug,UI Bug,High,Frontend Team
+1863,Service unavailable,Infrastructure,Medium,DevOps Team
+87,cannot add card,Payment,Low,Payments Team
+2728,Request new feature,Feature Request,Medium,Product Team
+1703,High CPU usage,Infrastructure,Medium,DevOps Team
+2856,Long wait time,Performance,Low,Backend Team
+971,Text overlapping,UI Bug,High,Frontend Team
+14,Billing mismatch,Payment,Low,Payments Team
+874,Menu not responding,UI Bug,Low,Frontend Team
+809,Button not clickable,UI Bug,High,Frontend Team
+2957,cpu spikes,Performance,Medium,Backend Team
+515,Cannot change password,Authentication,Low,Auth Team
+2764,Need enhancement,Feature Request,Low,Product Team
+410,Cannot sign in,Authentication,Medium,Auth Team
+1815,server down,Infrastructure,Medium,DevOps Team
+1338,Application stops,Application Bug,Critical,Backend Team
+1414,Unexpected logout,Application Bug,Medium,Backend Team
+2600,Export data option,Feature Request,Critical,Product Team
+1739,database error,Infrastructure,Low,DevOps Team
+2484,More filters,Feature Request,High,Product Team
+2249,email not received,Notification,High,Support Team
+1881,High CPU usage,Infrastructure,Low,DevOps Team
+383,Invoice not generated,Payment,Medium,Payments Team
+2074,Notification missing,Notification,Low,Support Team
+3008,Performance degradation,Performance,High,Backend Team
+2500,product improv3m3nt,Feature Request,High,Product Team
+1770,network failure,Infrastructure,Critical,DevOps Team
+2319,D3l@y3d notific@tion,Notification,Low,Support Team
+2247,notification sound missing,Notification,Low,Support Team
+1806,Server outage,Infrastructure,Low,DevOps Team
+1394,app hangs on start,Application Bug,Low,Backend Team
+553,unable to login,Authentication,Critical,Auth Team
+3197,Lag in application,Performance,Medium,Backend Team
+223,Payment failed,Payment,Medium,Payments Team
+1383,Unexpected error,Application Bug,Medium,Backend Team
+1097,Text overlapping,UI Bug,Critical,Frontend Team
+2982,performance issue,Performance,Medium,Backend Team
+9,cannot add card,Payment,Low,Payments Team
+1954,database error,Infrastructure,Medium,DevOps Team
+317,Payment failed,Payment,Medium,Payments Team
+1329,Error message displayed,Application Bug,Medium,Backend Team
+428,Unable to login,Authentication,Medium,Auth Team
+1778,service unavailable,Infrastructure,High,DevOps Team
+106,refund not processed,Payment,Medium,Payments Team
+1836,Load balancer error,Infrastructure,Low,DevOps Team
+143,billing mismatch,Payment,Medium,Payments Team
+122,Cannot add card,Payment,Critical,Payments Team
+2719,Integration with X service,Feature Request,Medium,Product Team
+3286,random text,OUT_OF_SCOPE,Low,N/A
+1190,m3nu not r3sponding,UI Bug,Medium,Frontend Team
+2272,Message not delivered,Notification,Low,Support Team
+2984,Slow database queries,Performance,Medium,Backend Team
+1819,service unavailable,Infrastructure,Low,DevOps Team
+116,Refund not processed,Payment,Low,Payments Team
+1862,Load balancer error,Infrastructure,Low,DevOps Team
+1682,Server down,Infrastructure,Critical,DevOps Team
+2469,Add dark mode,Feature Request,High,Product Team
+3211,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3423,thank you,OUT_OF_SCOPE,Low,N/A
+2329,OTP delayed,Notification,Low,Support Team
+2536,request new feature,Feature Request,Medium,Product Team
+673,Password reset issue,Authentication,Medium,Auth Team
+1898,disk full,Infrastructure,Medium,DevOps Team
+1110,Screen layout broken,UI Bug,Medium,Frontend Team
+2006,otp delayed,Notification,Medium,Support Team
+592,Login timeout,Authentication,High,Auth Team
+2438,Add dark mode,Feature Request,Critical,Product Team
+2790,Additional reporting,Feature Request,Medium,Product Team
+889,Interface glitch,UI Bug,Medium,Frontend Team
+2186,Push f@ils on Android,Notification,Medium,Support Team
+2749,product improvement,Feature Request,High,Product Team
+1577,Data not saving,Application Bug,Low,Backend Team
+2245,alerts not sent,Notification,Low,Support Team
+214,Charged twice,Payment,Medium,Payments Team
+779,password reset issue,Authentication,Medium,Auth Team
+2478,integration with x service,Feature Request,High,Product Team
+1449,function not available,Application Bug,High,Backend Team
+2620,request new feature,Feature Request,Medium,Product Team
+801,Dropdown not working,UI Bug,Medium,Frontend Team
+2841,CPU spikes,Performance,Medium,Backend Team
+1917,Server outage,Infrastructure,Low,DevOps Team
+2019,Push fails on Android,Notification,Medium,Support Team
+1568,Data not saving,Application Bug,Low,Backend Team
+2625,Feature suggestion,Feature Request,Low,Product Team
+3057,lag in application,Performance,Critical,Backend Team
+1519,data not saving,Application Bug,Medium,Backend Team
+3337,hello,OUT_OF_SCOPE,Low,N/A
+3112,slow response time,Performance,Low,Backend Team
+1344,Feature not working,Application Bug,High,Backend Team
+274,Transaction not completed,Payment,Critical,Payments Team
+72,Invoice not generated,Payment,High,Payments Team
+721,Unable to login,Authentication,Critical,Auth Team
+1088,Button not clickable,UI Bug,Medium,Frontend Team
+395,Payment failed,Payment,High,Payments Team
+584,Cannot change password,Authentication,Medium,Auth Team
+2020,otp delayed,Notification,Medium,Support Team
+2421,Export data option,Feature Request,Critical,Product Team
+2668,new functionality request,Feature Request,Medium,Product Team
+501,Session expired,Authentication,Low,Auth Team
+2338,Al3rt shows 3rror,Notification,Low,Support Team
+3371,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3416,just saying hi,OUT_OF_SCOPE,Low,N/A
+3146,cpu spikes,Performance,Low,Backend Team
+3209,hello,OUT_OF_SCOPE,Low,N/A
+2701,Request new feature,Feature Request,High,Product Team
+1260,Unexpected error,Application Bug,Low,Backend Team
+2091,push notification failed,Notification,Medium,Support Team
+2401,new functionality request,Feature Request,Medium,Product Team
+206,Cannot add card,Payment,High,Payments Team
+734,@uth3ntic@tion 3rror,Authentication,High,Auth Team
+2015,notification missing,Notification,Medium,Support Team
+527,Login failed,Authentication,High,Auth Team
+2707,Customizable dashboard,Feature Request,Medium,Product Team
+1827,Infrastructure issue,Infrastructure,Low,DevOps Team
+899,UI misaligned,UI Bug,Medium,Frontend Team
+378,Refund not processed,Payment,Medium,Payments Team
+1560,unexpected error,Application Bug,Low,Backend Team
+2169,notification missing,Notification,Low,Support Team
+3078,Slow database queries,Performance,High,Backend Team
+1981,Disk full,Infrastructure,Medium,DevOps Team
+387,Transaction not completed,Payment,Low,Payments Team
+199,invoice not generated,Payment,Medium,Payments Team
+3365,good morning,OUT_OF_SCOPE,Low,N/A
+1710,Infrastructure issue,Infrastructure,Critical,DevOps Team
+1051,text overlapping,UI Bug,Medium,Frontend Team
+591,S3ssion 3xpir3d,Authentication,Medium,Auth Team
+520,S3ssion 3xpir3d,Authentication,Low,Auth Team
+3106,Performance degradation,Performance,Low,Backend Team
+1629,Server outage,Infrastructure,High,DevOps Team
+2859,Long wait time,Performance,Medium,Backend Team
+2347,Al3rts not s3nt,Notification,Medium,Support Team
+430,password reset issue,Authentication,High,Auth Team
+1084,Scrollbar missing,UI Bug,Medium,Frontend Team
+2010,Alerts not sent,Notification,Medium,Support Team
+1767,Cannot connect to server,Infrastructure,High,DevOps Team
+208,Unable to pay,Payment,Low,Payments Team
+492,Account locked,Authentication,Medium,Auth Team
+1779,Latency high,Infrastructure,Medium,DevOps Team
+1861,Disk full,Infrastructure,Medium,DevOps Team
+3340,what is your name,OUT_OF_SCOPE,Low,N/A
+793,login failed,Authentication,Medium,Auth Team
+2855,Long wait time,Performance,Medium,Backend Team
+1187,Responsive design issue,UI Bug,Medium,Frontend Team
+1186,Button not clickable,UI Bug,Low,Frontend Team
+1551,App freezes,Application Bug,High,Backend Team
+2216,sms not sent,Notification,Low,Support Team
+1790,Server down,Infrastructure,Medium,DevOps Team
+3065,Slow database queries,Performance,Medium,Backend Team
+1531,unexpected error,Application Bug,Medium,Backend Team
+1411,Feature not working,Application Bug,Medium,Backend Team
+1477,App hangs on start,Application Bug,Medium,Backend Team
+2737,add dark mode,Feature Request,Low,Product Team
+84,Unable to pay,Payment,High,Payments Team
+2717,Feature suggestion,Feature Request,Low,Product Team
+3013,Slow response time,Performance,Medium,Backend Team
+21,payment gateway issue,Payment,Low,Payments Team
+1830,server down,Infrastructure,Medium,DevOps Team
+1628,S3rv3r out@g3,Infrastructure,Critical,DevOps Team
+2023,R3mind3r not trigg3r3d,Notification,Critical,Support Team
+3288,just saying hi,OUT_OF_SCOPE,Low,N/A
+1406,App freezes,Application Bug,Low,Backend Team
+2294,Reminder not triggered,Notification,Low,Support Team
+1731,Server outage,Infrastructure,High,DevOps Team
+1563,D@t@ not s@ving,Application Bug,Medium,Backend Team
+3429,good morning,OUT_OF_SCOPE,Low,N/A
+3091,performance degradation,Performance,High,Backend Team
+2293,SMS not sent,Notification,Medium,Support Team
+974,Interface glitch,UI Bug,Critical,Frontend Team
+1711,Server outage,Infrastructure,High,DevOps Team
+3391,thank you,OUT_OF_SCOPE,Low,N/A
+884,button not click@bl3,UI Bug,High,Frontend Team
+1099,Text overlapping,UI Bug,Medium,Frontend Team
+157,Payment didn't go through,Payment,Low,Payments Team
+2995,Page freezes,Performance,Medium,Backend Team
+887,Interface glitch,UI Bug,Low,Frontend Team
+3438,random text,OUT_OF_SCOPE,Low,N/A
+2084,Reminder not triggered,Notification,Low,Support Team
+1513,Unexpected error,Application Bug,Medium,Backend Team
+2958,Page freezes,Performance,Medium,Backend Team
+3002,page loading delay,Performance,High,Backend Team
+3408,just saying hi,OUT_OF_SCOPE,Low,N/A
+2228,alerts not sent,Notification,Low,Support Team
+1948,Cannot connect to server,Infrastructure,Low,DevOps Team
+1454,Application stops,Application Bug,Low,Backend Team
+1506,data not saving,Application Bug,Medium,Backend Team
+2112,notification sound missing,Notification,Low,Support Team
+3042,P3rform@nc3 d3gr@d@tion,Performance,High,Backend Team
+459,Two-factor auth failed,Authentication,High,Auth Team
+2267,Delayed notification,Notification,Low,Support Team
+79,Transaction error,Payment,Medium,Payments Team
+3342,random text,OUT_OF_SCOPE,Low,N/A
+2393,notification sound missing,Notification,Low,Support Team
+1057,screen layout broken,UI Bug,High,Frontend Team
+907,Dropdown not working,UI Bug,Medium,Frontend Team
+2067,SMS not sent,Notification,Low,Support Team
+2548,export data option,Feature Request,Medium,Product Team
+3094,Performance issue,Performance,Medium,Backend Team
+381,Cannot add card,Payment,Critical,Payments Team
+948,interface glitch,UI Bug,Low,Frontend Team
+2160,Notification missing,Notification,High,Support Team
+2987,App slow,Performance,Medium,Backend Team
+2890,Slow database queries,Performance,Low,Backend Team
+716,Account lock3d,Authentication,Critical,Auth Team
+3052,Page freezes,Performance,Medium,Backend Team
+687,password reset issue,Authentication,Critical,Auth Team
+2943,Slow database queries,Performance,Medium,Backend Team
+1294,app crashes,Application Bug,Medium,Backend Team
+306,Refund not processed,Payment,High,Payments Team
+210,Unable to pay,Payment,Medium,Payments Team
+1966,N3twork f@ilur3,Infrastructure,Critical,DevOps Team
+2555,Feature suggestion,Feature Request,Critical,Product Team
+3411,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3380,what is your name,OUT_OF_SCOPE,Low,N/A
+886,Scr33n l@yout brok3n,UI Bug,Critical,Frontend Team
+3075,Slow response time,Performance,Low,Backend Team
+918,Dropdown not working,UI Bug,Medium,Frontend Team
+2583,export data option,Feature Request,High,Product Team
+2127,Message not delivered,Notification,Medium,Support Team
+192,P@ym3nt g@t3w@y issu3,Payment,Medium,Payments Team
+2619,Add d@rk mod3,Feature Request,Medium,Product Team
+2343,Notific@tion sound missing,Notification,Low,Support Team
+1266,feature not working,Application Bug,Low,Backend Team
+484,S3ssion 3xpir3d,Authentication,Medium,Auth Team
+916,Visu@l bug,UI Bug,Medium,Frontend Team
+2983,Slow response time,Performance,Low,Backend Team
+278,Payment failed,Payment,High,Payments Team
+989,screen layout broken,UI Bug,High,Frontend Team
+1926,Server down,Infrastructure,High,DevOps Team
+1246,error message displayed,Application Bug,Medium,Backend Team
+2103,Alert shows error,Notification,High,Support Team
+572,Cannot sign in,Authentication,Low,Auth Team
+1436,Application stops,Application Bug,Medium,Backend Team
+994,screen layout broken,UI Bug,High,Frontend Team
+2252,sms not sent,Notification,Low,Support Team
+2959,Long wait time,Performance,Low,Backend Team
+586,Unable to login,Authentication,Medium,Auth Team
+3372,what is your name,OUT_OF_SCOPE,Low,N/A
+414,unable to login,Authentication,Low,Auth Team
+3432,just saying hi,OUT_OF_SCOPE,Low,N/A
+1350,App crashes,Application Bug,Medium,Backend Team
+1008,Screen layout broken,UI Bug,Medium,Frontend Team
+675,Unable to login,Authentication,Medium,Auth Team
+2149,Notification sound missing,Notification,High,Support Team
+856,menu not responding,UI Bug,High,Frontend Team
+448,Account verification failed,Authentication,Low,Auth Team
+2877,CPU spik3s,Performance,Low,Backend Team
+866,Icons misaligned,UI Bug,Critical,Frontend Team
+2780,Customizable dashboard,Feature Request,Low,Product Team
+3161,Performance degradation,Performance,Medium,Backend Team
+3070,long wait time,Performance,Critical,Backend Team
+3039,page loading delay,Performance,Medium,Backend Team
+2269,Delayed notification,Notification,Medium,Support Team
+1884,load balancer error,Infrastructure,Low,DevOps Team
+3313,hello,OUT_OF_SCOPE,Low,N/A
+3168,Page loading delay,Performance,Low,Backend Team
+1248,app hangs on start,Application Bug,Low,Backend Team
+295,Charged twice,Payment,Medium,Payments Team
+1548,function not available,Application Bug,High,Backend Team
+589,login failed,Authentication,Medium,Auth Team
+1742,Server outage,Infrastructure,High,DevOps Team
+1282,Bug in @pplic@tion,Application Bug,Medium,Backend Team
+1886,Server down,Infrastructure,Critical,DevOps Team
+2227,Notification missing,Notification,High,Support Team
+2655,new functionality request,Feature Request,Medium,Product Team
+2970,Slow response time,Performance,Low,Backend Team
+2506,Customizable dashboard,Feature Request,Low,Product Team
+2211,otp delayed,Notification,Medium,Support Team
+2593,More filters,Feature Request,High,Product Team
+1418,Function not available,Application Bug,Low,Backend Team
+426,Account locked,Authentication,Medium,Auth Team
+535,Cannot sign in,Authentication,Medium,Auth Team
+1055,Visual bug,UI Bug,Medium,Frontend Team
+2604,More filters,Feature Request,Medium,Product Team
+2869,Performance issue,Performance,High,Backend Team
+1908,Server outage,Infrastructure,High,DevOps Team
+1771,Database error,Infrastructure,Critical,DevOps Team
+133,invoic3 not g3n3r@t3d,Payment,Low,Payments Team
+7,payment confirmation missing,Payment,Medium,Payments Team
+3056,System sluggish,Performance,Medium,Backend Team
+422,Login f@il3d,Authentication,Medium,Auth Team
+1691,L@t3ncy high,Infrastructure,Low,DevOps Team
+3053,CPU spikes,Performance,Low,Backend Team
+2410,Feature suggestion,Feature Request,Medium,Product Team
+1194,Menu not responding,UI Bug,Low,Frontend Team
+1717,Infrastructure issue,Infrastructure,High,DevOps Team
+1369,Data not saving,Application Bug,Medium,Backend Team
+557,OTP not received,Authentication,Critical,Auth Team
+2351,OTP delayed,Notification,Low,Support Team
+1967,Memory leak,Infrastructure,Low,DevOps Team
+3139,Slow response time,Performance,Critical,Backend Team
+3364,what is your name,OUT_OF_SCOPE,Low,N/A
+2011,Delayed notification,Notification,Medium,Support Team
+571,OTP not received,Authentication,Medium,Auth Team
+353,Payment failed,Payment,Medium,Payments Team
+92,Transaction not completed,Payment,Low,Payments Team
+2883,Performance issue,Performance,Medium,Backend Team
+2903,CPU spik3s,Performance,High,Backend Team
+1171,m3nu not r3sponding,UI Bug,Low,Frontend Team
+2395,Notification sound missing,Notification,High,Support Team
+1286,application stops,Application Bug,High,Backend Team
+3239,thank you,OUT_OF_SCOPE,Low,N/A
+2178,Message not delivered,Notification,Low,Support Team
+1883,Database error,Infrastructure,High,DevOps Team
+3321,hello,OUT_OF_SCOPE,Low,N/A
+1890,Server outage,Infrastructure,Low,DevOps Team
+2458,feature suggestion,Feature Request,Medium,Product Team
+1592,App fr33z3s,Application Bug,Medium,Backend Team
+1955,d@t@b@s3 3rror,Infrastructure,Medium,DevOps Team
+698,Login timeout,Authentication,Low,Auth Team
+3050,Slow database queries,Performance,Low,Backend Team
+349,Invoice not generated,Payment,Medium,Payments Team
+3418,how are you,OUT_OF_SCOPE,Low,N/A
+3291,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2784,New functionality request,Feature Request,High,Product Team
+2496,customizable dashboard,Feature Request,High,Product Team
+1138,visual bug,UI Bug,Medium,Frontend Team
+2207,alert shows error,Notification,Low,Support Team
+1923,S3rv3r out@g3,Infrastructure,Medium,DevOps Team
+3253,good morning,OUT_OF_SCOPE,Low,N/A
+3237,good morning,OUT_OF_SCOPE,Low,N/A
+1712,Latency high,Infrastructure,Low,DevOps Team
+1340,App crashes,Application Bug,Medium,Backend Team
+2851,Lag in application,Performance,High,Backend Team
+454,Login failed,Authentication,Medium,Auth Team
+914,Button not clickable,UI Bug,Medium,Frontend Team
+2320,Notification missing,Notification,Low,Support Team
+1200,Interface glitch,UI Bug,Low,Frontend Team
+1925,Memory leak,Infrastructure,Medium,DevOps Team
+1275,Unexpected error,Application Bug,Low,Backend Team
+2248,R3mind3r not trigg3r3d,Notification,High,Support Team
+38,Invoice not generated,Payment,High,Payments Team
+975,int3rf@c3 glitch,UI Bug,Low,Frontend Team
+3181,Long w@it tim3,Performance,Medium,Backend Team
+984,UI misaligned,UI Bug,Low,Frontend Team
+1250,App closes unexpectedly,Application Bug,Medium,Backend Team
+2314,Notification missing,Notification,Low,Support Team
+1419,Applic@tion stops,Application Bug,Medium,Backend Team
+1285,App fr33z3s,Application Bug,Medium,Backend Team
+1561,unexpected logout,Application Bug,Medium,Backend Team
+40,transaction error,Payment,Medium,Payments Team
+1487,App freezes,Application Bug,Medium,Backend Team
+2203,Delayed notification,Notification,Critical,Support Team
+170,p@ym3nt confirm@tion missing,Payment,High,Payments Team
+1356,App cr@sh3s,Application Bug,Low,Backend Team
+738,Login failed,Authentication,High,Auth Team
+2235,Push notification failed,Notification,Medium,Support Team
+3098,Page loading delay,Performance,Medium,Backend Team
+1673,Server outage,Infrastructure,High,DevOps Team
+1565,Bug in application,Application Bug,Critical,Backend Team
+2271,Message not delivered,Notification,Medium,Support Team
+635,cannot sign in,Authentication,Critical,Auth Team
+3041,High m3mory us@g3,Performance,High,Backend Team
+2584,Request new feature,Feature Request,Medium,Product Team
+1641,Database error,Infrastructure,Medium,DevOps Team
+1291,Unexpected logout,Application Bug,Critical,Backend Team
+3090,L@g in @pplic@tion,Performance,Low,Backend Team
+1381,Unexpected logout,Application Bug,Low,Backend Team
+1934,Server down,Infrastructure,High,DevOps Team
+580,account locked,Authentication,Medium,Auth Team
+329,transaction error,Payment,Low,Payments Team
+2115,Reminder not triggered,Notification,Medium,Support Team
+893,Icons misaligned,UI Bug,Low,Frontend Team
+1144,Visual bug,UI Bug,Critical,Frontend Team
+781,Two-factor auth failed,Authentication,Low,Auth Team
+2150,Push notific@tion f@il3d,Notification,High,Support Team
+160,Payment failed,Payment,Low,Payments Team
+3,Billing mismatch,Payment,Medium,Payments Team
+2122,otp delayed,Notification,Low,Support Team
+2669,new functionality request,Feature Request,Low,Product Team
+62,Payment failed,Payment,Low,Payments Team
+850,Button not clickable,UI Bug,Medium,Frontend Team
+2453,product improvement,Feature Request,Medium,Product Team
+3318,random text,OUT_OF_SCOPE,Low,N/A
+1514,App crashes,Application Bug,Medium,Backend Team
+3389,good morning,OUT_OF_SCOPE,Low,N/A
+1597,@pplic@tion stops,Application Bug,Critical,Backend Team
+1777,s3rvic3 un@v@il@bl3,Infrastructure,Medium,DevOps Team
+1914,Disk full,Infrastructure,High,DevOps Team
+1044,Interface glitch,UI Bug,Critical,Frontend Team
+2858,Performance degradation,Performance,Low,Backend Team
+1545,Data not saving,Application Bug,Medium,Backend Team
+2322,Push notification failed,Notification,Low,Support Team
+2098,Message not delivered,Notification,Low,Support Team
+1071,Wrong color scheme,UI Bug,Medium,Frontend Team
+54,Payment gateway issue,Payment,High,Payments Team
+3315,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2796,Need enhancement,Feature Request,Critical,Product Team
+1798,Cannot connect to server,Infrastructure,Medium,DevOps Team
+1912,Infrastructure issue,Infrastructure,Low,DevOps Team
+259,Transaction error,Payment,High,Payments Team
+506,OTP not received,Authentication,Medium,Auth Team
+753,account locked,Authentication,Critical,Auth Team
+2324,Alerts not sent,Notification,Medium,Support Team
+218,Refund not processed,Payment,Low,Payments Team
+825,Wrong color sch3m3,UI Bug,Medium,Frontend Team
+2016,alerts not sent,Notification,Low,Support Team
+3437,good morning,OUT_OF_SCOPE,Low,N/A
+2615,Customizable dashboard,Feature Request,Medium,Product Team
+1390,Data not saving,Application Bug,Low,Backend Team
+2867,Page loading delay,Performance,Critical,Backend Team
+1267,Unexpected logout,Application Bug,Critical,Backend Team
+2824,Performance issue,Performance,Low,Backend Team
+3156,Slow database queries,Performance,High,Backend Team
+1599,feature not working,Application Bug,Medium,Backend Team
+3116,page freezes,Performance,Medium,Backend Team
+2358,email not received,Notification,Low,Support Team
+1608,Infrastructure issue,Infrastructure,Low,DevOps Team
+1595,Feature not working,Application Bug,Critical,Backend Team
+772,Cannot change password,Authentication,Medium,Auth Team
+3219,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3167,High memory usage,Performance,Low,Backend Team
+1177,Visual bug,UI Bug,Low,Frontend Team
+3082,App slow,Performance,Critical,Backend Team
+1869,High CPU usage,Infrastructure,Medium,DevOps Team
+1086,UI misaligned,UI Bug,Medium,Frontend Team
+2357,Reminder not triggered,Notification,Medium,Support Team
+2464,export data option,Feature Request,Critical,Product Team
+1326,Unexpected error,Application Bug,Critical,Backend Team
+2442,Export data option,Feature Request,Low,Product Team
+1464,Data not saving,Application Bug,High,Backend Team
+807,Button not clickable,UI Bug,Medium,Frontend Team
+2154,Email not received,Notification,Medium,Support Team
+1404,App h@ngs on st@rt,Application Bug,Low,Backend Team
+2139,OTP delayed,Notification,Medium,Support Team
+2021,Push f@ils on Android,Notification,Medium,Support Team
+3375,thank you,OUT_OF_SCOPE,Low,N/A
+2459,Need enhancement,Feature Request,Low,Product Team
+3212,what is your name,OUT_OF_SCOPE,Low,N/A
+1164,responsive design issue,UI Bug,Low,Frontend Team
+964,dropdown not working,UI Bug,High,Frontend Team
+3329,hello,OUT_OF_SCOPE,Low,N/A
+1913,Cannot connect to server,Infrastructure,High,DevOps Team
+817,visual bug,UI Bug,High,Frontend Team
+399,Billing mismatch,Payment,High,Payments Team
+585,cannot sign in,Authentication,Low,Auth Team
+3226,how are you,OUT_OF_SCOPE,Low,N/A
+2030,R3mind3r not trigg3r3d,Notification,Low,Support Team
+949,text overlapping,UI Bug,Medium,Frontend Team
+705,Account verification failed,Authentication,Medium,Auth Team
+432,Login timeout,Authentication,Medium,Auth Team
+1689,Cannot connect to server,Infrastructure,High,DevOps Team
+293,billing mismatch,Payment,High,Payments Team
+3249,hello,OUT_OF_SCOPE,Low,N/A
+146,Unable to pay,Payment,Low,Payments Team
+324,Transaction error,Payment,Medium,Payments Team
+2034,Reminder not triggered,Notification,Low,Support Team
+2429,Add n3w option,Feature Request,Low,Product Team
+1166,Responsive design issue,UI Bug,Medium,Frontend Team
+2051,Alerts not sent,Notification,Low,Support Team
+2644,Additional reporting,Feature Request,Low,Product Team
+340,payment confirmation missing,Payment,Low,Payments Team
+2348,email not received,Notification,Medium,Support Team
+266,Invoic3 not g3n3r@t3d,Payment,High,Payments Team
+2690,Request new feature,Feature Request,High,Product Team
+1772,memory leak,Infrastructure,Low,DevOps Team
+272,Cannot add card,Payment,Low,Payments Team
+697,Login failed,Authentication,Low,Auth Team
+3409,hello,OUT_OF_SCOPE,Low,N/A
+245,Transaction not completed,Payment,Low,Payments Team
+3230,random text,OUT_OF_SCOPE,Low,N/A
+477,Authentication error,Authentication,Low,Auth Team
+2033,SMS not sent,Notification,High,Support Team
+2928,slow d@t@b@s3 qu3ri3s,Performance,Medium,Backend Team
+2650,add new option,Feature Request,Low,Product Team
+814,menu not responding,UI Bug,High,Frontend Team
+1915,Network failure,Infrastructure,Low,DevOps Team
+2939,slow response time,Performance,Low,Backend Team
+3412,what is your name,OUT_OF_SCOPE,Low,N/A
+1805,Latency high,Infrastructure,Medium,DevOps Team
+2700,Add dark mode,Feature Request,High,Product Team
+251,Charged twice,Payment,Low,Payments Team
+546,Session expired,Authentication,High,Auth Team
+739,Cannot change password,Authentication,Medium,Auth Team
+311,Invoice not generated,Payment,Medium,Payments Team
+1132,Button not clickable,UI Bug,Medium,Frontend Team
+1450,Unexpected error,Application Bug,Low,Backend Team
+3335,thank you,OUT_OF_SCOPE,Low,N/A
+16,Payment gateway issue,Payment,Low,Payments Team
+3023,system sluggish,Performance,Medium,Backend Team
+2424,Add dark mode,Feature Request,Critical,Product Team
+3296,just saying hi,OUT_OF_SCOPE,Low,N/A
+364,Payment gateway issue,Payment,Low,Payments Team
+183,unable to pay,Payment,Low,Payments Team
+1195,Icons misaligned,UI Bug,Low,Frontend Team
+2531,Product improvement,Feature Request,High,Product Team
+1122,Visual bug,UI Bug,Low,Frontend Team
+1183,Button not clickable,UI Bug,Medium,Frontend Team
+3271,thank you,OUT_OF_SCOPE,Low,N/A
+615,cannot sign in,Authentication,Medium,Auth Team
+1467,unexpected error,Application Bug,Medium,Backend Team
+402,Unable to login,Authentication,Low,Auth Team
+935,Screen layout broken,UI Bug,Medium,Frontend Team
+2283,Push fails on Android,Notification,Medium,Support Team
+2277,Notification missing,Notification,Low,Support Team
+727,login timeout,Authentication,Medium,Auth Team
+827,Scrollbar missing,UI Bug,Low,Frontend Team
+1522,unexpected error,Application Bug,Low,Backend Team
+137,Payment failed,Payment,High,Payments Team
+629,Session expired,Authentication,High,Auth Team
+335,Transaction not completed,Payment,High,Payments Team
+391,Payment gateway issue,Payment,High,Payments Team
+2874,Long wait time,Performance,Low,Backend Team
+1818,Server outage,Infrastructure,High,DevOps Team
+3097,slow database queries,Performance,High,Backend Team
+711,two-factor auth failed,Authentication,Low,Auth Team
+1040,UI misaligned,UI Bug,Low,Frontend Team
+2574,Product improvement,Feature Request,Low,Product Team
+3306,how are you,OUT_OF_SCOPE,Low,N/A
+1562,Bug in application,Application Bug,Low,Backend Team
+3165,Performance issue,Performance,Medium,Backend Team
+2888,High memory usage,Performance,Critical,Backend Team
+1113,Wrong color scheme,UI Bug,High,Frontend Team
+1224,Unexpected logout,Application Bug,Low,Backend Team
+2305,SMS not sent,Notification,Medium,Support Team
+1509,app crashes,Application Bug,Medium,Backend Team
+1751,High CPU usage,Infrastructure,Low,DevOps Team
+3084,Performance degradation,Performance,Medium,Backend Team
+339,Transaction error,Payment,Low,Payments Team
+216,P@ym3nt didn't go through,Payment,High,Payments Team
+1342,app freezes,Application Bug,Critical,Backend Team
+2882,performance issue,Performance,Medium,Backend Team
+3221,good morning,OUT_OF_SCOPE,Low,N/A
+2234,push fails on android,Notification,Low,Support Team
+2603,F3@tur3 sugg3stion,Feature Request,Medium,Product Team
+2334,Alert shows error,Notification,Medium,Support Team
+102,Ch@rg3d twic3,Payment,Low,Payments Team
+2477,Add new option,Feature Request,Low,Product Team
+172,Payment failed,Payment,Low,Payments Team
+108,invoice not generated,Payment,Medium,Payments Team
+2422,Export data option,Feature Request,Critical,Product Team
+3425,hello,OUT_OF_SCOPE,Low,N/A
+2535,Additional reporting,Feature Request,Low,Product Team
+2308,OTP delayed,Notification,Medium,Support Team
+3149,App slow,Performance,Medium,Backend Team
+2346,message not delivered,Notification,Medium,Support Team
+2315,OTP delayed,Notification,Low,Support Team
+2591,mor3 filt3rs,Feature Request,Low,Product Team
+2685,Need enhancement,Feature Request,Critical,Product Team
+2954,slow response time,Performance,High,Backend Team
+1041,button not click@bl3,UI Bug,Low,Frontend Team
+2121,Push notification failed,Notification,High,Support Team
+1525,app closes unexpectedly,Application Bug,Medium,Backend Team
+2937,Slow database queries,Performance,Low,Backend Team
+482,Login timeout,Authentication,Medium,Auth Team
+3022,performance issue,Performance,Critical,Backend Team
+2552,new functionality request,Feature Request,Critical,Product Team
+1763,Server down,Infrastructure,Low,DevOps Team
+2808,Lag in application,Performance,High,Backend Team
+3164,Page freezes,Performance,High,Backend Team
+2388,Notification missing,Notification,Low,Support Team
+2359,R3mind3r not trigg3r3d,Notification,Low,Support Team
+406,Login timeout,Authentication,Medium,Auth Team
+758,Unable to login,Authentication,Medium,Auth Team
+2257,Alert shows error,Notification,Medium,Support Team
+98,charged twice,Payment,Medium,Payments Team
+1334,Bug in application,Application Bug,High,Backend Team
+2894,Long wait time,Performance,Low,Backend Team
+3180,performance issue,Performance,Medium,Backend Team
+2270,Message not delivered,Notification,Critical,Support Team
+2059,push fails on android,Notification,Low,Support Team
+2426,More filters,Feature Request,Low,Product Team
+149,Invoice not generated,Payment,Medium,Payments Team
+29,transaction not completed,Payment,Low,Payments Team
+2361,Delayed notification,Notification,Low,Support Team
+2273,alert shows error,Notification,Medium,Support Team
+693,Login timeout,Authentication,Low,Auth Team
+1387,application stops,Application Bug,Low,Backend Team
+1846,Network failure,Infrastructure,High,DevOps Team
+3383,thank you,OUT_OF_SCOPE,Low,N/A
+1600,unexpected error,Application Bug,High,Backend Team
+702,account verification failed,Authentication,Low,Auth Team
+1709,server outage,Infrastructure,Medium,DevOps Team
+455,Login failed,Authentication,Low,Auth Team
+2041,Reminder not triggered,Notification,High,Support Team
+2413,Need enhancement,Feature Request,Low,Product Team
+610,Account verification failed,Authentication,Low,Auth Team
+168,transaction error,Payment,Low,Payments Team
+731,account locked,Authentication,Medium,Auth Team
+3085,App slow,Performance,Low,Backend Team
+3083,App slow,Performance,High,Backend Team
+2290,m3ss@g3 not d3liv3r3d,Notification,Medium,Support Team
+1623,Server down,Infrastructure,Low,DevOps Team
+588,login timeout,Authentication,Low,Auth Team
+1402,Feature not working,Application Bug,Medium,Backend Team
+1701,Latency high,Infrastructure,High,DevOps Team
+2517,Customizable dashboard,Feature Request,Medium,Product Team
+2716,New functionality request,Feature Request,Medium,Product Team
+1380,Unexpected error,Application Bug,Low,Backend Team
+2090,Notification sound missing,Notification,Medium,Support Team
+2176,Push fails on Android,Notification,Medium,Support Team
+2489,Feature suggestion,Feature Request,Critical,Product Team
+2217,Email not received,Notification,Medium,Support Team
+2795,Add new option,Feature Request,Low,Product Team
+442,OTP not received,Authentication,High,Auth Team
+2052,Notification sound missing,Notification,Medium,Support Team
+1302,app closes unexpectedly,Application Bug,Low,Backend Team
+2913,performance degradation,Performance,Medium,Backend Team
+1305,Bug in application,Application Bug,Medium,Backend Team
+237,Invoice not generated,Payment,Medium,Payments Team
+521,Authentication error,Authentication,Low,Auth Team
+736,Cannot change password,Authentication,Medium,Auth Team
+3047,Long wait time,Performance,Critical,Backend Team
+2107,delayed notification,Notification,Medium,Support Team
+593,password reset issue,Authentication,Low,Auth Team
+1304,Unexpected logout,Application Bug,Medium,Backend Team
+1388,Unexpected error,Application Bug,High,Backend Team
+2242,Notification sound missing,Notification,Medium,Support Team
+2563,Need enhancement,Feature Request,Low,Product Team
+3202,how are you,OUT_OF_SCOPE,Low,N/A
+905,Visu@l bug,UI Bug,Medium,Frontend Team
+2918,cpu spikes,Performance,High,Backend Team
+1280,App hangs on start,Application Bug,Low,Backend Team
+2752,Export data option,Feature Request,Medium,Product Team
+3300,what is your name,OUT_OF_SCOPE,Low,N/A
+3095,Long w@it tim3,Performance,Medium,Backend Team
+2823,slow database queries,Performance,Low,Backend Team
+2729,New functionality request,Feature Request,Medium,Product Team
+707,Login failed,Authentication,Medium,Auth Team
+3032,CPU spikes,Performance,Low,Backend Team
+746,account verification failed,Authentication,Medium,Auth Team
+1940,Database error,Infrastructure,High,DevOps Team
+2848,Performance issue,Performance,High,Backend Team
+514,Login timeout,Authentication,Medium,Auth Team
+82,unable to pay,Payment,Medium,Payments Team
+1309,App fr33z3s,Application Bug,Low,Backend Team
+2857,page freezes,Performance,Critical,Backend Team
+915,Wrong color sch3m3,UI Bug,High,Frontend Team
+3169,cpu spikes,Performance,Medium,Backend Team
+3154,Slow response time,Performance,Medium,Backend Team
+775,Account locked,Authentication,Critical,Auth Team
+330,Invoice not generated,Payment,Medium,Payments Team
+2055,Email not received,Notification,Low,Support Team
+2002,Notification sound missing,Notification,Critical,Support Team
+944,Responsive design issue,UI Bug,Medium,Frontend Team
+823,Icons misaligned,UI Bug,Low,Frontend Team
+910,ui mis@lign3d,UI Bug,Low,Frontend Team
+182,Cannot add card,Payment,Low,Payments Team
+165,Payment gateway issue,Payment,Low,Payments Team
+1524,Error message displayed,Application Bug,Critical,Backend Team
+452,authentication error,Authentication,Medium,Auth Team
+1312,unexpected error,Application Bug,Medium,Backend Team
+1112,visual bug,UI Bug,High,Frontend Team
+3419,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1288,App freezes,Application Bug,Medium,Backend Team
+328,Payment gateway issue,Payment,Critical,Payments Team
+1791,Server outage,Infrastructure,High,DevOps Team
+3049,slow database queries,Performance,Critical,Backend Team
+2008,d3l@y3d notific@tion,Notification,Medium,Support Team
+1859,Cannot connect to server,Infrastructure,High,DevOps Team
+313,Tr@ns@ction 3rror,Payment,Medium,Payments Team
+833,Dropdown not working,UI Bug,Low,Frontend Team
+1202,unexpected error,Application Bug,Low,Backend Team
+2658,Add new option,Feature Request,Medium,Product Team
+2367,Notific@tion missing,Notification,Critical,Support Team
+2135,notification missing,Notification,High,Support Team
+2210,m3ss@g3 not d3liv3r3d,Notification,Medium,Support Team
+2667,Product improvement,Feature Request,Medium,Product Team
+1482,App hangs on start,Application Bug,High,Backend Team
+778,Session expired,Authentication,Low,Auth Team
+800,Account v3rific@tion f@il3d,Authentication,Medium,Auth Team
+55,Payment didn't go through,Payment,Critical,Payments Team
+1921,S3rvic3 un@v@il@bl3,Infrastructure,Critical,DevOps Team
+2966,Page loading delay,Performance,Low,Backend Team
+2482,Integration with X service,Feature Request,Low,Product Team
+1702,latency high,Infrastructure,Low,DevOps Team
+2162,Delayed notification,Notification,Low,Support Team
+3223,thank you,OUT_OF_SCOPE,Low,N/A
+988,Button not click@bl3,UI Bug,Critical,Frontend Team
+2923,Performance issue,Performance,Low,Backend Team
+1395,Data not saving,Application Bug,Low,Backend Team
+769,Cannot change password,Authentication,Medium,Auth Team
+3046,Slow database queries,Performance,High,Backend Team
+286,Payment gateway issue,Payment,Low,Payments Team
+3029,Performance degradation,Performance,Medium,Backend Team
+429,Authentication error,Authentication,Low,Auth Team
+2080,alert shows error,Notification,Critical,Support Team
+723,Login f@il3d,Authentication,High,Auth Team
+952,visual bug,UI Bug,Critical,Frontend Team
+2263,Push notification failed,Notification,High,Support Team
+990,Responsive design issue,UI Bug,Low,Frontend Team
+3206,random text,OUT_OF_SCOPE,Low,N/A
+2335,push notification failed,Notification,Medium,Support Team
+327,charged twice,Payment,Medium,Payments Team
+1384,Function not @v@il@bl3,Application Bug,Medium,Backend Team
+1725,Network failure,Infrastructure,Low,DevOps Team
+1087,Icons misaligned,UI Bug,Low,Frontend Team
+342,Invoice not generated,Payment,Medium,Payments Team
+148,payment gateway issue,Payment,Medium,Payments Team
+2684,Product improvement,Feature Request,Medium,Product Team
+1108,Responsive design issue,UI Bug,Medium,Frontend Team
+849,M3nu not r3sponding,UI Bug,Medium,Frontend Team
+967,UI mis@lign3d,UI Bug,Critical,Frontend Team
+2822,slow response time,Performance,Low,Backend Team
+2204,Push notification failed,Notification,High,Support Team
+662,cannot sign in,Authentication,Medium,Auth Team
+1003,screen layout broken,UI Bug,Low,Frontend Team
+2686,More filters,Feature Request,Low,Product Team
+2884,long wait time,Performance,High,Backend Team
+2689,Product improvement,Feature Request,Critical,Product Team
+3048,System sluggish,Performance,Low,Backend Team
+1880,service unavailable,Infrastructure,Medium,DevOps Team
+3234,how are you,OUT_OF_SCOPE,Low,N/A
+1204,App closes unexpectedly,Application Bug,Medium,Backend Team
+1991,Cannot connect to server,Infrastructure,Medium,DevOps Team
+25,Charged twice,Payment,High,Payments Team
+3227,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3080,page loading delay,Performance,Medium,Backend Team
+3421,good morning,OUT_OF_SCOPE,Low,N/A
+2643,Add new option,Feature Request,Medium,Product Team
+876,Scrollbar missing,UI Bug,Critical,Frontend Team
+3435,tell me a joke,OUT_OF_SCOPE,Low,N/A
+939,Screen layout broken,UI Bug,Critical,Frontend Team
+2872,lag in application,Performance,High,Backend Team
+3407,thank you,OUT_OF_SCOPE,Low,N/A
+386,Cannot add card,Payment,Medium,Payments Team
+2637,Need enhancement,Feature Request,High,Product Team
+2873,Long w@it tim3,Performance,Low,Backend Team
+2529,Add new option,Feature Request,Medium,Product Team
+2292,Notification sound missing,Notification,Low,Support Team
+2404,need enhancement,Feature Request,Low,Product Team
+937,menu not responding,UI Bug,Low,Frontend Team
+2960,slow response time,Performance,Low,Backend Team
+3354,how are you,OUT_OF_SCOPE,Low,N/A
+1333,Unexpected error,Application Bug,Medium,Backend Team
+1935,High CPU usage,Infrastructure,Medium,DevOps Team
+936,T3xt ov3rl@pping,UI Bug,Low,Frontend Team
+567,login failed,Authentication,Medium,Auth Team
+1855,Server down,Infrastructure,High,DevOps Team
+2779,Product improvement,Feature Request,Medium,Product Team
+1646,Cannot connect to server,Infrastructure,Medium,DevOps Team
+2441,Add dark mode,Feature Request,Critical,Product Team
+1793,Network failure,Infrastructure,Low,DevOps Team
+1431,App hangs on start,Application Bug,High,Backend Team
+2665,Product improvement,Feature Request,Medium,Product Team
+1014,Scrollbar missing,UI Bug,High,Frontend Team
+1929,Cannot connect to server,Infrastructure,Medium,DevOps Team
+2588,add new option,Feature Request,Medium,Product Team
+127,Unable to pay,Payment,Low,Payments Team
+2409,New functionality request,Feature Request,Medium,Product Team
+1348,unexpected error,Application Bug,Medium,Backend Team
+356,Payment failed,Payment,Low,Payments Team
+828,Responsive design issue,UI Bug,Low,Frontend Team
+1640,Server down,Infrastructure,Medium,DevOps Team
+985,Screen layout broken,UI Bug,High,Frontend Team
+2189,otp delayed,Notification,High,Support Team
+2925,Page freezes,Performance,High,Backend Team
+363,charged twice,Payment,Low,Payments Team
+2350,M3ss@g3 not d3liv3r3d,Notification,Medium,Support Team
+346,Payment failed,Payment,High,Payments Team
+2370,Notification missing,Notification,Low,Support Team
+2916,High memory usage,Performance,Low,Backend Team
+712,OTP not received,Authentication,Medium,Auth Team
+2373,Email not received,Notification,Medium,Support Team
+11,Payment gateway issue,Payment,High,Payments Team
+3344,just saying hi,OUT_OF_SCOPE,Low,N/A
+2117,Notification sound missing,Notification,Medium,Support Team
+1835,server outage,Infrastructure,High,DevOps Team
+794,Unable to login,Authentication,Medium,Auth Team
+3174,Page freezes,Performance,Medium,Backend Team
+95,Transaction not completed,Payment,Low,Payments Team
+130,Payment gateway issue,Payment,Critical,Payments Team
+2576,Customizable dashboard,Feature Request,Medium,Product Team
+3332,what is your name,OUT_OF_SCOPE,Low,N/A
+2264,Alerts not sent,Notification,Medium,Support Team
+1901,Network failure,Infrastructure,Medium,DevOps Team
+2520,additional reporting,Feature Request,Medium,Product Team
+2744,Export data option,Feature Request,Medium,Product Team
+1933,service unavailable,Infrastructure,High,DevOps Team
+2472,add dark mode,Feature Request,Low,Product Team
+1866,Service unavailable,Infrastructure,Medium,DevOps Team
+1659,High CPU usage,Infrastructure,Low,DevOps Team
+517,Account locked,Authentication,Low,Auth Team
+1858,service unavailable,Infrastructure,Medium,DevOps Team
+2244,Reminder not triggered,Notification,Medium,Support Team
+1278,Error message displayed,Application Bug,Medium,Backend Team
+3317,good morning,OUT_OF_SCOPE,Low,N/A
+951,Scrollbar missing,UI Bug,Medium,Frontend Team
+1121,Text overlapping,UI Bug,Low,Frontend Team
+2205,Push fails on Android,Notification,High,Support Team
+420,login failed,Authentication,Medium,Auth Team
+923,M3nu not r3sponding,UI Bug,Low,Frontend Team
+2532,Product improvement,Feature Request,Medium,Product Team
+478,Password reset issue,Authentication,Low,Auth Team
+2036,alert shows error,Notification,Medium,Support Team
+2507,Integration with X service,Feature Request,Medium,Product Team
+1693,network failure,Infrastructure,Medium,DevOps Team
+2546,Product improvement,Feature Request,Critical,Product Team
+1472,error message displayed,Application Bug,Low,Backend Team
+1203,Error message displayed,Application Bug,Low,Backend Team
+1670,Server down,Infrastructure,Medium,DevOps Team
+3187,cpu spikes,Performance,Low,Backend Team
+1971,Server outage,Infrastructure,Critical,DevOps Team
+2152,Push notific@tion f@il3d,Notification,Medium,Support Team
+821,Button not clickable,UI Bug,Low,Frontend Team
+1998,Network failure,Infrastructure,Medium,DevOps Team
+3289,hello,OUT_OF_SCOPE,Low,N/A
+1249,App crashes,Application Bug,Medium,Backend Team
+2528,add dark mode,Feature Request,Medium,Product Team
+3055,performance issue,Performance,Low,Backend Team
+2191,Alert shows error,Notification,Medium,Support Team
+2999,performance degradation,Performance,Medium,Backend Team
+1047,T3xt ov3rl@pping,UI Bug,Medium,Frontend Team
+1889,Latency high,Infrastructure,Low,DevOps Team
+616,account locked,Authentication,Medium,Auth Team
+1319,App hangs on start,Application Bug,High,Backend Team
+3308,what is your name,OUT_OF_SCOPE,Low,N/A
+3345,hello,OUT_OF_SCOPE,Low,N/A
+2137,Delayed notification,Notification,Low,Support Team
+2908,Slow response time,Performance,Low,Backend Team
+1773,load balancer error,Infrastructure,Medium,DevOps Team
+3384,just saying hi,OUT_OF_SCOPE,Low,N/A
+132,Payment confirmation missing,Payment,Medium,Payments Team
+78,Charged twice,Payment,Low,Payments Team
+2053,Delayed notification,Notification,High,Support Team
+725,Two-factor auth failed,Authentication,High,Auth Team
+1315,Function not available,Application Bug,Low,Backend Team
+1852,Network failure,Infrastructure,Medium,DevOps Team
+3351,thank you,OUT_OF_SCOPE,Low,N/A
+2639,Additional reporting,Feature Request,Critical,Product Team
+2847,slow response time,Performance,Medium,Backend Team
+1373,unexpected error,Application Bug,High,Backend Team
+1856,Server outage,Infrastructure,Medium,DevOps Team
+1320,Unexpected error,Application Bug,High,Backend Team
+3295,thank you,OUT_OF_SCOPE,Low,N/A
+2499,Export data option,Feature Request,Low,Product Team
+376,Payment confirmation missing,Payment,High,Payments Team
+1909,Database error,Infrastructure,High,DevOps Team
+334,P@ym3nt f@il3d,Payment,Low,Payments Team
+2592,request new feature,Feature Request,Critical,Product Team
+2645,add new option,Feature Request,High,Product Team
+2366,Reminder not triggered,Notification,Medium,Support Team
+1605,memory leak,Infrastructure,Medium,DevOps Team
+1119,text overlapping,UI Bug,Medium,Frontend Team
+3245,good morning,OUT_OF_SCOPE,Low,N/A
+1944,latency high,Infrastructure,Medium,DevOps Team
+2602,Add dark mode,Feature Request,Low,Product Team
+2377,Notification sound missing,Notification,Low,Support Team
+3388,what is your name,OUT_OF_SCOPE,Low,N/A
+1343,Unexpected logout,Application Bug,Medium,Backend Team
+321,Cannot add card,Payment,Medium,Payments Team
+1620,server outage,Infrastructure,Critical,DevOps Team
+2801,Performance degradation,Performance,Medium,Backend Team
+2061,Alert shows error,Notification,Medium,Support Team
+2220,Push fails on Android,Notification,Medium,Support Team
+1674,Database error,Infrastructure,Low,DevOps Team
+1943,latency high,Infrastructure,Medium,DevOps Team
+261,Payment didn't go through,Payment,Critical,Payments Team
+2699,Int3gr@tion with X s3rvic3,Feature Request,Low,Product Team
+2040,Email not received,Notification,Low,Support Team
+690,Cannot sign in,Authentication,Medium,Auth Team
+902,visual bug,UI Bug,High,Frontend Team
+2307,notification missing,Notification,Medium,Support Team
+2027,Push fails on Android,Notification,Critical,Support Team
+139,Ch@rg3d twic3,Payment,Low,Payments Team
+1918,high cpu usage,Infrastructure,Low,DevOps Team
+1829,Latency high,Infrastructure,Medium,DevOps Team
+1574,Application stops,Application Bug,Medium,Backend Team
+320,Payment confirmation missing,Payment,Medium,Payments Team
+654,Session expired,Authentication,High,Auth Team
+2138,Message not delivered,Notification,High,Support Team
+2666,New functionality request,Feature Request,High,Product Team
+559,Unable to login,Authentication,Low,Auth Team
+2188,push notification failed,Notification,Medium,Support Team
+113,payment confirmation missing,Payment,Medium,Payments Team
+532,Login timeout,Authentication,Medium,Auth Team
+225,transaction error,Payment,Medium,Payments Team
+724,password reset issue,Authentication,Low,Auth Team
+2781,Export d@t@ option,Feature Request,High,Product Team
+2948,App slow,Performance,Medium,Backend Team
+1434,Un3xp3ct3d logout,Application Bug,Low,Backend Team
+2374,Delayed notification,Notification,Low,Support Team
+2674,Addition@l r3porting,Feature Request,Medium,Product Team
+2746,Feature suggestion,Feature Request,Critical,Product Team
+1459,data not saving,Application Bug,Low,Backend Team
+3311,thank you,OUT_OF_SCOPE,Low,N/A
+847,Wrong color scheme,UI Bug,Medium,Frontend Team
+194,Payment didn't go through,Payment,Low,Payments Team
+1465,error message displayed,Application Bug,High,Backend Team
+947,Text overlapping,UI Bug,Medium,Frontend Team
+2022,alert shows error,Notification,Low,Support Team
+1630,High CPU usage,Infrastructure,Low,DevOps Team
+118,Cannot add card,Payment,Medium,Payments Team
+646,Two-factor auth failed,Authentication,Medium,Auth Team
+1871,server down,Infrastructure,Medium,DevOps Team
+4,Billing mismatch,Payment,Medium,Payments Team
+75,P@ym3nt confirm@tion missing,Payment,High,Payments Team
+1756,S3rvic3 un@v@il@bl3,Infrastructure,Medium,DevOps Team
+468,Authentication error,Authentication,High,Auth Team
+6,refund not processed,Payment,Low,Payments Team
+1247,App freezes,Application Bug,Medium,Backend Team
+920,screen layout broken,UI Bug,High,Frontend Team
+229,Payment confirmation missing,Payment,Low,Payments Team
+1064,wrong color sch3m3,UI Bug,Critical,Frontend Team
+243,Payment confirmation missing,Payment,Medium,Payments Team
+2621,request new feature,Feature Request,Medium,Product Team
+1161,Visual bug,UI Bug,Medium,Frontend Team
+2881,Performance degradation,Performance,High,Backend Team
+2571,add dark mode,Feature Request,Medium,Product Team
+1527,App crashes,Application Bug,Low,Backend Team
+1606,Cannot connect to server,Infrastructure,Medium,DevOps Team
+3198,Page loading delay,Performance,Medium,Backend Team
+3415,thank you,OUT_OF_SCOPE,Low,N/A
+2672,More filters,Feature Request,Low,Product Team
+2919,App slow,Performance,Medium,Backend Team
+1990,Cannot connect to server,Infrastructure,Medium,DevOps Team
+2697,Need enhancement,Feature Request,Medium,Product Team
+2363,notific@tion sound missing,Notification,Low,Support Team
+1976,disk full,Infrastructure,Medium,DevOps Team
+1762,Service unavailable,Infrastructure,Medium,DevOps Team
+1306,unexpected error,Application Bug,Critical,Backend Team
+1542,Unexpected logout,Application Bug,Medium,Backend Team
+2473,new functionality request,Feature Request,High,Product Team
+623,login timeout,Authentication,High,Auth Team
+2657,Add new option,Feature Request,Medium,Product Team
+1494,function not available,Application Bug,Medium,Backend Team
+111,c@nnot @dd c@rd,Payment,Low,Payments Team
+2276,Notification missing,Notification,High,Support Team
+3257,hello,OUT_OF_SCOPE,Low,N/A
+1170,Interface glitch,UI Bug,High,Frontend Team
+2818,page freezes,Performance,Low,Backend Team
+233,Transaction error,Payment,Critical,Payments Team
+67,Invoic3 not g3n3r@t3d,Payment,High,Payments Team
+3107,Page freezes,Performance,Critical,Backend Team
+2073,push notification failed,Notification,Low,Support Team
+2193,Push notification failed,Notification,Medium,Support Team
+537,otp not received,Authentication,Low,Auth Team
+126,billing mismatch,Payment,Low,Payments Team
+2134,sms not sent,Notification,Low,Support Team
+1255,Data not saving,Application Bug,Low,Backend Team
+2845,Page loading delay,Performance,Low,Backend Team
+1977,Load balancer error,Infrastructure,Medium,DevOps Team
+2819,CPU spikes,Performance,Medium,Backend Team
+2671,Export data option,Feature Request,Medium,Product Team
+2076,Reminder not triggered,Notification,High,Support Team
+485,login failed,Authentication,High,Auth Team
+1655,s3rvic3 un@v@il@bl3,Infrastructure,High,DevOps Team
+3071,CPU spik3s,Performance,High,Backend Team
+2606,Additional reporting,Feature Request,Medium,Product Team
+2755,New functionality request,Feature Request,Low,Product Team
+1775,Lo@d b@l@nc3r 3rror,Infrastructure,Medium,DevOps Team
+2411,Need enhancement,Feature Request,Low,Product Team
+919,UI misaligned,UI Bug,Medium,Frontend Team
+1647,Latency high,Infrastructure,High,DevOps Team
+1027,Text overlapping,UI Bug,Medium,Frontend Team
+1031,T3xt ov3rl@pping,UI Bug,Medium,Frontend Team
+883,Text overlapping,UI Bug,Medium,Frontend Team
+1336,application stops,Application Bug,High,Backend Team
+2556,request new feature,Feature Request,Medium,Product Team
+365,P@ym3nt confirm@tion missing,Payment,Low,Payments Team
+2126,OTP d3l@y3d,Notification,Low,Support Team
+28,refund not processed,Payment,High,Payments Team
+474,Password reset issue,Authentication,Medium,Auth Team
+526,Session expired,Authentication,Medium,Auth Team
+726,otp not received,Authentication,Critical,Auth Team
+56,Payment didn't go through,Payment,Medium,Payments Team
+639,Two-factor auth failed,Authentication,Low,Auth Team
+303,Payment didn't go through,Payment,Medium,Payments Team
+2993,Performance degradation,Performance,Medium,Backend Team
+1277,feature not working,Application Bug,Low,Backend Team
+3025,Slow response time,Performance,High,Backend Team
+625,C@nnot sign in,Authentication,Medium,Auth Team
+2056,Reminder not triggered,Notification,Low,Support Team
+1281,app hangs on start,Application Bug,Critical,Backend Team
+1050,Button not clickable,UI Bug,High,Frontend Team
+337,cannot add card,Payment,Medium,Payments Team
+48,Invoice not generated,Payment,Low,Payments Team
+107,Unable to pay,Payment,Low,Payments Team
+2398,Alerts not sent,Notification,Medium,Support Team
+1080,T3xt ov3rl@pping,UI Bug,Critical,Frontend Team
+2287,OTP delayed,Notification,Low,Support Team
+2262,Al3rt shows 3rror,Notification,High,Support Team
+1145,Button not clickable,UI Bug,Medium,Frontend Team
+3398,random text,OUT_OF_SCOPE,Low,N/A
+2297,Notification missing,Notification,Low,Support Team
+1837,High CPU usage,Infrastructure,Low,DevOps Team
+1754,Service unavailable,Infrastructure,Critical,DevOps Team
+1102,Screen layout broken,UI Bug,Medium,Frontend Team
+1969,server outage,Infrastructure,Critical,DevOps Team
+3148,Performance issue,Performance,Medium,Backend Team
+524,login timeout,Authentication,Medium,Auth Team
+2281,delayed notification,Notification,Low,Support Team
+1429,Function not available,Application Bug,Critical,Backend Team
+2582,feature suggestion,Feature Request,Critical,Product Team
+2992,L@g in @pplic@tion,Performance,High,Backend Team
+604,Two-factor auth failed,Authentication,Medium,Auth Team
+1490,Unexpected logout,Application Bug,Low,Backend Team
+3326,random text,OUT_OF_SCOPE,Low,N/A
+61,Invoice not generated,Payment,Low,Payments Team
+3155,p@g3 fr33z3s,Performance,Critical,Backend Team
+672,account verification failed,Authentication,Low,Auth Team
+93,Transaction not completed,Payment,Medium,Payments Team
+667,Account locked,Authentication,Critical,Auth Team
+1888,infrastructure issue,Infrastructure,Medium,DevOps Team
+281,payment gateway issue,Payment,High,Payments Team
+1720,Infrastructure issue,Infrastructure,Medium,DevOps Team
+360,Transaction not completed,Payment,Critical,Payments Team
+900,interface glitch,UI Bug,High,Frontend Team
+1936,high cpu usage,Infrastructure,Low,DevOps Team
+1995,Memory leak,Infrastructure,Low,DevOps Team
+2656,additional reporting,Feature Request,High,Product Team
+761,Password reset issue,Authentication,High,Auth Team
+2159,Push fails on Android,Notification,Medium,Support Team
+3009,slow database queries,Performance,Low,Backend Team
+43,Unable to pay,Payment,Medium,Payments Team
+2174,sms not sent,Notification,Medium,Support Team
+205,Cannot add card,Payment,Medium,Payments Team
+1474,Feature not working,Application Bug,High,Backend Team
+2101,Notification missing,Notification,Low,Support Team
+2594,Add dark mode,Feature Request,Medium,Product Team
+69,R3fund not proc3ss3d,Payment,High,Payments Team
+1876,Server outage,Infrastructure,Low,DevOps Team
+2727,Add new option,Feature Request,Low,Product Team
+2232,Message not delivered,Notification,Low,Support Team
+138,Cannot add card,Payment,Medium,Payments Team
+797,account locked,Authentication,Medium,Auth Team
+2181,Alerts not sent,Notification,Low,Support Team
+2129,alert shows error,Notification,High,Support Team
+759,session expired,Authentication,Low,Auth Team
+542,Login timeout,Authentication,Low,Auth Team
+1020,Responsive design issue,UI Bug,Low,Frontend Team
+2631,Need enhancement,Feature Request,Medium,Product Team
+166,P@ym3nt f@il3d,Payment,Low,Payments Team
+249,Billing mismatch,Payment,Medium,Payments Team
+1332,App freezes,Application Bug,Medium,Backend Team
+2018,notification sound missing,Notification,Low,Support Team
+447,account locked,Authentication,Low,Auth Team
+2483,Request new feature,Feature Request,Medium,Product Team
+1359,Error message displayed,Application Bug,Medium,Backend Team
+2146,Alerts not sent,Notification,Low,Support Team
+1330,Function not available,Application Bug,Medium,Backend Team
+3338,how are you,OUT_OF_SCOPE,Low,N/A
+2151,R3mind3r not trigg3r3d,Notification,Medium,Support Team
+435,Login timeout,Authentication,High,Auth Team
+2123,push f@ils on @ndroid,Notification,Medium,Support Team
+578,S3ssion 3xpir3d,Authentication,Medium,Auth Team
+2740,additional reporting,Feature Request,High,Product Team
+3147,cpu spikes,Performance,Medium,Backend Team
+2449,new functionality request,Feature Request,Low,Product Team
+1849,infrastructure issue,Infrastructure,Medium,DevOps Team
+763,Unable to login,Authentication,Medium,Auth Team
+389,refund not processed,Payment,Medium,Payments Team
+236,Billing mismatch,Payment,Medium,Payments Team
+2990,system sluggish,Performance,High,Backend Team
+1985,Disk full,Infrastructure,Medium,DevOps Team
+268,Charged twice,Payment,Medium,Payments Team
+771,OTP not received,Authentication,Low,Auth Team
+2166,Alerts not sent,Notification,Medium,Support Team
+438,cannot change password,Authentication,Medium,Auth Team
+674,two-factor auth failed,Authentication,Low,Auth Team
+250,Billing mismatch,Payment,Medium,Payments Team
+2202,SMS not sent,Notification,Low,Support Team
+1575,Application stops,Application Bug,Medium,Backend Team
+2143,sms not sent,Notification,Low,Support Team
+2082,Alert shows error,Notification,High,Support Team
+3373,good morning,OUT_OF_SCOPE,Low,N/A
+3377,hello,OUT_OF_SCOPE,Low,N/A
+3145,App slow,Performance,Critical,Backend Team
+449,Login timeout,Authentication,Medium,Auth Team
+1470,App closes unexpectedly,Application Bug,Medium,Backend Team
+717,Unable to login,Authentication,Low,Auth Team
+3403,tell me a joke,OUT_OF_SCOPE,Low,N/A
+3215,thank you,OUT_OF_SCOPE,Low,N/A
+2049,Alerts not sent,Notification,Medium,Support Team
+1902,cannot connect to server,Infrastructure,Critical,DevOps Team
+2861,Performance issue,Performance,Medium,Backend Team
+1169,Menu not responding,UI Bug,Medium,Frontend Team
+83,transaction error,Payment,Low,Payments Team
+2776,Export data option,Feature Request,Medium,Product Team
+1461,Feature not working,Application Bug,Low,Backend Team
+1894,load balancer error,Infrastructure,Critical,DevOps Team
+1669,S3rv3r down,Infrastructure,Low,DevOps Team
+2001,notification sound missing,Notification,Medium,Support Team
+476,Password reset issue,Authentication,Medium,Auth Team
+518,Account locked,Authentication,Low,Auth Team
+405,Login f@il3d,Authentication,Medium,Auth Team
+385,Payment confirmation missing,Payment,Medium,Payments Team
+2786,Request new feature,Feature Request,Low,Product Team
+2153,push fails on android,Notification,Medium,Support Team
+1634,Server down,Infrastructure,Low,DevOps Team
+3279,thank you,OUT_OF_SCOPE,Low,N/A
+689,Cannot change password,Authentication,High,Auth Team
+1241,App freezes,Application Bug,Low,Backend Team
+63,Transaction not completed,Payment,Low,Payments Team
+853,Menu not responding,UI Bug,Critical,Frontend Team
+3157,Performance issue,Performance,Low,Backend Team
+2837,page freezes,Performance,High,Backend Team
+1263,App freezes,Application Bug,Low,Backend Team
+224,ch@rg3d twic3,Payment,Low,Payments Team
+2194,@l3rts not s3nt,Notification,Medium,Support Team
+374,Billing mism@tch,Payment,Critical,Payments Team
+1825,Load balancer error,Infrastructure,Medium,DevOps Team
+2907,Performance issue,Performance,High,Backend Team
+3290,how are you,OUT_OF_SCOPE,Low,N/A
+2981,Performance issue,Performance,Low,Backend Team
+3081,Long wait time,Performance,High,Backend Team
+10,Transaction not completed,Payment,High,Payments Team
+2498,Add dark mode,Feature Request,Medium,Product Team
+1945,Server down,Infrastructure,High,DevOps Team
+1839,Memory leak,Infrastructure,Low,DevOps Team
+709,authentication error,Authentication,Low,Auth Team
+256,Charged twice,Payment,Medium,Payments Team
+1618,Disk full,Infrastructure,Medium,DevOps Team
+390,payment gateway issue,Payment,Medium,Payments Team
+1582,Unexpected error,Application Bug,Medium,Backend Team
+925,button not clickable,UI Bug,Medium,Frontend Team
+2509,add new option,Feature Request,High,Product Team
+2037,Alerts not sent,Notification,Low,Support Team
+2753,customizable dashboard,Feature Request,Medium,Product Team
+1225,Function not available,Application Bug,Medium,Backend Team
+2550,Add dark mode,Feature Request,Critical,Product Team
+1947,Infrastructure issue,Infrastructure,Medium,DevOps Team
+740,account verification failed,Authentication,Low,Auth Team
+41,Payment gateway issue,Payment,Critical,Payments Team
+869,Menu not responding,UI Bug,Medium,Frontend Team
+540,Account locked,Authentication,Low,Auth Team
+3020,lag in application,Performance,Medium,Backend Team
+1372,app hangs on start,Application Bug,Low,Backend Team
+1146,Wrong color scheme,UI Bug,High,Frontend Team
+1032,UI misaligned,UI Bug,Low,Frontend Team
+373,payment confirmation missing,Payment,Medium,Payments Team
+668,Cannot sign in,Authentication,Low,Auth Team
+358,Transaction error,Payment,Medium,Payments Team
+968,Scrollbar missing,UI Bug,High,Frontend Team
+1354,Data not saving,Application Bug,Low,Backend Team
+1036,interface glitch,UI Bug,Low,Frontend Team
+471,Session expired,Authentication,Medium,Auth Team
+2975,Long w@it tim3,Performance,Medium,Backend Team
+1397,Bug in application,Application Bug,Medium,Backend Team
+3007,Performance degradation,Performance,High,Backend Team
+1550,Data not saving,Application Bug,Medium,Backend Team
+1257,Unexpected logout,Application Bug,Low,Backend Team
+2095,Push fails on Android,Notification,Low,Support Team
+1556,App hangs on start,Application Bug,Low,Backend Team
+2969,Page freezes,Performance,Low,Backend Team
+1251,Unexpected logout,Application Bug,Critical,Backend Team
+1700,Latency high,Infrastructure,Low,DevOps Team
+1253,Feature not working,Application Bug,Low,Backend Team
+3194,Lag in application,Performance,Medium,Backend Team
+80,invoice not generated,Payment,Medium,Payments Team
+1173,wrong color scheme,UI Bug,Medium,Frontend Team
+815,Dropdown not working,UI Bug,High,Frontend Team
+1853,high cpu usage,Infrastructure,High,DevOps Team
+2221,Message not delivered,Notification,High,Support Team
+2720,Export data option,Feature Request,High,Product Team
+3016,Performance issue,Performance,Critical,Backend Team
+2106,Message not delivered,Notification,High,Support Team
+134,transaction error,Payment,High,Payments Team
+1141,Screen layout broken,UI Bug,Low,Frontend Team
+934,Button not clickable,UI Bug,Low,Frontend Team
+929,UI misaligned,UI Bug,Low,Frontend Team
+824,Button not clickable,UI Bug,Medium,Frontend Team
+1532,Bug in application,Application Bug,Medium,Backend Team
+1215,Bug in application,Application Bug,Medium,Backend Team
+505,Login failed,Authentication,High,Auth Team
+3400,just saying hi,OUT_OF_SCOPE,Low,N/A
+2396,message not delivered,Notification,High,Support Team
+1997,High CPU usage,Infrastructure,High,DevOps Team
+2435,New functionality request,Feature Request,High,Product Team
+1959,Lo@d b@l@nc3r 3rror,Infrastructure,Medium,DevOps Team
+1385,Feature not working,Application Bug,Low,Backend Team
+895,Interface glitch,UI Bug,Low,Frontend Team
+829,Button not clickable,UI Bug,Low,Frontend Team
+3348,what is your name,OUT_OF_SCOPE,Low,N/A
+2524,Product improv3m3nt,Feature Request,Medium,Product Team
+1684,Network failure,Infrastructure,High,DevOps Team
+2953,CPU spikes,Performance,Low,Backend Team
+2933,Syst3m sluggish,Performance,Low,Backend Team
+2879,performance issue,Performance,High,Backend Team
+653,P@ssword r3s3t issu3,Authentication,Medium,Auth Team
+173,Transaction error,Payment,Low,Payments Team
+39,Unable to pay,Payment,High,Payments Team
+3281,hello,OUT_OF_SCOPE,Low,N/A
+714,Login timeout,Authentication,Low,Auth Team
+91,Transaction error,Payment,Low,Payments Team
+3387,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1206,Feature not working,Application Bug,Critical,Backend Team
+2834,Slow response time,Performance,Medium,Backend Team
+2965,performance issue,Performance,Low,Backend Team
+1828,Memory leak,Infrastructure,Medium,DevOps Team
+1156,Button not clickable,UI Bug,Medium,Frontend Team
+1325,Error message displayed,Application Bug,High,Backend Team
+217,Transaction not completed,Payment,Medium,Payments Team
+511,session expired,Authentication,High,Auth Team
+1681,High CPU usage,Infrastructure,Medium,DevOps Team
+500,Account locked,Authentication,Low,Auth Team
+2904,system sluggish,Performance,Medium,Backend Team
+1857,Infrastructure issue,Infrastructure,High,DevOps Team
+1389,application stops,Application Bug,Low,Backend Team
+1520,error message displayed,Application Bug,Low,Backend Team
+2387,Alerts not sent,Notification,Medium,Support Team
+3123,slow database queries,Performance,Low,Backend Team
+2077,Email not received,Notification,Medium,Support Team
+1541,function not available,Application Bug,Low,Backend Team
+1218,Feature not working,Application Bug,Medium,Backend Team
+2682,Customizable dashboard,Feature Request,Medium,Product Team
+1417,Error message displayed,Application Bug,High,Backend Team
+2218,Notific@tion missing,Notification,Low,Support Team
+2886,Slow response time,Performance,Medium,Backend Team
+1677,Server outage,Infrastructure,Medium,DevOps Team
+1198,Dropdown not working,UI Bug,Medium,Frontend Team
+1543,App freezes,Application Bug,High,Backend Team
+2540,More filters,Feature Request,Low,Product Team
+954,ui misaligned,UI Bug,Medium,Frontend Team
+2636,customizable dashboard,Feature Request,High,Product Team
+751,otp not received,Authentication,Low,Auth Team
+2706,more filters,Feature Request,High,Product Team
+235,Charged twice,Payment,Low,Payments Team
+733,login timeout,Authentication,Critical,Auth Team
+3431,thank you,OUT_OF_SCOPE,Low,N/A
+1157,dropdown not working,UI Bug,Low,Frontend Team
+2952,page freezes,Performance,Low,Backend Team
+2446,customizable dashboard,Feature Request,High,Product Team
+1210,bug in application,Application Bug,Low,Backend Team
+1066,Responsive design issue,UI Bug,Critical,Frontend Team
+2157,Alert shows error,Notification,Medium,Support Team
+1063,Visual bug,UI Bug,Low,Frontend Team
+2617,Add dark mode,Feature Request,Medium,Product Team
+1168,Icons misaligned,UI Bug,Medium,Frontend Team
+1493,Feature not working,Application Bug,Medium,Backend Team
+2835,Slow d@t@b@s3 qu3ri3s,Performance,Low,Backend Team
+885,interface glitch,UI Bug,Low,Frontend Team
+144,Tr@ns@ction 3rror,Payment,Medium,Payments Team
+3374,random text,OUT_OF_SCOPE,Low,N/A
+851,Screen layout broken,UI Bug,Low,Frontend Team
+2783,integration with x service,Feature Request,Medium,Product Team
+718,Password reset issue,Authentication,High,Auth Team
+3260,what is your name,OUT_OF_SCOPE,Low,N/A
+2503,Product improvement,Feature Request,Low,Product Team
+265,Invoice not generated,Payment,Medium,Payments Team
+76,transaction not completed,Payment,High,Payments Team
+2493,product improvement,Feature Request,Low,Product Team
+396,Payment gateway issue,Payment,High,Payments Team
+3159,P3rform@nc3 issu3,Performance,Critical,Backend Team
+2225,SMS not sent,Notification,Medium,Support Team
+3213,good morning,OUT_OF_SCOPE,Low,N/A
+397,unable to pay,Payment,Low,Payments Team
+1366,Bug in application,Application Bug,Medium,Backend Team
+2865,L@g in @pplic@tion,Performance,Low,Backend Team
+1904,Load balancer error,Infrastructure,Medium,DevOps Team
+596,Login failed,Authentication,Low,Auth Team
+2110,Message not delivered,Notification,Medium,Support Team
+1297,App crashes,Application Bug,Critical,Backend Team
+1822,Service unavailable,Infrastructure,Low,DevOps Team
+873,Dropdown not working,UI Bug,Medium,Frontend Team
+3339,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2327,Notification missing,Notification,Medium,Support Team
+1549,Application stops,Application Bug,Medium,Backend Team
+37,billing mismatch,Payment,Medium,Payments Team
+2711,request new feature,Feature Request,Low,Product Team
+2896,Slow response time,Performance,Low,Backend Team
+2144,Email not received,Notification,Low,Support Team
+2931,l@g in @pplic@tion,Performance,Low,Backend Team
+978,icons misaligned,UI Bug,Low,Frontend Team
+1572,Feature not working,Application Bug,Medium,Backend Team
+1123,Scrollbar missing,UI Bug,Critical,Frontend Team
+2787,Add dark mode,Feature Request,Low,Product Team
+2240,sms not sent,Notification,Medium,Support Team
+2505,Add dark mode,Feature Request,Low,Product Team
+1893,C@nnot conn3ct to s3rv3r,Infrastructure,Medium,DevOps Team
+676,@uth3ntic@tion 3rror,Authentication,Low,Auth Team
+2809,system sluggish,Performance,Medium,Backend Team
+729,Login timeout,Authentication,Low,Auth Team
+413,OTP not received,Authentication,High,Auth Team
+1517,App crashes,Application Bug,High,Backend Team
+1650,Disk full,Infrastructure,Medium,DevOps Team
+826,Wrong color scheme,UI Bug,Low,Frontend Team
+617,Two-factor auth failed,Authentication,Medium,Auth Team
+115,transaction not completed,Payment,High,Payments Team
+418,Login f@il3d,Authentication,Low,Auth Team
+1626,memory leak,Infrastructure,Critical,DevOps Team
+2653,Need enhancement,Feature Request,Medium,Product Team
+3370,how are you,OUT_OF_SCOPE,Low,N/A
+90,Transaction not completed,Payment,Low,Payments Team
+3440,just saying hi,OUT_OF_SCOPE,Low,N/A
+2083,Notification missing,Notification,Low,Support Team
+754,Unable to login,Authentication,High,Auth Team
+2547,integration with x service,Feature Request,High,Product Team
+1631,High CPU usage,Infrastructure,Medium,DevOps Team
+12,Invoice not generated,Payment,Medium,Payments Team
+2445,Customizable dashboard,Feature Request,Medium,Product Team
+285,payment failed,Payment,Medium,Payments Team
+1067,Interface glitch,UI Bug,Medium,Frontend Team
+1192,Scrollbar missing,UI Bug,Medium,Frontend Team
+1441,App freezes,Application Bug,Low,Backend Team
+3218,how are you,OUT_OF_SCOPE,Low,N/A
+3216,just saying hi,OUT_OF_SCOPE,Low,N/A
+2739,Customizable dashboard,Feature Request,Medium,Product Team
+3110,high memory usage,Performance,Medium,Backend Team
+1569,@pplic@tion stops,Application Bug,Medium,Backend Team
+2428,customizable dashboard,Feature Request,Critical,Product Team
+2738,Customizable dashboard,Feature Request,Low,Product Team
+2956,Long wait time,Performance,Low,Backend Team
+1688,Server outage,Infrastructure,Low,DevOps Team
+852,Button not clickable,UI Bug,Medium,Frontend Team
+2208,OTP delayed,Notification,High,Support Team
+896,UI misaligned,UI Bug,Medium,Frontend Team
+497,Unable to login,Authentication,Low,Auth Team
+2306,Push fails on Android,Notification,Low,Support Team
+1783,Server outage,Infrastructure,Critical,DevOps Team
+336,Charged twice,Payment,Medium,Payments Team
+2840,High memory usage,Performance,Critical,Backend Team
+516,Cannot change password,Authentication,Low,Auth Team
+1349,Bug in application,Application Bug,Medium,Backend Team
+1016,Responsive design issue,UI Bug,High,Frontend Team
+2817,cpu spikes,Performance,Low,Backend Team
+3225,hello,OUT_OF_SCOPE,Low,N/A
+3220,what is your name,OUT_OF_SCOPE,Low,N/A
+2810,app slow,Performance,Low,Backend Team
+2950,slow database queries,Performance,Low,Backend Team
+1782,Server outage,Infrastructure,High,DevOps Team
+2570,Feature suggestion,Feature Request,High,Product Team
+1786,Network failure,Infrastructure,Low,DevOps Team
+2071,push notification failed,Notification,Critical,Support Team
+357,Unable to pay,Payment,High,Payments Team
+3272,just saying hi,OUT_OF_SCOPE,Low,N/A
+1313,feature not working,Application Bug,Critical,Backend Team
+1636,latency high,Infrastructure,Low,DevOps Team
+551,account locked,Authentication,Low,Auth Team
+2389,Push fails on Android,Notification,Medium,Support Team
+2480,Additional reporting,Feature Request,Critical,Product Team
+2522,new functionality request,Feature Request,Medium,Product Team
+2266,Notification sound missing,Notification,Medium,Support Team
+1228,Bug in application,Application Bug,Low,Backend Team
+3076,App slow,Performance,High,Backend Team
+958,UI misaligned,UI Bug,Medium,Frontend Team
+1774,Network failure,Infrastructure,Low,DevOps Team
+2142,notification missing,Notification,Medium,Support Team
+1009,Menu not responding,UI Bug,Critical,Frontend Team
+1093,Menu not responding,UI Bug,High,Frontend Team
+3069,P@g3 fr33z3s,Performance,Low,Backend Team
+2745,New functionality request,Feature Request,Low,Product Team
+997,Visual bug,UI Bug,High,Frontend Team
+1680,service unavailable,Infrastructure,Low,DevOps Team
+154,Payment failed,Payment,Medium,Payments Team
+3196,lag in application,Performance,Medium,Backend Team
+2909,Slow response time,Performance,Low,Backend Team
+2838,System sluggish,Performance,Critical,Backend Team
+581,login failed,Authentication,Low,Auth Team
+1471,Feature not working,Application Bug,Medium,Backend Team
+704,otp not received,Authentication,Low,Auth Team
+1213,Bug in application,Application Bug,Low,Backend Team
+897,Menu not responding,UI Bug,Critical,Frontend Team
+488,OTP not received,Authentication,High,Auth Team
+560,Session expired,Authentication,Low,Auth Team
+1142,Interface glitch,UI Bug,Low,Frontend Team
+1120,screen layout broken,UI Bug,Medium,Frontend Team
+2850,Page loading delay,Performance,Medium,Backend Team
+513,Session expired,Authentication,Medium,Auth Team
+634,Authentication error,Authentication,Low,Auth Team
+2964,page freezes,Performance,Medium,Backend Team
+1665,high cpu us@g3,Infrastructure,Low,DevOps Team
+1013,visual bug,UI Bug,Low,Frontend Team
+1932,Disk full,Infrastructure,Critical,DevOps Team
+1151,menu not responding,UI Bug,Medium,Frontend Team
+2839,High memory usage,Performance,Medium,Backend Team
+3222,random text,OUT_OF_SCOPE,Low,N/A
+117,Invoice not generated,Payment,Low,Payments Team
+741,Unable to login,Authentication,Critical,Auth Team
+3427,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1975,server outage,Infrastructure,Medium,DevOps Team
+1082,Screen layout broken,UI Bug,Medium,Frontend Team
+1811,memory leak,Infrastructure,Low,DevOps Team
+831,UI misaligned,UI Bug,Medium,Frontend Team
+120,Payment failed,Payment,Medium,Payments Team
+657,Two-factor auth failed,Authentication,Critical,Auth Team
+3324,what is your name,OUT_OF_SCOPE,Low,N/A
+3089,Performance issue,Performance,High,Backend Team
+3361,hello,OUT_OF_SCOPE,Low,N/A
+636,OTP not r3c3iv3d,Authentication,Critical,Auth Team
+370,Charged twice,Payment,Low,Payments Team
+269,tr@ns@ction 3rror,Payment,High,Payments Team
+2704,Product improvement,Feature Request,Medium,Product Team
+2871,slow d@t@b@s3 qu3ri3s,Performance,Critical,Backend Team
+2915,Page freezes,Performance,Medium,Backend Team
+47,Charged twice,Payment,Medium,Payments Team
+3188,System sluggish,Performance,Low,Backend Team
+992,visual bug,UI Bug,Medium,Frontend Team
+877,Text overlapping,UI Bug,Low,Frontend Team
+774,account locked,Authentication,Low,Auth Team
+1220,App clos3s un3xp3ct3dly,Application Bug,Low,Backend Team
+1127,icons misaligned,UI Bug,Medium,Frontend Team
+5,transaction error,Payment,Medium,Payments Team
+1596,Data not saving,Application Bug,Low,Backend Team
+2312,sms not sent,Notification,Medium,Support Team
+3293,good morning,OUT_OF_SCOPE,Low,N/A
+2492,New functionality request,Feature Request,High,Product Team
+1078,Scrollbar missing,UI Bug,Medium,Frontend Team
+838,menu not responding,UI Bug,Low,Frontend Team
+682,Password reset issue,Authentication,Medium,Auth Team
+1716,disk full,Infrastructure,High,DevOps Team
+2353,delayed notification,Notification,Low,Support Team
+2618,Add new option,Feature Request,High,Product Team
+2362,Alerts not sent,Notification,Medium,Support Team
+2198,Delayed notification,Notification,Critical,Support Team
+1149,Interface glitch,UI Bug,Critical,Frontend Team
+575,cannot sign in,Authentication,Medium,Auth Team
+51,transaction error,Payment,High,Payments Team
+854,Visual bug,UI Bug,Critical,Frontend Team
+1983,Server outage,Infrastructure,Medium,DevOps Team
+2775,add dark mode,Feature Request,Low,Product Team
+1824,Latency high,Infrastructure,Low,DevOps Team
+834,Text overlapping,UI Bug,Low,Frontend Team
+1116,t3xt ov3rl@pping,UI Bug,High,Frontend Team
+1167,Dropdown not working,UI Bug,Medium,Frontend Team
+2519,Add dark mode,Feature Request,Medium,Product Team
+1907,Service unavailable,Infrastructure,Medium,DevOps Team
+972,Screen layout broken,UI Bug,Low,Frontend Team
+2702,additional reporting,Feature Request,Medium,Product Team
+400,Refund not processed,Payment,Critical,Payments Team
+2560,Request new feature,Feature Request,Low,Product Team
+2369,Push notific@tion f@il3d,Notification,Low,Support Team
+20,Billing mismatch,Payment,Critical,Payments Team
+685,account locked,Authentication,Medium,Auth Team
+36,Payment confirmation missing,Payment,Medium,Payments Team
+2951,Page freezes,Performance,High,Backend Team
+3246,random text,OUT_OF_SCOPE,Low,N/A
+2876,Slow database queries,Performance,Medium,Backend Team
+525,Account verification failed,Authentication,Medium,Auth Team
+2456,Int3gr@tion with X s3rvic3,Feature Request,Medium,Product Team
+921,Icons misaligned,UI Bug,Low,Frontend Team
+1842,C@nnot conn3ct to s3rv3r,Infrastructure,High,DevOps Team
+1891,High CPU usage,Infrastructure,Medium,DevOps Team
+538,Unable to login,Authentication,Low,Auth Team
+2807,Slow database queries,Performance,Medium,Backend Team
+1706,Database error,Infrastructure,High,DevOps Team
+3360,just saying hi,OUT_OF_SCOPE,Low,N/A
+246,Billing mismatch,Payment,Medium,Payments Team
+785,account verification failed,Authentication,Medium,Auth Team
+1410,Feature not working,Application Bug,Medium,Backend Team
+2538,Export data option,Feature Request,Low,Product Team
+155,cannot add card,Payment,High,Payments Team
+3010,App slow,Performance,Medium,Backend Team
+1687,disk full,Infrastructure,Low,DevOps Team
+2902,performance degradation,Performance,Medium,Backend Team
+626,S3ssion 3xpir3d,Authentication,Medium,Auth Team
+2734,n3w function@lity r3qu3st,Feature Request,Medium,Product Team
+3297,hello,OUT_OF_SCOPE,Low,N/A
+1347,Function not available,Application Bug,Medium,Backend Team
+570,Password reset issue,Authentication,Critical,Auth Team
+3362,how are you,OUT_OF_SCOPE,Low,N/A
+1759,Server outage,Infrastructure,Critical,DevOps Team
+1817,Load balancer error,Infrastructure,Medium,DevOps Team
+2066,SMS not sent,Notification,Medium,Support Team
+128,payment confirmation missing,Payment,Medium,Payments Team
+3414,random text,OUT_OF_SCOPE,Low,N/A
+2007,Alert shows error,Notification,Medium,Support Team
+2976,High m3mory us@g3,Performance,Low,Backend Team
+981,scrollbar missing,UI Bug,Medium,Frontend Team
+3410,how are you,OUT_OF_SCOPE,Low,N/A
+191,payment gateway issue,Payment,Low,Payments Team
+1140,Menu not responding,UI Bug,Medium,Frontend Team
+993,UI misaligned,UI Bug,Low,Frontend Team
+700,Login timeout,Authentication,Medium,Auth Team
+607,Login failed,Authentication,High,Auth Team
+181,unable to pay,Payment,High,Payments Team
+302,refund not processed,Payment,Low,Payments Team
+2545,Add dark mode,Feature Request,Low,Product Team
+3189,Slow database queries,Performance,Low,Backend Team
+1061,Menu not responding,UI Bug,Critical,Frontend Team
+3236,what is your name,OUT_OF_SCOPE,Low,N/A
+3299,tell me a joke,OUT_OF_SCOPE,Low,N/A
+2566,Export data option,Feature Request,Medium,Product Team
+1070,Icons misaligned,UI Bug,Low,Frontend Team
+2525,product improvement,Feature Request,Medium,Product Team
+2206,OTP delayed,Notification,Low,Support Team
+1244,feature not working,Application Bug,Medium,Backend Team
+17,Unable to pay,Payment,Medium,Payments Team
+3417,hello,OUT_OF_SCOPE,Low,N/A
+547,authentication error,Authentication,Critical,Auth Team
+659,Login failed,Authentication,Medium,Auth Team
+3103,slow response time,Performance,Medium,Backend Team
+3068,CPU spikes,Performance,Medium,Backend Team
+3140,App slow,Performance,Low,Backend Team
+1505,app freezes,Application Bug,Medium,Backend Team
+960,Text overlapping,UI Bug,Medium,Frontend Team
+2927,High memory usage,Performance,Low,Backend Team
+2332,r3mind3r not trigg3r3d,Notification,Low,Support Team
+798,password reset issue,Authentication,Low,Auth Team
+226,invoice not generated,Payment,Medium,Payments Team
+2075,Push notification failed,Notification,Critical,Support Team
+1800,Infrastructure issue,Infrastructure,Medium,DevOps Team
+2486,Export data option,Feature Request,Medium,Product Team
+3396,what is your name,OUT_OF_SCOPE,Low,N/A
+2278,otp delayed,Notification,Medium,Support Team
+2086,Alerts not sent,Notification,High,Support Team
+1694,Service unavailable,Infrastructure,High,DevOps Team
+2798,New functionality request,Feature Request,Low,Product Team
+1046,Responsive design issue,UI Bug,Low,Frontend Team
+470,Session expired,Authentication,Medium,Auth Team
+955,dropdown not working,UI Bug,Low,Frontend Team
+3413,good morning,OUT_OF_SCOPE,Low,N/A
+2736,Add new option,Feature Request,Medium,Product Team
+640,password reset issue,Authentication,High,Auth Team
+3192,Page freezes,Performance,Critical,Backend Team
+1219,Data not saving,Application Bug,Critical,Backend Team
+1159,wrong color scheme,UI Bug,Medium,Frontend Team
+1416,Error message displayed,Application Bug,Medium,Backend Team
+3114,system sluggish,Performance,Critical,Backend Team
+1528,app crashes,Application Bug,Medium,Backend Team
+3350,random text,OUT_OF_SCOPE,Low,N/A
+1301,Feature not working,Application Bug,High,Backend Team
+3287,thank you,OUT_OF_SCOPE,Low,N/A
+2849,CPU spikes,Performance,High,Backend Team
+1604,D@t@b@s3 3rror,Infrastructure,Low,DevOps Team
+161,billing mismatch,Payment,Low,Payments Team
+1705,Latency high,Infrastructure,Medium,DevOps Team
+957,Interface glitch,UI Bug,Low,Frontend Team
+2870,page loading delay,Performance,Low,Backend Team
+3349,good morning,OUT_OF_SCOPE,Low,N/A
+878,menu not responding,UI Bug,High,Frontend Team
+1920,latency high,Infrastructure,High,DevOps Team
+2962,High memory usage,Performance,Low,Backend Team
+1885,Infrastructure issue,Infrastructure,Medium,DevOps Team
+2201,Notification sound missing,Notification,Low,Support Team
+99,cannot add card,Payment,Low,Payments Team
+3244,what is your name,OUT_OF_SCOPE,Low,N/A
+2558,add dark mode,Feature Request,Critical,Product Team
+254,transaction not completed,Payment,High,Payments Team
+104,Invoice not generated,Payment,Medium,Payments Team
+1446,app closes unexpectedly,Application Bug,Critical,Backend Team
+1444,App freezes,Application Bug,Medium,Backend Team
+1649,Memory leak,Infrastructure,Medium,DevOps Team
+587,Account v3rific@tion f@il3d,Authentication,Low,Auth Team
+628,Account lock3d,Authentication,Medium,Auth Team
+1697,Network failure,Infrastructure,High,DevOps Team
+2102,message not delivered,Notification,Medium,Support Team
+2200,Alert shows error,Notification,Medium,Support Team
+404,otp not received,Authentication,Medium,Auth Team
+1155,Text overlapping,UI Bug,Low,Frontend Team
+2256,Al3rt shows 3rror,Notification,Medium,Support Team
+2864,performance degradation,Performance,Critical,Backend Team
+1683,Cannot connect to server,Infrastructure,Medium,DevOps Team
+2057,Push fails on Android,Notification,Medium,Support Team
+3063,slow response time,Performance,Medium,Backend Team
+3263,thank you,OUT_OF_SCOPE,Low,N/A
+3109,Page freezes,Performance,Low,Backend Team
+453,Cannot sign in,Authentication,Critical,Auth Team
+2302,Notification sound missing,Notification,Low,Support Team
+1328,app closes unexpectedly,Application Bug,Medium,Backend Team
+2945,Performance issue,Performance,Medium,Backend Team
+2050,Notification sound missing,Notification,Medium,Support Team
+881,Visual bug,UI Bug,Low,Frontend Team
+3346,how are you,OUT_OF_SCOPE,Low,N/A
+624,Account locked,Authentication,Low,Auth Team
+2394,Alerts not sent,Notification,Low,Support Team
+3183,CPU spikes,Performance,High,Backend Team
+1788,Memory leak,Infrastructure,Low,DevOps Team
+263,Payment didn't go through,Payment,Medium,Payments Team
+1635,Server down,Infrastructure,High,DevOps Team
+1439,Data not saving,Application Bug,High,Backend Team
+2199,Notification sound missing,Notification,High,Support Team
+1970,Server outage,Infrastructure,Critical,DevOps Team
+2521,Need enhancement,Feature Request,Critical,Product Team
+1803,server outage,Infrastructure,Low,DevOps Team
+641,Password reset issue,Authentication,Medium,Auth Team
+3426,how are you,OUT_OF_SCOPE,Low,N/A
+2386,Email not received,Notification,Medium,Support Team
+2599,Mor3 filt3rs,Feature Request,Low,Product Team
+3247,thank you,OUT_OF_SCOPE,Low,N/A
+1960,Cannot connect to server,Infrastructure,Low,DevOps Team
+2977,Page loading delay,Performance,High,Backend Team
+489,unable to login,Authentication,Critical,Auth Team
+1844,Latency high,Infrastructure,High,DevOps Team
+1735,High CPU usage,Infrastructure,Critical,DevOps Team
+2912,Slow database queries,Performance,Critical,Backend Team
+147,Charged twice,Payment,Medium,Payments Team
+1535,unexpected logout,Application Bug,Medium,Backend Team
+1987,Load balancer error,Infrastructure,Low,DevOps Team
+1370,App hangs on start,Application Bug,High,Backend Team
+2451,Additional reporting,Feature Request,High,Product Team
+3366,random text,OUT_OF_SCOPE,Low,N/A
+3003,Slow response time,Performance,High,Backend Team
+2812,Page freezes,Performance,Medium,Backend Team
+660,un@bl3 to login,Authentication,Medium,Auth Team
+1795,server down,Infrastructure,Medium,DevOps Team
+2512,feature suggestion,Feature Request,High,Product Team
+187,payment failed,Payment,High,Payments Team
+1148,Icons misaligned,UI Bug,Medium,Frontend Team
+609,Cannot change password,Authentication,Low,Auth Team
+2192,notification missing,Notification,Medium,Support Team
+2800,export data option,Feature Request,Medium,Product Team
+1931,c@nnot conn3ct to s3rv3r,Infrastructure,High,DevOps Team
+3030,CPU spikes,Performance,Medium,Backend Team
+198,Payment failed,Payment,Medium,Payments Team
+2932,Performance degradation,Performance,Medium,Backend Team
+2328,Email not received,Notification,Critical,Support Team
+294,Billing mismatch,Payment,Medium,Payments Team
+767,Password reset issue,Authentication,Low,Auth Team
+401,Login timeout,Authentication,Medium,Auth Team
+123,Unable to pay,Payment,Low,Payments Team
+203,P@ym3nt g@t3w@y issu3,Payment,Medium,Payments Team
+836,Wrong color scheme,UI Bug,Medium,Frontend Team
+2295,M3ss@g3 not d3liv3r3d,Notification,Critical,Support Team
+1440,app hangs on start,Application Bug,Medium,Backend Team
+1734,Database error,Infrastructure,Low,DevOps Team
+1696,Server down,Infrastructure,Low,DevOps Team
+3357,good morning,OUT_OF_SCOPE,Low,N/A
+1708,load balancer error,Infrastructure,Medium,DevOps Team
+3341,good morning,OUT_OF_SCOPE,Low,N/A
+1154,Button not clickable,UI Bug,Low,Frontend Team
+1662,N3twork f@ilur3,Infrastructure,Low,DevOps Team
+2433,additional reporting,Feature Request,Medium,Product Team
+1760,Cannot connect to server,Infrastructure,Medium,DevOps Team
+855,Interface glitch,UI Bug,Medium,Frontend Team
+1590,Data not saving,Application Bug,Low,Backend Team
+2268,Notification sound missing,Notification,High,Support Team
+642,Account verification failed,Authentication,Medium,Auth Team
+2,Transaction not completed,Payment,Medium,Payments Team
+2161,OTP delayed,Notification,Medium,Support Team
+699,Two-factor auth failed,Authentication,High,Auth Team
+3367,thank you,OUT_OF_SCOPE,Low,N/A
+3000,Performance issue,Performance,Medium,Backend Team
+1637,Server down,Infrastructure,Medium,DevOps Team
+3185,Slow response time,Performance,Critical,Backend Team
+1292,Unexpected error,Application Bug,Critical,Backend Team
+3276,what is your name,OUT_OF_SCOPE,Low,N/A
+2490,Add n3w option,Feature Request,High,Product Team
+1521,Data not saving,Application Bug,High,Backend Team
+1854,high cpu usage,Infrastructure,Medium,DevOps Team
+1137,scrollbar missing,UI Bug,High,Frontend Team
+3325,good morning,OUT_OF_SCOPE,Low,N/A
+1632,Load balancer error,Infrastructure,Low,DevOps Team
+1999,Server down,Infrastructure,Medium,DevOps Team
+664,Account verification failed,Authentication,High,Auth Team
+684,Account locked,Authentication,Medium,Auth Team
+1258,bug in application,Application Bug,Medium,Backend Team
+318,Charged twice,Payment,Medium,Payments Team
+649,login timeout,Authentication,Low,Auth Team
+1435,unexpected logout,Application Bug,Medium,Backend Team
+1480,App hangs on start,Application Bug,High,Backend Team
+710,Account verification failed,Authentication,High,Auth Team
+1283,Unexpected logout,Application Bug,Low,Backend Team
+1769,S3rv3r out@g3,Infrastructure,Low,DevOps Team
+973,Scrollbar missing,UI Bug,High,Frontend Team
+2676,customizable dashboard,Feature Request,Low,Product Team
+2681,Feature suggestion,Feature Request,Critical,Product Team
+1307,App hangs on start,Application Bug,Medium,Backend Team
+1401,Unexpected logout,Application Bug,Low,Backend Team
+1409,App freezes,Application Bug,Medium,Backend Team
+2238,Message not delivered,Notification,Low,Support Team
+1497,App closes unexpectedly,Application Bug,Low,Backend Team
+2039,otp delayed,Notification,Critical,Support Team
+1530,Unexpected logout,Application Bug,Low,Backend Team
+1664,Cannot connect to server,Infrastructure,Medium,DevOps Team
+1355,App crashes,Application Bug,Medium,Backend Team
+3353,hello,OUT_OF_SCOPE,Low,N/A
+3376,just saying hi,OUT_OF_SCOPE,Low,N/A
+1644,Server down,Infrastructure,Medium,DevOps Team
+1052,menu not responding,UI Bug,Medium,Frontend Team
+796,Authentication error,Authentication,Medium,Auth Team
+2694,Customizable dashboard,Feature Request,Low,Product Team
+3061,cpu spikes,Performance,Medium,Backend Team
+1598,Function not available,Application Bug,Medium,Backend Team
+2605,add dark mode,Feature Request,Medium,Product Team
+2730,More filters,Feature Request,Medium,Product Team
+2626,More filters,Feature Request,High,Product Team
+1820,Load balancer error,Infrastructure,Critical,DevOps Team
+3158,Performance degradation,Performance,Critical,Backend Team
+1723,Disk full,Infrastructure,Medium,DevOps Team
+1184,button not click@bl3,UI Bug,Low,Frontend Team
+2573,More filters,Feature Request,Medium,Product Team
+1060,Text overlapping,UI Bug,High,Frontend Team
+541,Account locked,Authentication,Low,Auth Team
+3243,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1679,Latency high,Infrastructure,Low,DevOps Team
+2797,Additional reporting,Feature Request,Medium,Product Team
+3314,how are you,OUT_OF_SCOPE,Low,N/A
+2533,Add n3w option,Feature Request,Low,Product Team
+1758,Network failure,Infrastructure,High,DevOps Team
+1924,Server outage,Infrastructure,Medium,DevOps Team
+96,refund not processed,Payment,Low,Payments Team
+1021,Wrong color scheme,UI Bug,High,Frontend Team
+564,account verification failed,Authentication,Medium,Auth Team
+2791,Add dark mode,Feature Request,Medium,Product Team
+864,Screen layout broken,UI Bug,Low,Frontend Team
+1485,App crashes,Application Bug,Low,Backend Team
+2940,system sluggish,Performance,Medium,Backend Team
+1882,High CPU usage,Infrastructure,High,DevOps Team
+1039,R3sponsiv3 d3sign issu3,UI Bug,Low,Frontend Team
+207,refund not processed,Payment,Medium,Payments Team
+393,Charged twice,Payment,Medium,Payments Team
+2843,CPU spikes,Performance,Critical,Backend Team
+871,menu not responding,UI Bug,Low,Frontend Team
+398,invoice not generated,Payment,Medium,Payments Team
+2815,system sluggish,Performance,Low,Backend Team
+3303,thank you,OUT_OF_SCOPE,Low,N/A
+1029,Icons mis@lign3d,UI Bug,Medium,Frontend Team
+2691,Feature suggestion,Feature Request,Medium,Product Team
+1486,app closes unexpectedly,Application Bug,Medium,Backend Team
+2661,add dark mode,Feature Request,Low,Product Team
+961,Screen layout broken,UI Bug,Medium,Frontend Team
+1571,app crashes,Application Bug,Medium,Backend Team
+2774,N3w function@lity r3qu3st,Feature Request,Medium,Product Team
+1896,Server down,Infrastructure,Medium,DevOps Team
+2732,integration with x service,Feature Request,Critical,Product Team
+2147,push notification failed,Notification,High,Support Team
+805,screen layout broken,UI Bug,Low,Frontend Team
+1752,load balancer error,Infrastructure,Critical,DevOps Team
+2455,add dark mode,Feature Request,Critical,Product Team
+503,Login failed,Authentication,Low,Auth Team
+3120,system sluggish,Performance,Low,Backend Team
+3105,CPU spikes,Performance,Medium,Backend Team
+2978,Slow d@t@b@s3 qu3ri3s,Performance,Low,Backend Team
+780,Account locked,Authentication,High,Auth Team
+1864,Database error,Infrastructure,High,DevOps Team
+201,transaction error,Payment,Medium,Payments Team
+2183,Alerts not sent,Notification,High,Support Team
+3100,P@g3 lo@ding d3l@y,Performance,Medium,Backend Team
+2089,sms not s3nt,Notification,Low,Support Team
+3066,Performance degradation,Performance,Medium,Backend Team
+2279,alert shows error,Notification,Low,Support Team
+1797,Infrastructure issue,Infrastructure,High,DevOps Team
+379,Unable to pay,Payment,Critical,Payments Team
+2337,Notific@tion missing,Notification,High,Support Team
+419,Account locked,Authentication,Medium,Auth Team
+1699,Database error,Infrastructure,High,DevOps Team
+392,tr@ns@ction 3rror,Payment,Medium,Payments Team
+2641,More filters,Feature Request,Medium,Product Team
+1523,Data not saving,Application Bug,Critical,Backend Team
+1163,UI misaligned,UI Bug,Medium,Frontend Team
+3135,slow database queries,Performance,High,Backend Team
+1496,Feature not working,Application Bug,High,Backend Team
+2696,Integration with X service,Feature Request,Medium,Product Team
+2028,OTP delayed,Notification,High,Support Team
+1153,Wrong color scheme,UI Bug,High,Frontend Team
+1368,Unexpected logout,Application Bug,Low,Backend Team
+2569,int3gr@tion with x s3rvic3,Feature Request,Medium,Product Team
+65,Billing mismatch,Payment,High,Payments Team
+2063,otp delayed,Notification,Medium,Support Team
+1181,responsive design issue,UI Bug,Medium,Frontend Team
+3113,Page loading delay,Performance,Critical,Backend Team
+493,password reset issue,Authentication,Medium,Auth Team
+380,Refund not processed,Payment,Low,Payments Team
+2236,Notification missing,Notification,Medium,Support Team
+764,Login timeout,Authentication,Medium,Auth Team
+2265,Alert shows error,Notification,Low,Support Team
+792,cannot change password,Authentication,High,Auth Team
+1077,Screen layout broken,UI Bug,Medium,Frontend Team
+879,Dropdown not working,UI Bug,Low,Frontend Team
+338,Cannot add card,Payment,High,Payments Team
+2768,Additional reporting,Feature Request,Low,Product Team
+2344,notification sound missing,Notification,Medium,Support Team
+1017,Dropdown not working,UI Bug,High,Frontend Team
+1276,function not available,Application Bug,Low,Backend Team
+456,Cannot sign in,Authentication,High,Auth Team
+3343,thank you,OUT_OF_SCOPE,Low,N/A
+816,Interface glitch,UI Bug,Low,Frontend Team
+2318,Notification missing,Notification,Medium,Support Team
+996,Icons misaligned,UI Bug,Low,Frontend Team
+1982,s3rv3r out@g3,Infrastructure,Medium,DevOps Team
+202,invoice not generated,Payment,High,Payments Team
+162,charged twice,Payment,Medium,Payments Team
+1580,Function not available,Application Bug,Low,Backend Team
+2778,@dd d@rk mod3,Feature Request,Critical,Product Team
+2450,Feature suggestion,Feature Request,Medium,Product Team
+703,session expired,Authentication,Medium,Auth Team
+1501,un3xp3ct3d 3rror,Application Bug,Medium,Backend Team
+1130,screen layout broken,UI Bug,Medium,Frontend Team
+2614,Add dark mode,Feature Request,Low,Product Team
+1022,M3nu not r3sponding,UI Bug,Low,Frontend Team
+3074,cpu spikes,Performance,Critical,Backend Team
+1586,function not available,Application Bug,High,Backend Team
+1956,Load balancer error,Infrastructure,Medium,DevOps Team
+3153,Long wait time,Performance,Critical,Backend Team
+2254,alerts not sent,Notification,Critical,Support Team
+35,transaction error,Payment,Low,Payments Team
+776,Password reset issue,Authentication,Low,Auth Team
+2557,need enhancement,Feature Request,Medium,Product Team
+1479,Un3xp3ct3d 3rror,Application Bug,Medium,Backend Team
+3004,Page loading delay,Performance,Medium,Backend Team
+1391,Function not available,Application Bug,Medium,Backend Team
+2140,Reminder not triggered,Notification,Low,Support Team
+1364,function not available,Application Bug,Medium,Backend Team
+2946,Slow database queries,Performance,Medium,Backend Team
+2613,Customizable dashboard,Feature Request,Medium,Product Team
+2825,performance issue,Performance,High,Backend Team
+2042,Notification missing,Notification,Critical,Support Team
+242,transaction error,Payment,Critical,Payments Team
+2062,SMS not sent,Notification,Medium,Support Team
+2364,alerts not sent,Notification,Critical,Support Team
+601,Account verification failed,Authentication,Medium,Auth Team
+2436,Need enhancement,Feature Request,Low,Product Team
+1298,App closes unexpectedly,Application Bug,Low,Backend Team
+2215,Delayed notification,Notification,Low,Support Team
+2889,Page freezes,Performance,Low,Backend Team
+2069,push notific@tion f@il3d,Notification,Low,Support Team
+647,Password reset issue,Authentication,High,Auth Team
+3203,tell me a joke,OUT_OF_SCOPE,Low,N/A
+1529,App crashes,Application Bug,Medium,Backend Team
+2880,App slow,Performance,Low,Backend Team
+1268,Feature not working,Application Bug,High,Backend Team
+1900,Service unavailable,Infrastructure,Medium,DevOps Team
+563,Cannot sign in,Authentication,Medium,Auth Team
+3399,thank you,OUT_OF_SCOPE,Low,N/A
+2735,Additional reporting,Feature Request,Low,Product Team
+3006,Page freezes,Performance,Low,Backend Team
+190,payment gateway issue,Payment,High,Payments Team
+1807,S3rvic3 un@v@il@bl3,Infrastructure,Medium,DevOps Team
+976,Screen layout broken,UI Bug,Medium,Frontend Team
+2748,More filters,Feature Request,Low,Product Team
+2048,Alert shows error,Notification,Low,Support Team
+2559,New functionality request,Feature Request,Medium,Product Team
+1083,wrong color scheme,UI Bug,Medium,Frontend Team
+475,login failed,Authentication,Critical,Auth Team
+2905,Long wait time,Performance,Medium,Backend Team
+748,Login timeout,Authentication,Medium,Auth Team
+2301,Email not received,Notification,Medium,Support Team
+22,Refund not processed,Payment,Low,Payments Team
+3386,how are you,OUT_OF_SCOPE,Low,N/A
+460,Account locked,Authentication,Low,Auth Team
+1185,ui misaligned,UI Bug,High,Frontend Team
+2325,Push fails on Android,Notification,Low,Support Team
+956,ui misaligned,UI Bug,High,Frontend Team
+1216,bug in application,Application Bug,High,Backend Team
+2434,Feature suggestion,Feature Request,Medium,Product Team
+2854,Lag in application,Performance,Medium,Backend Team
+1516,Error message displayed,Application Bug,Low,Backend Team
+2392,Notification missing,Notification,Critical,Support Team
+770,two-factor auth failed,Authentication,Medium,Auth Team
+3381,good morning,OUT_OF_SCOPE,Low,N/A
+1686,memory leak,Infrastructure,High,DevOps Team
+131,Charged twice,Payment,Medium,Payments Team
+2920,Page freezes,Performance,Medium,Backend Team
+3172,l@g in @pplic@tion,Performance,Critical,Backend Team
+2136,Alert shows error,Notification,Medium,Support Team
+1483,Unexpected logout,Application Bug,Medium,Backend Team
+331,payment gateway issue,Payment,Medium,Payments Team
+1239,Unexpected logout,Application Bug,Medium,Backend Team
+467,Two-factor auth failed,Authentication,Medium,Auth Team
+2170,OTP d3l@y3d,Notification,Medium,Support Team
+1639,database error,Infrastructure,Medium,DevOps Team
+3093,Long wait time,Performance,High,Backend Team
+1096,Icons misaligned,UI Bug,Medium,Frontend Team
+1131,dropdown not working,UI Bug,Medium,Frontend Team
+1295,App fr33z3s,Application Bug,Low,Backend Team
+861,Menu not responding,UI Bug,High,Frontend Team
+3175,lag in application,Performance,Critical,Backend Team
